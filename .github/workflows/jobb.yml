@@ -67,6 +67,7 @@ jobs:
                   "employment_type": ((h.get("employment_type") or {}).get("label")),
                   "salary": ((h.get("salary_type") or {}).get("label")),
                   "salary_description": h.get("salary_description"),
+                  "occupation_group": h.get("occupation_group"),
                   "scope_of_work": h.get("scope_of_work"),
                   "experience_required": h.get("experience_required"),
                   "access_to_own_car": h.get("access_to_own_car"),
@@ -107,10 +108,14 @@ jobs:
               json.dump({"updated": now.isoformat(timespec="seconds"), "count": len(keep), "ads": keep}, f, ensure_ascii=False, indent=1)
           print("sparade", len(keep), "annonser")
           PY
+      - name: Lagg till SCB-lon
+        run: python3 scb_lon.py latest.json
+        continue-on-error: true
       - name: Spara
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add latest.json
+          git add scb_cache.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Nya annonser"
           git push

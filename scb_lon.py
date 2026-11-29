@@ -117,7 +117,10 @@ def guess_sector(employer):
     e = (employer or "").lower()
     if re.search(r"\bregion\b|regionen|landsting", e):
         return "region"
-    if re.search(r"kommun|\bstad\b|stads|förvaltning", e):
+    if re.search(r"riksdag|regering|myndighet|verket|universitet|högskola|polis|domstol|"
+                 r"kriminalvård|försäkringskassan|arbetsförmedlingen|skatteverket", e):
+        return "statlig"
+    if re.search(r"kommun|\bstad\b|stads", e):
         return "kommunal"
     if re.search(r"myndighet|verket|\bverk\b|universitet|högskola|försäkringskassan|"
                  r"arbetsförmedlingen|polis|domstol|kriminalvård|skatteverket", e):
@@ -216,12 +219,15 @@ def pick_value(var, patterns):
     return None, None
 
 
+TABLE_INFO = {}
+
+
 def choose_contents(var):
     """Välj innehållskoder: median, p10, p90, medel – helst månadslön."""
     wanted = {
         "median": [r"median"],
-        "p10": [r"10[:\s-]*e percentil", r"\bp10\b", r"undre decil", r"10 percentil"],
-        "p90": [r"90[:\s-]*e percentil", r"\bp90\b", r"övre decil", r"90 percentil"],
+        "p10": [r"10[:\s-]*e percentil", r"\bp10\b", r"undre decil", r"\b10 percentil"],
+        "p90": [r"90[:\s-]*e percentil", r"\bp90\b", r"övre decil", r"\b90 percentil"],
         "mean": [r"genomsnittlig månadslön", r"medellön", r"genomsnittlig"],
     }
     out = {}
@@ -301,7 +307,7 @@ def to_num(v):
 
 
 def scb_salary(table, ssyk, sector, cache):
-    key = f"{ssyk}|{sector}"
+    key = f"v2|{ssyk}|{sector}"  # v2: nya rimlighetskontroller
     hit = cache["salary"].get(key)
     if hit:
         return {k: v for k, v in hit.items() if k != "t"}
@@ -319,6 +325,9 @@ def scb_salary(table, ssyk, sector, cache):
     occupation = re.sub(r"^\d{4}\s*", "", occupation)
 
     contents = choose_contents(v_cont)
+    TABLE_INFO["contents"] = {k: v_cont["texts"][v_cont["values"].index(c)]
+                              for k, c in contents.items()}
+    TABLE_INFO["all_contents"] = v_cont["texts"]
     if "median" not in contents:
         return {"ssyk": ssyk, "error": "hittade ingen median i tabellen"}
 
@@ -361,6 +370,14 @@ def scb_salary(table, ssyk, sector, cache):
                 for k in ("p10", "p90", "mean"):
                     if k in contents:
                         result[k] = val(contents[k], sc, year)
+                # rimlighetskontroll: percentiler måste ligga runt medianen
+                p10, p90 = result.get("p10"), result.get("p90")
+                if not (p10 and p90 and 0.5 * med <= p10 <= med <= p90 <= 2.5 * med):
+                    result.pop("p10", None)
+                    result.pop("p90", None)
+                m = result.get("mean")
+                if not (m and 0.6 * med <= m <= 1.6 * med):
+                    result.pop("mean", None)
                 break
         if result:
             break
@@ -402,6 +419,7 @@ def main(path):
         except Exception as e:
             ad["scb_salary"] = {"error": f"{type(e).__name__}: {e}"[:200]}
             log("fel för annons", ad.get("id"), e)
+    doc["scb_table"] = dict(TABLE_INFO, table=table.ref, api=table.api)
     doc["scb_salary_note"] = ("Jämförelselön från SCB:s lönestrukturstatistik per yrke "
                               "(SSYK 2012) och sektor, månadslön heltid. Sektor gissad "
                               "från arbetsgivarens namn.")

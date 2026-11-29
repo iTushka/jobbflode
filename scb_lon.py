@@ -223,24 +223,29 @@ TABLE_INFO = {}
 
 
 def choose_contents(var):
-    """Välj innehållskoder: median, p10, p90, medel – helst månadslön."""
+    """Välj innehållskoder: median, percentiler och medel – aldrig konfidensintervall."""
     wanted = {
-        "median": [r"median"],
-        "p10": [r"10[:\s-]*e percentil", r"\bp10\b", r"undre decil", r"\b10 percentil"],
-        "p90": [r"90[:\s-]*e percentil", r"\bp90\b", r"övre decil", r"\b90 percentil"],
-        "mean": [r"genomsnittlig månadslön", r"medellön", r"genomsnittlig"],
+        "median": [r"^medianlön$", r"median"],
+        "p10": [r"^10:e percentil", r"10:e percentil", r"\bp10\b"],
+        "p25": [r"^25:e percentil", r"25:e percentil", r"\bp25\b"],
+        "p75": [r"^75:e percentil", r"75:e percentil", r"\bp75\b"],
+        "p90": [r"^90:e percentil", r"90:e percentil", r"\bp90\b"],
+        "mean": [r"^månadslön$", r"genomsnittlig månadslön", r"medellön"],
     }
     out = {}
     for key, pats in wanted.items():
-        best = None
-        for code, text in zip(var["values"], var["texts"]):
-            t = text.lower()
-            if any(re.search(p, t) for p in pats):
-                score = ("månadslön" in t) * 2 - ("grundlön" in t) - ("kvinnor" in t)
-                if best is None or score > best[0]:
-                    best = (score, code)
-        if best:
-            out[key] = best[1]
+        for p in pats:
+            hit = None
+            for code, text in zip(var["values"], var["texts"]):
+                t = text.lower().strip()
+                if "konfidens" in t or "grundlön" in t or "kvinnor" in t:
+                    continue
+                if re.search(p, t):
+                    hit = code
+                    break
+            if hit:
+                out[key] = hit
+                break
     return out
 
 
@@ -307,7 +312,7 @@ def to_num(v):
 
 
 def scb_salary(table, ssyk, sector, cache):
-    key = f"v2|{ssyk}|{sector}"  # v2: nya rimlighetskontroller
+    key = f"v3|{ssyk}|{sector}"  # v3: rätt percentiler
     hit = cache["salary"].get(key)
     if hit:
         return {k: v for k, v in hit.items() if k != "t"}
@@ -367,14 +372,15 @@ def scb_salary(table, ssyk, sector, cache):
                 result = {"ssyk": ssyk, "occupation": occupation, "sector": sname,
                           "sector_label": st.lower(), "year": year, "median": med,
                           "source": f"SCB {('AM0110A' if table.api == 'v1' else table.ref)}"}
-                for k in ("p10", "p90", "mean"):
+                for k in ("p10", "p25", "p75", "p90", "mean"):
                     if k in contents:
                         result[k] = val(contents[k], sc, year)
                 # rimlighetskontroll: percentiler måste ligga runt medianen
-                p10, p90 = result.get("p10"), result.get("p90")
-                if not (p10 and p90 and 0.5 * med <= p10 <= med <= p90 <= 2.5 * med):
-                    result.pop("p10", None)
-                    result.pop("p90", None)
+                for lo, hi, f_lo, f_hi in (("p10", "p90", 0.5, 2.5), ("p25", "p75", 0.6, 2.0)):
+                    a_, b_ = result.get(lo), result.get(hi)
+                    if not (a_ and b_ and f_lo * med <= a_ <= med <= b_ <= f_hi * med):
+                        result.pop(lo, None)
+                        result.pop(hi, None)
                 m = result.get("mean")
                 if not (m and 0.6 * med <= m <= 1.6 * med):
                     result.pop("mean", None)

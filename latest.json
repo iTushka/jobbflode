@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:04:58+00:00",
+ "updated": "2026-11-29T21:12:42+00:00",
  "count": 185,
  "ads": [
   {
@@ -43,7 +43,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 33500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 28900,
+    "p25": 30900,
+    "p75": 37500,
+    "p90": 42800,
+    "mean": 34800
    }
   },
   {
@@ -87,7 +92,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 31500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25900,
+    "p25": 28300,
+    "p75": 34400,
+    "p90": 36700,
+    "mean": 31400
    }
   },
   {
@@ -131,7 +141,10 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 47200,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p25": 39900,
+    "p75": 56000,
+    "mean": 48500
    }
   },
   {
@@ -180,7 +193,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
    }
   },
   {
@@ -239,7 +257,12 @@
     "sector_label": "regionsektorn",
     "year": "2025",
     "median": 42300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 34300,
+    "p25": 37600,
+    "p75": 47300,
+    "p90": 52100,
+    "mean": 43000
    }
   },
   {
@@ -291,7 +314,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 38000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 30000,
+    "p25": 33100,
+    "p75": 42000,
+    "p90": 46900,
+    "mean": 38400
    }
   },
   {
@@ -335,7 +363,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 42000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 30500,
+    "p25": 37800,
+    "p75": 45800,
+    "p90": 49400,
+    "mean": 41100
    }
   },
   {
@@ -401,7 +434,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 42100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 32900,
+    "p25": 38000,
+    "p75": 46100,
+    "p90": 50000,
+    "mean": 41700
    }
   },
   {
@@ -445,7 +483,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 70700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 42600,
+    "p25": 55000,
+    "p75": 88400,
+    "p90": 120500,
+    "mean": 79300
    }
   },
   {
@@ -489,7 +532,10 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 97700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p25": 86000,
+    "p75": 106700,
+    "mean": 95600
    }
   },
   {
@@ -541,7 +587,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 42100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 32900,
+    "p25": 38000,
+    "p75": 46100,
+    "p90": 50000,
+    "mean": 41700
    }
   },
   {
@@ -607,7 +658,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 32100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 27200,
+    "p25": 29600,
+    "p75": 35200,
+    "p90": 38300,
+    "mean": 32500
    }
   },
   {
@@ -659,7 +715,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 43500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35700,
+    "p25": 40000,
+    "p75": 49400,
+    "p90": 56000,
+    "mean": 45400
    }
   },
   {
@@ -703,7 +764,12 @@
     "sector_label": "regionsektorn",
     "year": "2025",
     "median": 41600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 34700,
+    "p25": 37400,
+    "p75": 46900,
+    "p90": 52800,
+    "mean": 42800
    }
   },
   {
@@ -822,7 +888,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 43400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37800,
+    "p25": 40500,
+    "p75": 46300,
+    "p90": 49300,
+    "mean": 43500
    }
   },
   {
@@ -872,7 +943,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -916,7 +992,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 34000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 28500,
+    "p25": 31200,
+    "p75": 36800,
+    "p90": 40000,
+    "mean": 34300
    }
   },
   {
@@ -965,7 +1046,10 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 40600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p25": 34000,
+    "p75": 48000,
+    "mean": 40700
    }
   },
   {
@@ -1014,7 +1098,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
    }
   },
   {
@@ -1072,7 +1161,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 49000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 40000,
+    "p25": 44400,
+    "p75": 53800,
+    "p90": 59000,
+    "mean": 49500
    }
   },
   {
@@ -1116,7 +1210,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 38500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 28200,
+    "p25": 32200,
+    "p75": 46600,
+    "p90": 55300,
+    "mean": 40700
    }
   },
   {
@@ -1224,7 +1323,12 @@
     "sector_label": "samtliga sektorer",
     "year": "2025",
     "median": 52500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44600,
+    "p75": 61100,
+    "p90": 69600,
+    "mean": 53800
    }
   },
   {
@@ -1268,7 +1372,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 60000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 43800,
+    "p25": 52500,
+    "p75": 70900,
+    "p90": 81300,
+    "mean": 62300
    }
   },
   {
@@ -1312,7 +1421,12 @@
     "sector_label": "samtliga sektorer",
     "year": "2025",
     "median": 41200,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35500,
+    "p25": 38100,
+    "p75": 44700,
+    "p90": 48100,
+    "mean": 41600
    }
   },
   {
@@ -1430,7 +1544,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -1515,7 +1634,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 45300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36600,
+    "p25": 40500,
+    "p75": 50000,
+    "p90": 55200,
+    "mean": 45700
    }
   },
   {
@@ -1559,7 +1683,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 27100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 23500,
+    "p25": 25400,
+    "p75": 30800,
+    "p90": 33800,
+    "mean": 28300
    }
   },
   {
@@ -1608,7 +1737,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -1652,7 +1786,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 60000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 43800,
+    "p25": 52500,
+    "p75": 70900,
+    "p90": 81300,
+    "mean": 62300
    }
   },
   {
@@ -1701,7 +1840,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 56900,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
    }
   },
   {
@@ -1745,7 +1889,12 @@
     "sector_label": "regionsektorn",
     "year": "2025",
     "median": 47000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35000,
+    "p25": 38200,
+    "p75": 52000,
+    "p90": 58800,
+    "mean": 47300
    }
   },
   {
@@ -1794,7 +1943,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 56900,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
    }
   },
   {
@@ -1838,7 +1992,12 @@
     "sector_label": "statlig sektor",
     "year": "2025",
     "median": 48400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 38500,
+    "p25": 43300,
+    "p75": 54000,
+    "p90": 58000,
+    "mean": 48600
    }
   },
   {
@@ -1890,7 +2049,12 @@
     "sector_label": "statlig sektor",
     "year": "2025",
     "median": 33700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 31200,
+    "p25": 32500,
+    "p75": 35700,
+    "p90": 37100,
+    "mean": 34300
    }
   },
   {
@@ -1948,7 +2112,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 36600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 32000,
+    "p25": 34100,
+    "p75": 39500,
+    "p90": 42200,
+    "mean": 37000
    }
   },
   {
@@ -2000,7 +2169,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -2057,7 +2231,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -2126,7 +2305,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -2175,7 +2359,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39800,
+    "p25": 46500,
+    "p75": 63000,
+    "p90": 73200,
+    "mean": 55900
    }
   },
   {
@@ -2239,7 +2428,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 56900,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
    }
   },
   {
@@ -2331,7 +2525,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 36400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 30200,
+    "p25": 33100,
+    "p75": 40000,
+    "p90": 44000,
+    "mean": 36700
    }
   },
   {
@@ -2383,7 +2582,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 42000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 30500,
+    "p25": 37800,
+    "p75": 45800,
+    "p90": 49400,
+    "mean": 41100
    }
   },
   {
@@ -2427,7 +2631,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 49600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37000,
+    "p25": 42400,
+    "p75": 57700,
+    "p90": 66600,
+    "mean": 51200
    }
   },
   {
@@ -2499,7 +2708,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 51100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 45000,
+    "p75": 62000,
+    "p90": 73100,
+    "mean": 54800
    }
   },
   {
@@ -2548,7 +2762,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -2592,7 +2811,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 44300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37100,
+    "p25": 40000,
+    "p75": 49000,
+    "p90": 53800,
+    "mean": 45100
    }
   },
   {
@@ -2717,7 +2941,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
    }
   },
   {
@@ -2766,7 +2995,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
    }
   },
   {
@@ -2823,7 +3057,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -2875,7 +3114,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 31500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25900,
+    "p25": 28300,
+    "p75": 34400,
+    "p90": 36700,
+    "mean": 31400
    }
   },
   {
@@ -2927,7 +3171,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 31500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25900,
+    "p25": 28300,
+    "p75": 34400,
+    "p90": 36700,
+    "mean": 31400
    }
   },
   {
@@ -3019,7 +3268,12 @@
     "sector_label": "samtliga sektorer",
     "year": "2025",
     "median": 36200,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 33000,
+    "p25": 34600,
+    "p75": 38600,
+    "p90": 41200,
+    "mean": 36900
    }
   },
   {
@@ -3085,7 +3339,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 37300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 33500,
+    "p25": 35300,
+    "p75": 39500,
+    "p90": 41800,
+    "mean": 37500
    }
   },
   {
@@ -3135,7 +3394,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -3201,7 +3465,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 42100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 32900,
+    "p25": 38000,
+    "p75": 46100,
+    "p90": 50000,
+    "mean": 41700
    }
   },
   {
@@ -3251,7 +3520,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -3300,7 +3574,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -3366,7 +3645,12 @@
     "sector_label": "statlig sektor",
     "year": "2025",
     "median": 44500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39000,
+    "p25": 41000,
+    "p75": 49000,
+    "p90": 53700,
+    "mean": 45700
    }
   },
   {
@@ -3410,7 +3694,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 56700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 40500,
+    "p25": 48200,
+    "p75": 66400,
+    "p90": 77400,
+    "mean": 58600
    }
   },
   {
@@ -3467,7 +3756,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 56900,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
    }
   },
   {
@@ -3516,7 +3810,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -3560,7 +3859,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 54200,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 40900,
+    "p25": 46500,
+    "p75": 63700,
+    "p90": 75100,
+    "mean": 56900
    }
   },
   {
@@ -3629,7 +3933,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -3687,7 +3996,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 36600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 32000,
+    "p25": 34100,
+    "p75": 39500,
+    "p90": 42200,
+    "mean": 37000
    }
   },
   {
@@ -3750,7 +4064,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -3896,7 +4215,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -3940,7 +4264,10 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 46000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p25": 38000,
+    "p75": 56000,
+    "mean": 47700
    }
   },
   {
@@ -3992,7 +4319,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 48300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 40200,
+    "p25": 43900,
+    "p75": 53200,
+    "p90": 58200,
+    "mean": 48900
    }
   },
   {
@@ -4036,7 +4368,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 37300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 33500,
+    "p25": 35300,
+    "p75": 39500,
+    "p90": 41800,
+    "mean": 37500
    }
   },
   {
@@ -4088,7 +4425,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 31600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 24300,
+    "p25": 27100,
+    "p75": 37600,
+    "p90": 44600,
+    "mean": 33400
    }
   },
   {
@@ -4132,7 +4474,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 30600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 23500,
+    "p25": 27900,
+    "p75": 35000,
+    "p90": 39700,
+    "mean": 31600
    }
   },
   {
@@ -4189,7 +4536,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 56900,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
    }
   },
   {
@@ -4241,7 +4593,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 42000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 30500,
+    "p25": 37800,
+    "p75": 45800,
+    "p90": 49400,
+    "mean": 41100
    }
   },
   {
@@ -4285,7 +4642,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35000,
+    "p25": 40200,
+    "p75": 60900,
+    "p90": 74100,
+    "mean": 53300
    }
   },
   {
@@ -4342,7 +4704,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -4394,7 +4761,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 44300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37100,
+    "p25": 40000,
+    "p75": 49000,
+    "p90": 53800,
+    "mean": 45100
    }
   },
   {
@@ -4554,7 +4926,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39800,
+    "p25": 46500,
+    "p75": 63000,
+    "p90": 73200,
+    "mean": 55900
    }
   },
   {
@@ -4598,7 +4975,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 31700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 27500,
+    "p25": 29400,
+    "p75": 34600,
+    "p90": 37600,
+    "mean": 32200
    }
   },
   {
@@ -4642,7 +5024,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 42000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 30500,
+    "p25": 37800,
+    "p75": 45800,
+    "p90": 49400,
+    "mean": 41100
    }
   },
   {
@@ -4686,7 +5073,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 42000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 30500,
+    "p25": 37800,
+    "p75": 45800,
+    "p90": 49400,
+    "mean": 41100
    }
   },
   {
@@ -4738,7 +5130,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 34000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 28700,
+    "p25": 30900,
+    "p75": 36000,
+    "p90": 41800,
+    "mean": 34200
    }
   },
   {
@@ -4782,7 +5179,12 @@
     "sector_label": "statlig sektor",
     "year": "2025",
     "median": 47100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35000,
+    "p25": 40100,
+    "p75": 54900,
+    "p90": 61800,
+    "mean": 48200
    }
   },
   {
@@ -4840,7 +5242,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 49600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37000,
+    "p25": 42400,
+    "p75": 57700,
+    "p90": 66600,
+    "mean": 51200
    }
   },
   {
@@ -4884,7 +5291,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 68400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 42000,
+    "p25": 53600,
+    "p75": 108200,
+    "p90": 155400,
+    "mean": 91800
    }
   },
   {
@@ -4936,7 +5348,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 49000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36100,
+    "p25": 40700,
+    "p75": 58000,
+    "p90": 69900,
+    "mean": 51500
    }
   },
   {
@@ -4988,7 +5405,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35200,
+    "p25": 42400,
+    "p75": 65100,
+    "p90": 78500,
+    "mean": 55700
    }
   },
   {
@@ -5040,7 +5462,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 60000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 43800,
+    "p25": 52500,
+    "p75": 70900,
+    "p90": 81300,
+    "mean": 62300
    }
   },
   {
@@ -5084,7 +5511,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35200,
+    "p25": 42400,
+    "p75": 65100,
+    "p90": 78500,
+    "mean": 55700
    }
   },
   {
@@ -5134,7 +5566,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -5183,7 +5620,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -5227,7 +5669,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 70700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 42600,
+    "p25": 55000,
+    "p75": 88400,
+    "p90": 120500,
+    "mean": 79300
    }
   },
   {
@@ -5276,7 +5723,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 40900,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 33200,
+    "p25": 35500,
+    "p75": 48000,
+    "p90": 61200,
+    "mean": 44800
    }
   },
   {
@@ -5390,7 +5842,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 33800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29700,
+    "p25": 31500,
+    "p75": 36400,
+    "p90": 39200,
+    "mean": 34200
    }
   },
   {
@@ -5439,7 +5896,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -5483,7 +5945,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 31500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25900,
+    "p25": 28300,
+    "p75": 34400,
+    "p90": 36700,
+    "mean": 31400
    }
   },
   {
@@ -5535,7 +6002,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 42000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 30500,
+    "p25": 37800,
+    "p75": 45800,
+    "p90": 49400,
+    "mean": 41100
    }
   },
   {
@@ -5579,7 +6051,12 @@
     "sector_label": "statlig sektor",
     "year": "2025",
     "median": 47100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35000,
+    "p25": 40100,
+    "p75": 54900,
+    "p90": 61800,
+    "mean": 48200
    }
   },
   {
@@ -5629,7 +6106,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 31500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25900,
+    "p25": 28300,
+    "p75": 34400,
+    "p90": 36700,
+    "mean": 31400
    }
   },
   {
@@ -5673,7 +6155,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35000,
+    "p25": 40200,
+    "p75": 60900,
+    "p90": 74100,
+    "mean": 53300
    }
   },
   {
@@ -5725,7 +6212,12 @@
     "sector_label": "statlig sektor",
     "year": "2025",
     "median": 43600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37000,
+    "p25": 39000,
+    "p75": 46600,
+    "p90": 50700,
+    "mean": 43300
    }
   },
   {
@@ -5776,7 +6268,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 54200,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 40900,
+    "p25": 46500,
+    "p75": 63700,
+    "p90": 75100,
+    "mean": 56900
    }
   },
   {
@@ -5828,7 +6325,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 28600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 24100,
+    "p25": 26100,
+    "p75": 31100,
+    "p90": 33200,
+    "mean": 28700
    }
   },
   {
@@ -5885,7 +6387,12 @@
     "sector_label": "samtliga sektorer",
     "year": "2025",
     "median": 52500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44600,
+    "p75": 61100,
+    "p90": 69600,
+    "mean": 53800
    }
   },
   {
@@ -5929,7 +6436,10 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 46000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p25": 38000,
+    "p75": 56000,
+    "mean": 47700
    }
   },
   {
@@ -5986,7 +6496,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -6035,7 +6550,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
    }
   },
   {
@@ -6084,7 +6604,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -6128,7 +6653,12 @@
     "sector_label": "regionsektorn",
     "year": "2025",
     "median": 34300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29300,
+    "p25": 31500,
+    "p75": 37800,
+    "p90": 42000,
+    "mean": 35100
    }
   },
   {
@@ -6172,7 +6702,12 @@
     "sector_label": "regionsektorn",
     "year": "2025",
     "median": 41600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 34700,
+    "p25": 37400,
+    "p75": 46900,
+    "p90": 52800,
+    "mean": 42800
    }
   },
   {
@@ -6231,7 +6766,12 @@
     "sector_label": "statlig sektor",
     "year": "2025",
     "median": 47100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35000,
+    "p25": 40100,
+    "p75": 54900,
+    "p90": 61800,
+    "mean": 48200
    }
   },
   {
@@ -6283,7 +6823,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 27100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 23500,
+    "p25": 25400,
+    "p75": 30800,
+    "p90": 33800,
+    "mean": 28300
    }
   },
   {
@@ -6348,7 +6893,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 45300,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36600,
+    "p25": 40500,
+    "p75": 50000,
+    "p90": 55200,
+    "mean": 45700
    }
   },
   {
@@ -6400,7 +6950,12 @@
     "sector_label": "statlig sektor",
     "year": "2025",
     "median": 31100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 28100,
+    "p25": 29400,
+    "p75": 33300,
+    "p90": 36500,
+    "mean": 31800
    }
   },
   {
@@ -6465,7 +7020,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 49000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 40000,
+    "p25": 44400,
+    "p75": 53800,
+    "p90": 59000,
+    "mean": 49500
    }
   },
   {
@@ -6509,7 +7069,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 49600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37700,
+    "p25": 42500,
+    "p75": 57800,
+    "p90": 66700,
+    "mean": 51100
    }
   },
   {
@@ -6573,7 +7138,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
    }
   },
   {
@@ -6617,7 +7187,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -6676,7 +7251,12 @@
     "sector_label": "regionsektorn",
     "year": "2025",
     "median": 46100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 41600,
+    "p25": 43800,
+    "p75": 48600,
+    "p90": 51400,
+    "mean": 46500
    }
   },
   {
@@ -6725,7 +7305,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
    }
   },
   {
@@ -6784,7 +7369,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 41000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36000,
+    "p25": 38500,
+    "p75": 43200,
+    "p90": 45000,
+    "mean": 40800
    }
   },
   {
@@ -6828,7 +7418,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -6872,7 +7467,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -6917,7 +7517,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -6961,7 +7566,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7006,7 +7616,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7050,7 +7665,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7137,7 +7757,12 @@
     "sector_label": "samtliga sektorer",
     "year": "2025",
     "median": 37800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 31500,
+    "p25": 34400,
+    "p75": 42800,
+    "p90": 51700,
+    "mean": 40000
    }
   },
   {
@@ -7181,7 +7806,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7225,7 +7855,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7269,7 +7904,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7313,7 +7953,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7357,7 +8002,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7402,7 +8052,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7446,7 +8101,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7490,7 +8150,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7534,7 +8199,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7586,7 +8256,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 41700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 31800,
+    "p25": 36500,
+    "p75": 49500,
+    "p90": 60900,
+    "mean": 44600
    }
   },
   {
@@ -7630,7 +8305,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 38400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 26100,
+    "p25": 29800,
+    "p75": 49000,
+    "p90": 55000,
+    "mean": 40300
    }
   },
   {
@@ -7674,7 +8354,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7718,7 +8403,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7762,7 +8452,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -7806,7 +8501,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -7850,7 +8550,12 @@
     "sector_label": "regionsektorn",
     "year": "2025",
     "median": 33100,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 26700,
+    "p25": 29700,
+    "p75": 36800,
+    "p90": 40500,
+    "mean": 33600
    }
   },
   {
@@ -7907,7 +8612,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
    }
   },
   {
@@ -8001,7 +8711,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 36600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 32000,
+    "p25": 34100,
+    "p75": 39500,
+    "p90": 42200,
+    "mean": 37000
    }
   },
   {
@@ -8053,7 +8768,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 34000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 28700,
+    "p25": 30900,
+    "p75": 36000,
+    "p90": 41800,
+    "mean": 34200
    }
   },
   {
@@ -8102,7 +8822,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 56900,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
    }
   },
   {
@@ -8154,7 +8879,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 34000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 28700,
+    "p25": 30900,
+    "p75": 36000,
+    "p90": 41800,
+    "mean": 34200
    }
   },
   {
@@ -8206,7 +8936,10 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p25": 29600,
+    "p75": 39000,
+    "mean": 34800
    }
   },
   {
@@ -8258,7 +8991,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 33800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29700,
+    "p25": 31500,
+    "p75": 36400,
+    "p90": 39200,
+    "mean": 34200
    }
   },
   {
@@ -8302,7 +9040,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -8351,7 +9094,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
    }
   },
   {
@@ -8402,7 +9150,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 35200,
+    "p25": 42400,
+    "p75": 65100,
+    "p90": 78500,
+    "mean": 55700
    }
   },
   {
@@ -8446,7 +9199,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -8519,7 +9277,12 @@
     "sector_label": "kommunal sektor",
     "year": "2025",
     "median": 45000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 38500,
+    "p25": 42000,
+    "p75": 48200,
+    "p90": 51700,
+    "mean": 45000
    }
   },
   {
@@ -8563,7 +9326,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -8607,7 +9375,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -8651,7 +9424,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -8695,7 +9473,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 28700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 25100,
+    "p25": 27000,
+    "p75": 29800,
+    "p90": 32000,
+    "mean": 28600
    }
   },
   {
@@ -8744,7 +9527,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
    }
   },
   {
@@ -8788,7 +9576,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 53600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39800,
+    "p25": 46500,
+    "p75": 63000,
+    "p90": 73200,
+    "mean": 55900
    }
   },
   {
@@ -8832,7 +9625,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 31600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 24300,
+    "p25": 27100,
+    "p75": 37600,
+    "p90": 44600,
+    "mean": 33400
    }
   },
   {
@@ -8876,7 +9674,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 59500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 43500,
+    "p25": 50700,
+    "p75": 72000,
+    "p90": 87000,
+    "mean": 63300
    }
   },
   {
@@ -8920,7 +9723,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 42000,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 30500,
+    "p25": 37800,
+    "p75": 45800,
+    "p90": 49400,
+    "mean": 41100
    }
   },
   {
@@ -8986,7 +9794,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 70700,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 42600,
+    "p25": 55000,
+    "p75": 88400,
+    "p90": 120500,
+    "mean": 79300
    }
   },
   {
@@ -9038,7 +9851,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 49600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37700,
+    "p25": 42500,
+    "p75": 57800,
+    "p90": 66700,
+    "mean": 51100
    }
   },
   {
@@ -9090,7 +9908,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 49600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37700,
+    "p25": 42500,
+    "p75": 57800,
+    "p90": 66700,
+    "mean": 51100
    }
   },
   {
@@ -9188,7 +10011,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 49600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37700,
+    "p25": 42500,
+    "p75": 57800,
+    "p90": 66700,
+    "mean": 51100
    }
   },
   {
@@ -9240,7 +10068,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 29500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 27800,
+    "p25": 28000,
+    "p75": 31700,
+    "p90": 32400,
+    "mean": 30300
    }
   },
   {
@@ -9284,7 +10117,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 31600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 24300,
+    "p25": 27100,
+    "p75": 37600,
+    "p90": 44600,
+    "mean": 33400
    }
   },
   {
@@ -9341,7 +10179,12 @@
     "sector_label": "samtliga sektorer",
     "year": "2025",
     "median": 52500,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44600,
+    "p75": 61100,
+    "p90": 69600,
+    "mean": 53800
    }
   },
   {
@@ -9393,7 +10236,10 @@
     "sector_label": "samtliga sektorer",
     "year": "2025",
     "median": 46600,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 37500,
+    "p90": 65400,
+    "mean": 49900
    }
   },
   {
@@ -9442,7 +10288,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 50400,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
    }
   },
   {
@@ -9514,7 +10365,12 @@
     "sector_label": "privat sektor",
     "year": "2025",
     "median": 35800,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
    }
   },
   {
@@ -9601,7 +10457,12 @@
     "sector_label": "statlig sektor",
     "year": "2025",
     "median": 34900,
-    "source": "SCB TAB5932"
+    "source": "SCB TAB5932",
+    "p10": 31800,
+    "p25": 33200,
+    "p75": 37000,
+    "p90": 39300,
+    "mean": 35100
    }
   },
   {
@@ -9648,8 +10509,11 @@
  "scb_table": {
   "contents": {
    "median": "Medianlön",
-   "p10": "Månadslön, 10:e percentilen, 95 procent konfidensintervall",
-   "p90": "Månadslön, 90:e percentilen, 95 procent konfidensintervall"
+   "p10": "10:e percentilen",
+   "p25": "25:e percentilen",
+   "p75": "75:e percentilen",
+   "p90": "90:e percentilen",
+   "mean": "Månadslön"
   },
   "all_contents": [
    "Månadslön",

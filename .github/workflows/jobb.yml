@@ -58,6 +58,7 @@ jobs:
                   "id": str(h.get("id")),
                   "title": h.get("headline"),
                   "employer": emp.get("name") or emp.get("workplace"),
+                  "employer_url": emp.get("url"),
                   "municipality": addr.get("municipality"),
                   "region": addr.get("region"),
                   "published": h.get("publication_date"),

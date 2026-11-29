@@ -1,0 +1,1545 @@
+{
+ "ssyk": {
+  "31789763": {
+   "code": "4322",
+   "label": "Lager- och terminalpersonal",
+   "t": 1795985492.89568
+  },
+  "31789382": {
+   "code": "5343",
+   "label": "Personliga assistenter",
+   "t": 1795985496.987455
+  },
+  "31789196": {
+   "code": "2514",
+   "label": "Systemtestare och testledare",
+   "t": 1795985500.2248437
+  },
+  "31788541": {
+   "code": "2235",
+   "label": "Röntgensjuksköterskor",
+   "t": 1795985505.5832412
+  },
+  "31788410": {
+   "code": "4111",
+   "label": "Ekonomiassistenter m.fl.",
+   "t": 1795985508.7650232
+  },
+  "31788401": {
+   "code": "2341",
+   "label": "Grundskollärare",
+   "t": 1795985512.120277
+  },
+  "31788355": {
+   "code": "2341",
+   "label": "Grundskollärare",
+   "t": 1795985515.0827706
+  },
+  "31788248": {
+   "code": "1230",
+   "label": "Förvaltnings- och planeringschefer",
+   "t": 1795985517.9622324
+  },
+  "31788185": {
+   "code": "2211",
+   "label": "Specialistläkare",
+   "t": 1795985523.8575108
+  },
+  "31788187": {
+   "code": "2341",
+   "label": "Grundskollärare",
+   "t": 1795985528.134269
+  },
+  "31788183": {
+   "code": "5342",
+   "label": "Vårdare, boendestödjare",
+   "t": 1795985529.1226437
+  },
+  "31788169": {
+   "code": "2134",
+   "label": "Specialister och rådgivare inom lantbruk m.m.",
+   "t": 1795985532.711183
+  },
+  "31788104": {
+   "code": "2221",
+   "label": "Grundutbildade sjuksköterskor",
+   "t": 1795985536.9350276
+  },
+  "31788007": {
+   "code": "2320",
+   "label": "Lärare i yrkesämnen",
+   "t": 1795985540.3478649
+  },
+  "31787949": {
+   "code": "5152",
+   "label": "Fastighetsskötare",
+   "t": 1795985545.7152972
+  },
+  "31787685": {
+   "code": "3512",
+   "label": "Supporttekniker, IT",
+   "t": 1795985555.738552
+  },
+  "31787625": {
+   "code": "2414",
+   "label": "Traders och fondförvaltare",
+   "t": 1795985558.5906854
+  },
+  "31787481": {
+   "code": "2511",
+   "label": "Systemanalytiker och IT-arkitekter m.fl.",
+   "t": 1795985564.3285928
+  },
+  "31787426": {
+   "code": "2661",
+   "label": "Socialsekreterare",
+   "t": 1795985567.0383668
+  },
+  "31787393": {
+   "code": "1410",
+   "label": "Chefer inom grund- och gymnasieskola samt vuxenutbildning",
+   "t": 1795985570.0323493
+  },
+  "31787302": {
+   "code": "5312",
+   "label": "Elevassistenter m.fl.",
+   "t": 1795985572.9625304
+  },
+  "31787187": {
+   "code": "2511",
+   "label": "Systemanalytiker och IT-arkitekter m.fl.",
+   "t": 1795985577.1056352
+  },
+  "31787149": {
+   "code": "2219",
+   "label": "Övriga läkare",
+   "t": 1795985579.958047
+  },
+  "31787033": {
+   "code": "3323",
+   "label": "Inköpare och upphandlare",
+   "t": 1795985582.8592541
+  },
+  "31787023": {
+   "code": "2314",
+   "label": "Doktorander",
+   "t": 1795985585.5832787
+  },
+  "31786896": {
+   "code": "2423",
+   "label": "Personal- och HR-specialister",
+   "t": 1795985592.188604
+  },
+  "31786638": {
+   "code": "2341",
+   "label": "Grundskollärare",
+   "t": 1795985601.2903934
+  },
+  "31786619": {
+   "code": "3113",
+   "label": "Ingenjörer och tekniker inom elektroteknik",
+   "t": 1795985602.1023386
+  },
+  "31786499": {
+   "code": "2142",
+   "label": "Civilingenjörsyrken inom bygg och anläggning",
+   "t": 1795985604.9828634
+  },
+  "31786351": {
+   "code": "2221",
+   "label": "Grundutbildade sjuksköterskor",
+   "t": 1795985607.7081726
+  },
+  "31786311": {
+   "code": "1520",
+   "label": "Chefer inom socialt och kurativt arbete",
+   "t": 1795985610.604898
+  },
+  "31786122": {
+   "code": "5343",
+   "label": "Personliga assistenter",
+   "t": 1795985611.5698931
+  },
+  "31786118": {
+   "code": "5343",
+   "label": "Personliga assistenter",
+   "t": 1795985612.550181
+  },
+  "31786058": {
+   "code": "2622",
+   "label": "Bibliotekarier och arkivarier",
+   "t": 1795985615.418343
+  },
+  "31785910": {
+   "code": "2341",
+   "label": "Grundskollärare",
+   "t": 1795985618.3281891
+  },
+  "31785733": {
+   "code": "2131",
+   "label": "Cell- och molekylärbiologer m.fl.",
+   "t": 1795985619.3112497
+  },
+  "31785693": {
+   "code": "2519",
+   "label": "Övriga IT-specialister",
+   "t": 1795985622.2027001
+  },
+  "31785590": {
+   "code": "2143",
+   "label": "Civilingenjörsyrken inom elektroteknik",
+   "t": 1795985625.8257523
+  },
+  "31785474": {
+   "code": "1510",
+   "label": "Chefer inom hälso- och sjukvård",
+   "t": 1795985629.517442
+  },
+  "31785438": {
+   "code": "3513",
+   "label": "Systemadministratörer",
+   "t": 1795985630.32667
+  },
+  "31785392": {
+   "code": "3112",
+   "label": "Ingenjörer och tekniker inom bygg och anläggning",
+   "t": 1795985634.667494
+  },
+  "31785418": {
+   "code": "2622",
+   "label": "Bibliotekarier och arkivarier",
+   "t": 1795985638.9916625
+  },
+  "31785412": {
+   "code": "4222",
+   "label": "Kundtjänstpersonal",
+   "t": 1795985639.974422
+  },
+  "31785399": {
+   "code": "9120",
+   "label": "Bilrekonditionerare, fönsterputsare m.fl.",
+   "t": 1795985642.8832366
+  },
+  "31785208": {
+   "code": "2341",
+   "label": "Grundskollärare",
+   "t": 1795985646.018013
+  },
+  "31785165": {
+   "code": "3322",
+   "label": "Företagssäljare",
+   "t": 1795985646.9754524
+  },
+  "31785122": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985650.3789504
+  },
+  "31785059": {
+   "code": "2221",
+   "label": "Grundutbildade sjuksköterskor",
+   "t": 1795985654.3883061
+  },
+  "31784837": {
+   "code": "1510",
+   "label": "Chefer inom hälso- och sjukvård",
+   "t": 1795985655.355719
+  },
+  "31784765": {
+   "code": "1220",
+   "label": "Personal- och HR-chefer",
+   "t": 1795985656.1675465
+  },
+  "31784742": {
+   "code": "2512",
+   "label": "Mjukvaru- och systemutvecklare m.fl.",
+   "t": 1795985657.0202255
+  },
+  "31784622": {
+   "code": "5321",
+   "label": "Undersköterskor, hemtjänst, hemsjukvård, äldreboende och habilitering",
+   "t": 1795985658.0126302
+  },
+  "31784490": {
+   "code": "2341",
+   "label": "Grundskollärare",
+   "t": 1795985660.7796578
+  },
+  "31524188": {
+   "code": "2341",
+   "label": "Grundskollärare",
+   "t": 1795985661.591648
+  },
+  "31784398": {
+   "code": "7522",
+   "label": "Fin-, inrednings- och möbelsnickare",
+   "t": 1795985662.3987486
+  },
+  "31784392": {
+   "code": "2422",
+   "label": "Planerare och utredare m.fl.",
+   "t": 1795985665.2608733
+  },
+  "31769384": {
+   "code": "3113",
+   "label": "Ingenjörer och tekniker inom elektroteknik",
+   "t": 1795985668.6685576
+  },
+  "31784204": {
+   "code": "1120",
+   "label": "Verkställande direktörer m.fl.",
+   "t": 1795985669.6447747
+  },
+  "31784122": {
+   "code": "2422",
+   "label": "Planerare och utredare m.fl.",
+   "t": 1795985674.4452937
+  },
+  "31784076": {
+   "code": "2431",
+   "label": "Marknadsanalytiker och marknadsförare m.fl.",
+   "t": 1795985678.256834
+  },
+  "31784058": {
+   "code": "2511",
+   "label": "Systemanalytiker och IT-arkitekter m.fl.",
+   "t": 1795985681.4822788
+  },
+  "31783998": {
+   "code": "2431",
+   "label": "Marknadsanalytiker och marknadsförare m.fl.",
+   "t": 1795985682.559489
+  },
+  "31783717": {
+   "code": "1230",
+   "label": "Förvaltnings- och planeringschefer",
+   "t": 1795985683.5464246
+  },
+  "31783627": {
+   "code": "1530",
+   "label": "Chefer inom äldreomsorg",
+   "t": 1795985686.9621868
+  },
+  "31783625": {
+   "code": "5321",
+   "label": "Undersköterskor, hemtjänst, hemsjukvård, äldreboende och habilitering",
+   "t": 1795985687.9336715
+  },
+  "31783478": {
+   "code": "5343",
+   "label": "Personliga assistenter",
+   "t": 1795985693.082366
+  },
+  "31783466": {
+   "code": "2341",
+   "label": "Grundskollärare",
+   "t": 1795985694.1064703
+  },
+  "31783383": {
+   "code": "2422",
+   "label": "Planerare och utredare m.fl.",
+   "t": 1795985695.0605605
+  },
+  "31783334": {
+   "code": "3322",
+   "label": "Företagssäljare",
+   "t": 1795985695.9571745
+  },
+  "31783297": {
+   "code": "2313",
+   "label": "Forskarassistenter m.fl.",
+   "t": 1795985696.9211075
+  },
+  "31783274": {
+   "code": "2143",
+   "label": "Civilingenjörsyrken inom elektroteknik",
+   "t": 1795985699.6927056
+  },
+  "31783159": {
+   "code": "5311",
+   "label": "Barnskötare",
+   "t": 1795985700.7040632
+  },
+  "31782844": {
+   "code": "3513",
+   "label": "Systemadministratörer",
+   "t": 1795985705.5076056
+  },
+  "31782557": {
+   "code": "5323",
+   "label": "Undersköterskor, vård- och specialavdelning och mottagning",
+   "t": 1795985706.4630103
+  },
+  "31782533": {
+   "code": "2221",
+   "label": "Grundutbildade sjuksköterskor",
+   "t": 1795985710.4771848
+  },
+  "31782507": {
+   "code": "2422",
+   "label": "Planerare och utredare m.fl.",
+   "t": 1795985711.4406927
+  },
+  "31782495": {
+   "code": "5312",
+   "label": "Elevassistenter m.fl.",
+   "t": 1795985714.3054755
+  },
+  "31782491": {
+   "code": "2423",
+   "label": "Personal- och HR-specialister",
+   "t": 1795985715.2615697
+  },
+  "31782405": {
+   "code": "6121",
+   "label": "Uppfödare och skötare av lantbrukets husdjur",
+   "t": 1795985716.0726979
+  },
+  "31782305": {
+   "code": "3112",
+   "label": "Ingenjörer och tekniker inom bygg och anläggning",
+   "t": 1795985720.9332032
+  },
+  "31782235": {
+   "code": "2423",
+   "label": "Personal- och HR-specialister",
+   "t": 1795985724.332748
+  },
+  "31782108": {
+   "code": "2224",
+   "label": "Distriktssköterskor",
+   "t": 1795985725.287204
+  },
+  "31781898": {
+   "code": "2272",
+   "label": "Fysioterapeuter och sjukgymnaster",
+   "t": 1795985729.9662702
+  },
+  "31781827": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985732.6898484
+  },
+  "31781799": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985733.720341
+  },
+  "31781814": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985734.6995265
+  },
+  "31781797": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985735.6778383
+  },
+  "31781793": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985736.4913657
+  },
+  "31781764": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985737.4566302
+  },
+  "31781762": {
+   "code": "3359",
+   "label": "Övriga handläggare",
+   "t": 1795985738.4137943
+  },
+  "31781757": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985743.6383586
+  },
+  "31781751": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985744.5980659
+  },
+  "31781738": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985745.4183629
+  },
+  "31781722": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985746.2369652
+  },
+  "31781720": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985747.2719412
+  },
+  "31781710": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985748.2546997
+  },
+  "31781700": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985749.2196963
+  },
+  "31781641": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985750.2021422
+  },
+  "31781639": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985751.1712608
+  },
+  "31781669": {
+   "code": "3314",
+   "label": "Skadereglerare och värderare",
+   "t": 1795985752.0413432
+  },
+  "31781581": {
+   "code": "3332",
+   "label": "Evenemangs- och reseproducenter m.fl.",
+   "t": 1795985755.258922
+  },
+  "31781630": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985760.2994409
+  },
+  "31781566": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985761.255677
+  },
+  "31781487": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985762.2189848
+  },
+  "31781474": {
+   "code": "2423",
+   "label": "Personal- och HR-specialister",
+   "t": 1795985763.2038589
+  },
+  "31781388": {
+   "code": "4119",
+   "label": "Övriga kontorsassistenter och sekreterare",
+   "t": 1795985764.1627219
+  },
+  "31781377": {
+   "code": "3411",
+   "label": "Behandlingsassistenter och socialpedagoger m.fl.",
+   "t": 1795985767.0545807
+  },
+  "31781358": {
+   "code": "7522",
+   "label": "Fin-, inrednings- och möbelsnickare",
+   "t": 1795985767.8863957
+  },
+  "31781325": {
+   "code": "7522",
+   "label": "Fin-, inrednings- och möbelsnickare",
+   "t": 1795985768.72277
+  },
+  "31781214": {
+   "code": "2342",
+   "label": "Fritidspedagoger",
+   "t": 1795985769.6772768
+  },
+  "31781173": {
+   "code": "5321",
+   "label": "Undersköterskor, hemtjänst, hemsjukvård, äldreboende och habilitering",
+   "t": 1795985772.5734675
+  },
+  "31781123": {
+   "code": "2423",
+   "label": "Personal- och HR-specialister",
+   "t": 1795985773.5310543
+  },
+  "31780997": {
+   "code": "2431",
+   "label": "Marknadsanalytiker och marknadsförare m.fl.",
+   "t": 1795985774.5630543
+  },
+  "31780961": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985775.5495036
+  },
+  "31780788": {
+   "code": "2330",
+   "label": "Gymnasielärare",
+   "t": 1795985776.5283666
+  },
+  "31780755": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985779.3851666
+  },
+  "31780726": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985780.3454895
+  },
+  "31780715": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985781.3305013
+  },
+  "31780643": {
+   "code": "9111",
+   "label": "Städare",
+   "t": 1795985782.1592908
+  },
+  "31780543": {
+   "code": "2512",
+   "label": "Mjukvaru- och systemutvecklare m.fl.",
+   "t": 1795985782.9682956
+  },
+  "31780492": {
+   "code": "4222",
+   "label": "Kundtjänstpersonal",
+   "t": 1795985783.833315
+  },
+  "31780477": {
+   "code": "2412",
+   "label": "Controller",
+   "t": 1795985784.670807
+  },
+  "31780430": {
+   "code": "2341",
+   "label": "Grundskollärare",
+   "t": 1795985787.383535
+  },
+  "31780318": {
+   "code": "1230",
+   "label": "Förvaltnings- och planeringschefer",
+   "t": 1795985788.3615968
+  },
+  "31780262": {
+   "code": "3112",
+   "label": "Ingenjörer och tekniker inom bygg och anläggning",
+   "t": 1795985789.1729858
+  },
+  "31780273": {
+   "code": "3112",
+   "label": "Ingenjörer och tekniker inom bygg och anläggning",
+   "t": 1795985790.0057344
+  },
+  "31780161": {
+   "code": "3112",
+   "label": "Ingenjörer och tekniker inom bygg och anläggning",
+   "t": 1795985791.0078816
+  },
+  "31780055": {
+   "code": "8321",
+   "label": "Taxiförare m.fl.",
+   "t": 1795985791.8252196
+  },
+  "31780048": {
+   "code": "4222",
+   "label": "Kundtjänstpersonal",
+   "t": 1795985795.2863512
+  },
+  "31779710": {
+   "code": "2183",
+   "label": "Specialister inom miljöskydd och miljöteknik",
+   "t": 1795985796.2527783
+  },
+  "31779484": {
+   "code": "5412",
+   "label": "Kriminalvårdare",
+   "t": 1795985800.022752
+  },
+  "31779476": {
+   "code": "1520",
+   "label": "Chefer inom socialt och kurativt arbete",
+   "t": 1795985803.4296985
+  }
+ },
+ "salary": {
+  "4322|privat": {
+   "ssyk": "4322",
+   "occupation": "Lager- och terminalpersonal",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 33500,
+   "source": "SCB TAB5932",
+   "p10": 300,
+   "p90": 600,
+   "t": 1795985496.0686872
+  },
+  "5343|privat": {
+   "ssyk": "5343",
+   "occupation": "Personliga assistenter",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 31500,
+   "source": "SCB TAB5932",
+   "p10": 400,
+   "p90": 200,
+   "t": 1795985499.3148544
+  },
+  "2514|privat": {
+   "ssyk": "2514",
+   "occupation": "Systemtestare och testledare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 47200,
+   "source": "SCB TAB5932",
+   "p10": null,
+   "p90": 4000,
+   "t": 1795985502.5759583
+  },
+  "3333|privat": {
+   "ssyk": "3333",
+   "occupation": "Arbetsförmedlare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 35800,
+   "source": "SCB TAB5932",
+   "p10": 2900,
+   "p90": 1300,
+   "t": 1795985504.4853106
+  },
+  "2235|region": {
+   "ssyk": "2235",
+   "occupation": "Röntgensjuksköterskor",
+   "sector": "region",
+   "sector_label": "regionsektorn",
+   "year": "2025",
+   "median": 42300,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985507.8124251
+  },
+  "4111|privat": {
+   "ssyk": "4111",
+   "occupation": "Ekonomiassistenter m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 38000,
+   "source": "SCB TAB5932",
+   "p10": 1400,
+   "p90": 1200,
+   "t": 1795985511.2074032
+  },
+  "2341|privat": {
+   "ssyk": "2341",
+   "occupation": "Grundskollärare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 42000,
+   "source": "SCB TAB5932",
+   "p10": 2100,
+   "p90": 600,
+   "t": 1795985513.9726539
+  },
+  "2341|kommunal": {
+   "ssyk": "2341",
+   "occupation": "Grundskollärare",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 42100,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985516.9019177
+  },
+  "1230|privat": {
+   "ssyk": "1230",
+   "occupation": "Förvaltnings- och planeringschefer",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 70700,
+   "source": "SCB TAB5932",
+   "p10": 2100,
+   "p90": 8800,
+   "t": 1795985522.917654
+  },
+  "2211|privat": {
+   "ssyk": "2211",
+   "occupation": "Specialistläkare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 97700,
+   "source": "SCB TAB5932",
+   "p10": null,
+   "p90": 5600,
+   "t": 1795985527.05068
+  },
+  "5342|privat": {
+   "ssyk": "5342",
+   "occupation": "Vårdare, boendestödjare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 32100,
+   "source": "SCB TAB5932",
+   "p10": 500,
+   "p90": 700,
+   "t": 1795985531.6298335
+  },
+  "2134|privat": {
+   "ssyk": "2134",
+   "occupation": "Specialister och rådgivare inom lantbruk m.m.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 43500,
+   "source": "SCB TAB5932",
+   "p10": 1000,
+   "p90": 2200,
+   "t": 1795985535.86869
+  },
+  "2221|region": {
+   "ssyk": "2221",
+   "occupation": "Grundutbildade sjuksköterskor",
+   "sector": "region",
+   "sector_label": "regionsektorn",
+   "year": "2025",
+   "median": 41600,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985539.291369
+  },
+  "2320|kommunal": {
+   "ssyk": "2320",
+   "occupation": "Lärare i yrkesämnen",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 43400,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985542.6766586
+  },
+  "2515|privat": {
+   "ssyk": "2515",
+   "occupation": "Systemförvaltare m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 53600,
+   "source": "SCB TAB5932",
+   "p10": 7000,
+   "p90": 1200,
+   "t": 1795985544.6290028
+  },
+  "5152|privat": {
+   "ssyk": "5152",
+   "occupation": "Fastighetsskötare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 34000,
+   "source": "SCB TAB5932",
+   "p10": 700,
+   "p90": 1000,
+   "t": 1795985548.981454
+  },
+  "3449|privat": {
+   "ssyk": "3449",
+   "occupation": "Övriga utbildare och instruktörer",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 40600,
+   "source": "SCB TAB5932",
+   "p10": null,
+   "p90": 3000,
+   "t": 1795985551.9302773
+  },
+  "2421|kommunal": {
+   "ssyk": "2421",
+   "occupation": "Lednings- och organisationsutvecklare",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 49000,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985554.681924
+  },
+  "3512|privat": {
+   "ssyk": "3512",
+   "occupation": "Supporttekniker, IT",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 38500,
+   "source": "SCB TAB5932",
+   "p10": 800,
+   "p90": 1500,
+   "t": 1795985557.5322018
+  },
+  "2414|privat": {
+   "ssyk": "2414",
+   "occupation": "Traders och fondförvaltare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 86900,
+   "source": "SCB TAB5932",
+   "p10": 3100,
+   "p90": 0,
+   "t": 1795985560.861158
+  },
+  "2515|kommunal": {
+   "ssyk": "2515",
+   "occupation": "Systemförvaltare m.fl.",
+   "sector": "alla",
+   "sector_label": "samtliga sektorer",
+   "year": "2025",
+   "median": 52500,
+   "source": "SCB TAB5932",
+   "p10": 4900,
+   "p90": 900,
+   "t": 1795985563.2184505
+  },
+  "2511|privat": {
+   "ssyk": "2511",
+   "occupation": "Systemanalytiker och IT-arkitekter m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 60000,
+   "source": "SCB TAB5932",
+   "p10": 1500,
+   "p90": 1800,
+   "t": 1795985566.1013222
+  },
+  "2661|privat": {
+   "ssyk": "2661",
+   "occupation": "Socialsekreterare",
+   "sector": "alla",
+   "sector_label": "samtliga sektorer",
+   "year": "2025",
+   "median": 41200,
+   "source": "SCB TAB5932",
+   "p10": 200,
+   "p90": 400,
+   "t": 1795985568.8833337
+  },
+  "2423|kommunal": {
+   "ssyk": "2423",
+   "occupation": "Personal- och HR-specialister",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 45300,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985571.9054124
+  },
+  "5312|privat": {
+   "ssyk": "5312",
+   "occupation": "Elevassistenter m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 27100,
+   "source": "SCB TAB5932",
+   "p10": 600,
+   "p90": 1500,
+   "t": 1795985576.1731515
+  },
+  "2421|privat": {
+   "ssyk": "2421",
+   "occupation": "Lednings- och organisationsutvecklare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 56900,
+   "source": "SCB TAB5932",
+   "p10": 2000,
+   "p90": 2800,
+   "t": 1795985578.8916917
+  },
+  "2219|region": {
+   "ssyk": "2219",
+   "occupation": "Övriga läkare",
+   "sector": "region",
+   "sector_label": "regionsektorn",
+   "year": "2025",
+   "median": 47000,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985581.7942684
+  },
+  "3323|statlig": {
+   "ssyk": "3323",
+   "occupation": "Inköpare och upphandlare",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 48400,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985584.6630485
+  },
+  "2314|statlig": {
+   "ssyk": "2314",
+   "occupation": "Doktorander",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 33700,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985589.3626916
+  },
+  "3411|kommunal": {
+   "ssyk": "3411",
+   "occupation": "Behandlingsassistenter och socialpedagoger m.fl.",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 36600,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985591.2553146
+  },
+  "2423|privat": {
+   "ssyk": "2423",
+   "occupation": "Personal- och HR-specialister",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 50400,
+   "source": "SCB TAB5932",
+   "p10": 1800,
+   "p90": 4000,
+   "t": 1795985595.5366378
+  },
+  "2512|privat": {
+   "ssyk": "2512",
+   "occupation": "Mjukvaru- och systemutvecklare m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 53600,
+   "source": "SCB TAB5932",
+   "p10": 1200,
+   "p90": 1500,
+   "t": 1795985598.468322
+  },
+  "3411|privat": {
+   "ssyk": "3411",
+   "occupation": "Behandlingsassistenter och socialpedagoger m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 36400,
+   "source": "SCB TAB5932",
+   "p10": 1200,
+   "p90": 1900,
+   "t": 1795985600.3786097
+  },
+  "3113|privat": {
+   "ssyk": "3113",
+   "occupation": "Ingenjörer och tekniker inom elektroteknik",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 49600,
+   "source": "SCB TAB5932",
+   "p10": 1000,
+   "p90": 2200,
+   "t": 1795985603.9238412
+  },
+  "2142|privat": {
+   "ssyk": "2142",
+   "occupation": "Civilingenjörsyrken inom bygg och anläggning",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 51100,
+   "source": "SCB TAB5932",
+   "p10": 2100,
+   "p90": 3100,
+   "t": 1795985606.7928827
+  },
+  "2221|kommunal": {
+   "ssyk": "2221",
+   "occupation": "Grundutbildade sjuksköterskor",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 44300,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985609.5065494
+  },
+  "3333|kommunal": {
+   "ssyk": "3333",
+   "occupation": "Arbetsförmedlare",
+   "sector": "alla",
+   "sector_label": "samtliga sektorer",
+   "year": "2025",
+   "median": 36200,
+   "source": "SCB TAB5932",
+   "p10": 900,
+   "p90": 400,
+   "t": 1795985614.337163
+  },
+  "2622|kommunal": {
+   "ssyk": "2622",
+   "occupation": "Bibliotekarier och arkivarier",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 37300,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985617.1978552
+  },
+  "2131|statlig": {
+   "ssyk": "2131",
+   "occupation": "Cell- och molekylärbiologer m.fl.",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 44500,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985621.1174955
+  },
+  "2519|privat": {
+   "ssyk": "2519",
+   "occupation": "Övriga IT-specialister",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 56700,
+   "source": "SCB TAB5932",
+   "p10": 1600,
+   "p90": 3000,
+   "t": 1795985624.9139724
+  },
+  "2143|privat": {
+   "ssyk": "2143",
+   "occupation": "Civilingenjörsyrken inom elektroteknik",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 54200,
+   "source": "SCB TAB5932",
+   "p10": 800,
+   "p90": 2000,
+   "t": 1795985628.4617083
+  },
+  "3513|privat": {
+   "ssyk": "3513",
+   "occupation": "Systemadministratörer",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 46000,
+   "source": "SCB TAB5932",
+   "p10": null,
+   "p90": 1600,
+   "t": 1795985633.6134026
+  },
+  "3112|kommunal": {
+   "ssyk": "3112",
+   "occupation": "Ingenjörer och tekniker inom bygg och anläggning",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 48300,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985637.9190257
+  },
+  "4222|privat": {
+   "ssyk": "4222",
+   "occupation": "Kundtjänstpersonal",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 31600,
+   "source": "SCB TAB5932",
+   "p10": 200,
+   "p90": 700,
+   "t": 1795985641.7893465
+  },
+  "9120|privat": {
+   "ssyk": "9120",
+   "occupation": "Bilrekonditionerare, fönsterputsare och övriga rengöringsarbetare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 30600,
+   "source": "SCB TAB5932",
+   "p10": 2900,
+   "p90": 2900,
+   "t": 1795985645.091894
+  },
+  "3322|privat": {
+   "ssyk": "3322",
+   "occupation": "Företagssäljare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 50300,
+   "source": "SCB TAB5932",
+   "p10": 900,
+   "p90": 2000,
+   "t": 1795985649.3242862
+  },
+  "9111|privat": {
+   "ssyk": "9111",
+   "occupation": "Städare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 28700,
+   "source": "SCB TAB5932",
+   "p10": 600,
+   "p90": 400,
+   "t": 1795985653.3333251
+  },
+  "5321|privat": {
+   "ssyk": "5321",
+   "occupation": "Undersköterskor, hemtjänst, hemsjukvård och äldreboende",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 31700,
+   "source": "SCB TAB5932",
+   "p10": 300,
+   "p90": 400,
+   "t": 1795985659.8113124
+  },
+  "7522|privat": {
+   "ssyk": "7522",
+   "occupation": "Fin-, inrednings- och möbelsnickare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 34000,
+   "source": "SCB TAB5932",
+   "p10": 1800,
+   "p90": 1000,
+   "t": 1795985664.1782222
+  },
+  "2422|kommunal": {
+   "ssyk": "2422",
+   "occupation": "Planerare och utredare m.fl.",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 42600,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985667.7488537
+  },
+  "1120|privat": {
+   "ssyk": "1120",
+   "occupation": "Verkställande direktörer m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 68400,
+   "source": "SCB TAB5932",
+   "p10": 4800,
+   "p90": 11700,
+   "t": 1795985673.4910116
+  },
+  "2422|privat": {
+   "ssyk": "2422",
+   "occupation": "Planerare och utredare m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 49000,
+   "source": "SCB TAB5932",
+   "p10": 1500,
+   "p90": 3300,
+   "t": 1795985677.1723604
+  },
+  "2431|privat": {
+   "ssyk": "2431",
+   "occupation": "Marknadsanalytiker och marknadsförare m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 53000,
+   "source": "SCB TAB5932",
+   "p10": 3600,
+   "p90": 3800,
+   "t": 1795985680.5645282
+  },
+  "3339|privat": {
+   "ssyk": "3339",
+   "occupation": "Övriga förmedlare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 40900,
+   "source": "SCB TAB5932",
+   "p10": 2000,
+   "p90": 5200,
+   "t": 1795985685.8415668
+  },
+  "5321|kommunal": {
+   "ssyk": "5321",
+   "occupation": "Undersköterskor, hemtjänst, hemsjukvård och äldreboende",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 33800,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985692.1590226
+  },
+  "2313|statlig": {
+   "ssyk": "2313",
+   "occupation": "Forskarassistenter m.fl.",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 43600,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985698.7197304
+  },
+  "5311|kommunal": {
+   "ssyk": "5311",
+   "occupation": "Barnskötare",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 28600,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985704.441174
+  },
+  "5323|region": {
+   "ssyk": "5323",
+   "occupation": "Undersköterskor, vård- och specialavdelning",
+   "sector": "region",
+   "sector_label": "regionsektorn",
+   "year": "2025",
+   "median": 34300,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985709.4243653
+  },
+  "2422|statlig": {
+   "ssyk": "2422",
+   "occupation": "Planerare och utredare m.fl.",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 47100,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985713.2394085
+  },
+  "6121|statlig": {
+   "ssyk": "6121",
+   "occupation": "Uppfödare och skötare av lantbrukets husdjur",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 31100,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985720.0241446
+  },
+  "3112|privat": {
+   "ssyk": "3112",
+   "occupation": "Ingenjörer och tekniker inom bygg och anläggning",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 49600,
+   "source": "SCB TAB5932",
+   "p10": 700,
+   "p90": 3100,
+   "t": 1795985723.1883109
+  },
+  "2224|region": {
+   "ssyk": "2224",
+   "occupation": "Distriktssköterskor",
+   "sector": "region",
+   "sector_label": "regionsektorn",
+   "year": "2025",
+   "median": 46100,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985728.9110131
+  },
+  "2272|kommunal": {
+   "ssyk": "2272",
+   "occupation": "Sjukgymnaster",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 41000,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985731.7408607
+  },
+  "3359|kommunal": {
+   "ssyk": "3359",
+   "occupation": "Övriga handläggare",
+   "sector": "alla",
+   "sector_label": "samtliga sektorer",
+   "year": "2025",
+   "median": 37800,
+   "source": "SCB TAB5932",
+   "p10": 200,
+   "p90": 900,
+   "t": 1795985742.717325
+  },
+  "3314|privat": {
+   "ssyk": "3314",
+   "occupation": "Skadereglerare och värderare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 41700,
+   "source": "SCB TAB5932",
+   "p10": 600,
+   "p90": 2200,
+   "t": 1795985754.3288903
+  },
+  "3332|privat": {
+   "ssyk": "3332",
+   "occupation": "Evenemangs- och reseproducenter m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 38400,
+   "source": "SCB TAB5932",
+   "p10": 1900,
+   "p90": 3800,
+   "t": 1795985759.2105772
+  },
+  "4119|region": {
+   "ssyk": "4119",
+   "occupation": "Övriga kontorsassistenter och sekreterare",
+   "sector": "region",
+   "sector_label": "regionsektorn",
+   "year": "2025",
+   "median": 33100,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985765.99725
+  },
+  "2342|privat": {
+   "ssyk": "2342",
+   "occupation": "Fritidspedagoger",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 35600,
+   "source": "SCB TAB5932",
+   "p10": null,
+   "p90": 2700,
+   "t": 1795985771.5153039
+  },
+  "2330|kommunal": {
+   "ssyk": "2330",
+   "occupation": "Gymnasielärare",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 45000,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985778.319002
+  },
+  "2412|privat": {
+   "ssyk": "2412",
+   "occupation": "Controller",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 59500,
+   "source": "SCB TAB5932",
+   "p10": 1600,
+   "p90": 7100,
+   "t": 1795985786.4674249
+  },
+  "8321|privat": {
+   "ssyk": "8321",
+   "occupation": "Taxiförare m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 29500,
+   "source": "SCB TAB5932",
+   "p10": 1300,
+   "p90": 1000,
+   "t": 1795985794.2042632
+  },
+  "2183|statlig": {
+   "ssyk": "2183",
+   "occupation": "Specialister inom miljöskydd och miljöteknik",
+   "sector": "alla",
+   "sector_label": "samtliga sektorer",
+   "year": "2025",
+   "median": 46600,
+   "source": "SCB TAB5932",
+   "p10": 2600,
+   "p90": 3800,
+   "t": 1795985798.939205
+  },
+  "5412|statlig": {
+   "ssyk": "5412",
+   "occupation": "Kriminalvårdare",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 34900,
+   "source": "SCB TAB5932",
+   "p10": 0,
+   "p90": 0,
+   "t": 1795985802.3538873
+  }
+ },
+ "table": {
+  "v2": "TAB5932"
+ }
+}

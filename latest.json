@@ -1,7 +1,484 @@
 {
- "updated": "2026-11-30T15:31:39+00:00",
- "count": 203,
+ "updated": "2026-12-01T05:48:21+00:00",
+ "count": 207,
  "ads": [
+  {
+   "id": "31785764",
+   "title": "Sales Representative",
+   "employer": "Capgemini Sverige AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-01T00:00:00",
+   "deadline": "2026-12-31",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
+   "salary": "Fast och rörlig lön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "UXKZ_3zZ_ipB",
+    "label": "Systemanalytiker och IT-arkitekter m.fl.",
+    "legacy_ams_taxonomy_id": "2511"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.capgemini.com/se-en/careers/join-capgemini/job-search/?country_code=se-en&country_name=Sweden&size=15",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31785764",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Om jobbet \nCapgemini strävar efter att vara en lyhörd organisation som verkligen månar om dig som individ och låter dig utvecklas både inom din roll och som person. Över 300 000 medarbetare i över 40 länder och kunder inom alla branscher. Låter det stort och opersonligt? Det är det inte. Vi erbjuder snarare det bästa av två världar. Globala muskler lokalt förankrade i svenskt affärsliv, i en familjär gemenskap. \nArbetsuppgifter\nSom Sales Representative på Capgemini är du en del av vårt säljteam och arbetar med att proaktivt forma, utveckla samt vidareutveckla kundrelationer. Rollen ger dig en möjlighet att utmana och utveckla din förmåga för affärsutveckling. Som anställd inom säljorganisationen på Capgemini så kan du förvänta dig en internationell arbetsmiljö med fantastiska kollegor där du får stötta våra kunder i deras digitaliseringsresa. \nIdag jobbar vi mot flertalet industrier i våra olika affärsenheter; Financial Services, Cloud and Infrastructure Services, Digital Customer Experience, Cloud & Customized Applications, Packaged Based Solutions samt Insights and Data. \nEfterfrågad erfarenhet\nSom person är du positiv, utåtriktad och kommunikativ med flerårig erfarenhet av arbete inom sälj med fokus på en produktportfolie inom cloud och infrastruktur. Du är visionär och samtidigt strukturerad och känner dig bekväm och drivande i dialogen med både kund och kollegor.",
+   "scb_salary": {
+    "ssyk": "2511",
+    "occupation": "Systemanalytiker och IT-arkitekter m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 60000,
+    "source": "SCB TAB5932",
+    "p10": 43800,
+    "p25": 52500,
+    "p75": 70900,
+    "p90": 81300,
+    "mean": 62300
+   }
+  },
+  {
+   "id": "31785736",
+   "title": "IT-konsult",
+   "employer": "Capgemini Sverige AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-01T00:00:00",
+   "deadline": "2026-12-31",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
+   "salary": "Fast och rörlig lön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "UXKZ_3zZ_ipB",
+    "label": "Systemanalytiker och IT-arkitekter m.fl.",
+    "legacy_ams_taxonomy_id": "2511"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.capgemini.com/se-en/careers/join-capgemini/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31785736",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Om jobbet\nCapgemini strävar efter att vara en lyhörd organisation som verkligen månar om dig som individ och låter dig utvecklas både inom din roll och som person. Över 300 000 medarbetare i över 40 länder och kunder inom alla branscher. Låter det stort och opersonligt? Det är det inte. Vi erbjuder snarare det bästa av två världar. Globala muskler lokalt förankrade i svenskt affärsliv, i en familjär gemenskap.\nTillsammans sitter vi på en kompetens och projekterfarenhet som få andra kan matcha. Att du kan kontakta vem som helst av dina kollegor i världen med vilken fråga du än har låter som en klyscha, men så ser vardagen ut på Capgemini. Vi är varandras bästa coacher.\nArbetsuppgifter:\nSom IT-konsult arbetar du i projekt som till exempel kan handla om allt från att ta fram digitala tjänster, implementation av IT-projekt i verksamheten och rena IT- utvecklingsprojekt.\nIdag jobbar vi mot flertalet industrier i våra olika affärsenheter och söker ständigt nya kollegor inom; Financial Services, Cloud and Infrastructure Services, Digital Customer Experience / Cloud & Customized Applications, Packed Based Solutions, och Insights and Data.\nEfterfrågad erfarenhet:\nSom person är du positiv, utåtriktad och kommunikativ. Du är visionär och samtidigt strukturerad och känner dig bekväm och drivande i dialogen både med kund och ditt projektteam. Vi ser gärna att du har erfarenhet av IT-konsultyrket, erfarenhet av att arbeta i projekt, samt gärna erfarenhet av att arbeta och samverka med olika typer av intressenter - utvecklare, testare, verksamhetsrepresentanter samt styrgrupp.",
+   "scb_salary": {
+    "ssyk": "2511",
+    "occupation": "Systemanalytiker och IT-arkitekter m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 60000,
+    "source": "SCB TAB5932",
+    "p10": 43800,
+    "p25": 52500,
+    "p75": 70900,
+    "p90": 81300,
+    "mean": 62300
+   }
+  },
+  {
+   "id": "31796879",
+   "title": "Senior DevOps Engineer  Red Hat OpenShift, Kubernetes & GitOps",
+   "employer": "Hykmann Global Business Solutions AB",
+   "employer_url": "https://www.hykmann.com/careers",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-11-30T21:21:05",
+   "deadline": "2026-12-30",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tidsbegränsad anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [
+     {
+      "weight": 10,
+      "concept_id": "oSg4_2uU_wpN",
+      "label": "Devops utvecklare",
+      "legacy_ams_taxonomy_id": null
+     }
+    ],
+    "education": [
+     {
+      "weight": 10,
+      "concept_id": "WFCz_teU_KFf",
+      "label": "Teknik och teknisk industri",
+      "legacy_ams_taxonomy_id": "15"
+     }
+    ],
+    "education_level": [
+     {
+      "weight": 10,
+      "concept_id": "SdS6_SLL_mRJ",
+      "label": "Forskarutbildning",
+      "legacy_ams_taxonomy_id": "7"
+     }
+    ]
+   },
+   "contacts": [],
+   "apply_url": "https://www.hykmann.com/careers/jobs/f0e44be4-772a-4934-b34e-58c0a7410644",
+   "apply_email": "hr@hykmann.com",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31796879",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "🚀 Vi söker: Senior DevOps Engineer – Red Hat OpenShift, Kubernetes & GitOps\nFöretag: Hykmann Global Business Solutions AB\nRoll: Senior DevOps Engineer\nKompetensnivå: Senior / Nivå 4\nPlaceringsort: Sundbyberg, Stockholm\nArbetsmodell: 50 % distansarbete\nOmfattning: 100 %\nPeriod: 15 maj 2027 – 15 maj 2029\nFörlängningsmöjlighet: 1 + 1 + 1 år\nSpråk: Svenska – professionell nivå\nOm rollen\nVi söker en senior DevOps Engineer med stark kompetens inom Red Hat OpenShift, Kubernetes och Linux. Du kommer att arbeta med utveckling, drift och vidareutveckling av en säker och robust containerplattform i en samhällsviktig IT-miljö.\nRollen kombinerar praktiskt plattformsarbete, automation, teknisk problemlösning och rådgivning. Du samarbetar med infrastruktur-, utvecklings- och arkitekturteam för att skapa standardiserade och automatiserade plattformslösningar.\nHuvudsakliga arbetsuppgifter\nUtveckla, konfigurera, drifta och felsöka Red Hat OpenShift-kluster.\nArbeta med installation, uppgradering och livscykelhantering av plattformskomponenter.\nUtveckla GitOps-baserad hantering med Argo CD, Helm och Infrastructure as Code.\nFörbättra automation för provisionering, konfiguration och plattformsförvaltning.\nUtveckla monitorering, observability och larmhantering.\nHantera incidenter och avancerad felsökning samt stärka plattformens robusthet.\nArbeta med beroenden inom Linux, nätverk, DNS, lastbalansering, lagring och virtualisering.\nBidra till standardisering, onboarding, självservice och återanvändbara plattformslösningar.\nDokumentera tekniska lösningar och vägleda kollegor genom kunskapsöverföring.\n\nObligatoriska kompetenser\nGedigen erfarenhet av Red Hat OpenShift och Kubernetes.\nStark Linux-kompetens.\nErfarenhet av DevOps, CI/CD och automatisering.\nKompetens inom konfiguration, drift och förvaltning av plattformar.\nErfarenhet av incidenthantering och komplex teknisk felsökning.\nFörmåga att självständigt planera och genomföra avancerade tekniska arbetsuppgifter.\nBeredskap att delta i beredskapsrotation.\nProfessionella kunskaper i svenska.\n\nMeriterande kompetenser\nErfarenhet av containerplattformar i större on-premise-miljöer.\nPraktisk erfarenhet av GitOps, Argo CD och Helm.\nInfrastructure as Code och automatiserad plattformshantering.\nMonitorering, observability och förbättrad återställningsförmåga.\nErfarenhet av nätverk, DNS, lastbalansering, lagring och virtualisering.\n\nBeredskap och säkerhetskrav\nBeredskap ingår: 24/7 under en vecka, följt av cirka fyra veckor utan beredskap.\nSäkerhetsprövning och registerkontroll krävs.\n\nPlats & behörighet\nArbetsplats: Sundbyberg, Stockholm.\nCirka 50 % distansarbete.\nGiltigt arbetstillstånd och rätt att arbeta i Sverige är obligatoriskt.\nKandidater ska vara bosatta i Sverige eller villiga att flytta till placeringsorten.\nKandidater ska vara tillgängliga för rekryteringsprocessen omgående eller inom två veckor. Planerad uppdragsstart är 15 maj 2027.\n\nAnsök snarast: https://www.hykmann.com/careers\nHykmann Global Business Solutions AB\nWebbplats: https://hykmann.com\nRekommenderade hashtags\n#DevOpsEngineer #SeniorDevOps #RedHatOpenShift #OpenShift #Kubernetes #Linux #GitOps #ArgoCD #Helm #CICD #InfrastructureAsCode #Automation #ContainerPlatforms #PlatformEngineering #SundbybergJobs #StockholmJobs #SwedenJobs\nSkills\nLinux\nKubernates\nDevops",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31796703",
+   "title": "Senior Talent Acquisition Consult i Stockholm!",
+   "employer": "Sway Sourcing Sweden Aktiebolag",
+   "employer_url": "https://www.swaysourcing.com",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-11-30T18:15:09",
+   "deadline": "2027-05-29",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "bjqk_F3A_5Hk",
+    "label": "Personal- och HR-specialister",
+    "legacy_ams_taxonomy_id": "2423"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.swaysourcing.com/jobs/8816106-senior-talent-acquisition-consult-i-stockholm/applications/new?promotion=2320411-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31796703",
+   "keywords": [
+    "rekryterare"
+   ],
+   "description": "Är du en senior rekryteringsspecialist med ett starkt affärsfokus, gedigen erfarenhet av teknisk specialistrekrytering och en passion för att hitta svårrekryterad kompetens?\nVi på Sway Sourcing söker nu en Senior Talent Acquisition Consult till ett långsiktigt konsultuppdrag hos vår kund i Stockholm. Här får du möjlighet att kombinera kvalificerad rekrytering med strategisk rådgivning, digital utveckling och moderna arbetssätt inom Talent Acquisition.\n💼Om rollen\nSom Senior Talent Acquisition Consult får du en central och affärsnära roll i en stor och komplex organisation under förändring. Du äger och driver självständigt hela rekryteringsprocessen, från uppstart och kravprofil till search, urval, bedömning, referenstagning och överlämning.\nDu agerar som en konsultativ och strategisk partner till rekryterande chefer, där din expertis inom kandidatmarknaden, kompetensförsörjning och kvalificerad rekrytering bidrar till välgrundade beslut.\nParallellt med den operativa rekryteringsleveransen får du möjlighet att bidra till utvecklingen av framtidens Talent Acquisition genom nya leveransmodeller, digitala arbetssätt och AI-baserade verktyg.\n🧩Dina huvudsakliga ansvarsområden\nSjälvständigt äga och driva kvalificerade rekryteringsprocesser end-to-end.\n\n\nAgera som strategisk rådgivare till rekryterande chefer.\n\n\nLeda uppstartsmöten och fastställa kravprofiler, urvalskriterier, tidsplaner och intervjuupplägg.\n\n\nUtmana och vägleda rekryterande chefer på ett professionellt, konstruktivt och affärsmässigt sätt.\n\n\nUtforma och genomföra searchstrategier, active sourcing och marknadskartläggningar för svårrekryterade specialistroller.\n\n\nSäkerställa strukturerade urvalsprocesser, kompetensbaserade intervjuer, testbedömningar och professionell dokumentation.\n\n\nIdentifiera risker, skapa framdrift och säkerställa att överenskomna aktiviteter följs upp.\n\n\nSäkerställa en professionell kandidatupplevelse genom hela rekryteringsprocessen.\n\n\nBidra till utvecklingsinitiativ inom Talent Acquisition, digitalisering, AI och nya arbetssätt.\n\n🎯Vem är du?\nVi söker dig som är trygg i din specialistkompetens och har förmågan att kombinera operativ excellens med strategisk rådgivning.\nDu är affärsorienterad, analytisk, kommunikativ och har en naturlig förmåga att skapa förtroende hos såväl kandidater som rekryterande chefer. Du vågar utmana etablerade arbetssätt, argumentera för dina rekommendationer och driva processer framåt med hög kvalitet.\nDu trivs i komplexa organisationer där förändring, utveckling och samarbete är en naturlig del av vardagen.\n💡Vi söker dig som har\nMinst 7 års erfarenhet av kvalificerad rekrytering, inklusive flerårigt självständigt ansvar för hela rekryteringsprocessen end-to-end.\n\n\nMinst 7 års dokumenterad erfarenhet av specialistrekrytering inom IT och/eller Engineering.\n\n\nDokumenterad erfarenhet av självständig active sourcing, searchstrategier, marknadskartläggning och kontakt med passiva kandidater via LinkedIn Recruiter, Boolean Search eller motsvarande.\n\n\nDokumenterad erfarenhet av att agera Talent Advisor samt förmåga att utmana och vägleda rekryterande chefer utifrån marknadsinsikter, rekryteringsdata och professionella bedömningar.\n\n\nDokumenterad erfarenhet av rekrytering i stora, komplexa organisationer med många intressenter och parallella processer, samt av förändringsarbete och implementering av nya arbetssätt.\n\n\nErfarenhet av moderna ATS-system, exempelvis SmartRecruiters.\n\n\nErfarenhet av assessmentverktyg, digitala sourcingverktyg och AI-stöd inom Talent Acquisition.\n\n\nRelevant akademisk examen eller motsvarande arbetslivserfarenhet.\n\n\nFlytande svenska och engelska i tal och skrift. \n\n📍 Praktisk information\nPlacering: Stockholm\nArbetsmodell: Hybrid\nUppdragsform: Konsultuppdrag\nStartdatum: 13 januari 2027\nSlutdatum: 31 december 2027\nUppdragslängd: Närmare 12 månader\nOmfattning: Heltid, cirka 40 timmar per vecka\nSpråk: Svenska och engelska\nResor: Inga resor krävs\nSkicka in din ansökan så snart som möjligt. Tidsramen för rekryteringen är kort med deadline 3 dec 2026.\nSway Sourcing är en innovativ rekryteringspartner som specialiserar sig på att matcha rätt talang med rätt företag – snabbt och effektivt. Vårt huvudfokus ligger inom Ekonomi, Administration, HR, Marknad och IT, men vi har även den breda expertis och flexibilitet som krävs för att leverera skräddarsydda rekryteringslösningar inom alla branscher.\nTrots att vi är en relativt ny aktör har vi redan byggt förtroende hos många av Sveriges största företag och arbetar både nationellt och internationellt. Med baser i Sverige och Spanien erbjuder vi en unik kombination av lokal expertis och global räckvidd. Vårt starka nätverk och djupa branschinsikter gör oss till en självklar partner för företag som vill ligga steget före i sin rekrytering.",
+   "scb_salary": {
+    "ssyk": "2423",
+    "occupation": "Personal- och HR-specialister",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 50400,
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
+   }
+  },
+  {
+   "id": "31796646",
+   "title": "Stödpedagoger till Kemistens dagliga verksamhet",
+   "employer": "Täby kommun",
+   "employer_url": "https://www.taby.se/",
+   "municipality": "Täby",
+   "region": "Stockholms län",
+   "published": "2026-11-30T17:49:16",
+   "deadline": "2026-12-30",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "7pz9_eY9_D2s",
+    "label": "Vårdare, boendestödjare",
+    "legacy_ams_taxonomy_id": "5342"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Johanna Hösthagen",
+     "description": null,
+     "email": "johanna.hosthagen@taby.se",
+     "telephone": "+46855557209",
+     "contact_type": "Enhetschef"
+    }
+   ],
+   "apply_url": "https://web106.reachmee.com/ext/I002/1369/main?site=7&validator=13cd78849bc580d57481815b9639e9fa&lang=SE&rmpage=job&rmjob=2749&utm_medium=talentech_publishing&utm_source=jobtip",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31796646",
+   "keywords": [
+    "stödpedagog"
+   ],
+   "description": "Vill du göra skillnad och är nyfiken på att vara med och utveckla daglig verksamhet? \nInom avdelningen funktionsnedsättning egen regi söker vi just nu två engagerade stödpedagoger med ett genuint intresse av att arbeta med personer på daglig verksamhet inom LSS.\nPå Kemistens dagliga verksamhet får du möjlighet att tillsammans med engagerade kollegor, göra skillnad för personer med funktionsnedsättning. Vi kan erbjuda dig ett stimulerande och betydelsefullt arbete med möjlighet till kompetensutveckling.\nTäby kommun strävar efter att vara en inkluderande och hälsofrämjande arbetsplats som kännetecknas av arbetsglädje, samarbete, delaktighet, dialog och respektfullt bemötande.\nOm jobbet\nVi på Kemisten vänder oss till personer med intellektuell funktionsnedsättning, autism och flerfunktionsnedsättning med kommunikationssvårigheter.\n \n  \n \n Som stödpedagog på Kemisten stödjer och handleder du brukarna i de dagliga aktiviteter som verksamheten erbjuder. Det kan vara genom fysiskt- och/eller kognitivt stöd, stöd i kommunikation samt med ADL (aktiviteter i dagliga livet). Du arbetar självständigt och målfokuserat utifrån verksamhetens arbetsprocesser, rutiner och genomförandeplaner som är basen i brukararbetet. Du möjliggör meningsfullhet, individuell utveckling och delaktighet utifrån brukarens egna förutsättningar. Du kommer att ha ett nära samarbete med anhöriga och/eller god man/förvaltare samt olika resursteam. Vi förväntar oss även att du är delaktig i verksamhetens utveckling genom att följa beslut och bidra med dina kunskaper och erfarenhet. \nDärutöver har stödpedagog särskilda uppdrag, till exempel att ansvara för att söka och delge fördjupad kunskap om specifika funktionsnedsättningar och hur man skapar meningsfullhet samt delaktighet i vardagen. Därtill arbeta aktivt med metodutveckling och omvärldsbevakning samt är ett pedagogiskt stöd för dina kollegor till exempel vid dokumentation och upprättande av genomförandeplaner enligt IBIC.\nKemisten deltar i ett projekt med fokus på kommunikation och delaktighet. https://anhoriga.se/viarmedpaketet\nVem är du?\nVi söker dig som har eftergymnasial utbildning inom funktionsnedsättningsområdet:\nStödpedagog om 200 yrkeshögskolepoäng\nAlternativt minst 60 högskolepoäng inom funktionsnedsättningsområdet\nEller annan relevant utbildning som arbetsgivaren bedömer likvärdig\n\nVi ser även att du har erfarenhet inom flerfunktionsnedsättning och av tydliggörande pedagogik, AKK (alternativ kompletterande kommunikation), TAKK (tecken som alternativ kompletterande kommunikation), taktil stimulering och lågaffektivt bemötande.\nSom stödpedagog är det viktigt att du är tydlig, strukturerad, trygg och ansvarstagande. Du behöver även vara positiv, lösningsfokuserad och prestigelös. Vidare har du förmågan att inom ramarna för verksamheten, tänka och utföra uppdrag/aktiviteter på ett självständigt sätt. Du tycker om utmaningar och har mycket god kommunikations- och samarbetsförmåga.\nDu har goda datakunskaper, är van att dokumentera och skriva genomförandeplaner.\nVi lägger stor vikt vid personlig lämplighet.\nTäby kommun erbjuder\nFörutom ett intressant, utmanande och meningsfullt arbete erbjuder vi också en arbetsplats med en positiv anda samt service och bemötande i fokus. Vi erbjuder vidareutveckling i form av diverse relevanta utbildningar inom området funktionsnedsättning. \nhttps://www.taby.se/naringsliv-och-arbete/arbeta-i-taby/lediga-jobb/jobba-med-funk\nhttps://www.taby.se/naringsliv-och-arbete/arbeta-i-taby/lediga-jobb/jobba-med-funk\nTjänsten är tillsvidare på heltid; måndag till fredag. (Möjlighet finns att jobba en lägre procent enligt överenskommelse).\nIntervjuer sker löpande och tjänsten kan komma att tillsättas under ansökningstiden.\nFör att bli aktuell för anställning krävs ett utdrag från polisens belastningsregister, välj \"Arbete i hemmet med äldre och personer med funktionsnedsättning\".\nTjänsten kräver att du behärskar svenska språket mycket väl både i tal och skrift. Du behöver kunna tala, läsa, dokumentera och förstå instruktioner på svenska.\n\nFrihet att växa - stöd att lyckas. Tillsammans skapar vi möjligheter!\n \nOm Täby kommunTäby är en av Sveriges mest välskötta kommuner med stor valfrihet, välfärdstjänster av hög kvalitet, attraktivt näringslivsklimat och stabil ekonomi. Skolorna i kommunen uppvisar toppresultat, förskolorna erbjuder en trygg och stimulerande miljö och vid kommunens äldreboenden är nöjdheten stor. Läget är attraktivt med närhet till både Stockholm och Arlanda, samtidigt som tillgången till skog, hav och strövområden ger möjlighet till naturupplevelser och rekreation.Täby utvecklas med nya attraktiva och trygga miljöer och genom att befintliga områden vidareutvecklas – hållbart, med omsorg om kulturarv och där större sammanhängande grönområden värnas. Halva Täby ska vara grönt och hela Täby hållbart. Trafik och infrastruktur ska fungera i vardagen och utvecklas för framtiden. Social omsorg är ett av Täby kommuns verksamhetsområden. Här ger vi stöd och service till Täbyborna inom områdena äldreomsorg, individ- och familjeomsorg och funktionsnedsättning.",
+   "scb_salary": {
+    "ssyk": "5342",
+    "occupation": "Vårdare, boendestödjare",
+    "sector": "kommunal",
+    "sector_label": "kommunal sektor",
+    "year": "2025",
+    "median": 33300,
+    "source": "SCB TAB5932",
+    "p10": 28100,
+    "p25": 30500,
+    "p75": 36200,
+    "p90": 38900,
+    "mean": 33400
+   }
+  },
+  {
+   "id": "31796569",
+   "title": "Talent Acquisition Specialist till växande IT-konsultbolag",
+   "employer": "Nordicrule AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-11-30T17:24:12",
+   "deadline": "2026-12-31",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "bjqk_F3A_5Hk",
+    "label": "Personal- och HR-specialister",
+    "legacy_ams_taxonomy_id": "2423"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Fahim Gani",
+     "description": null,
+     "email": "fahim.gani@nordicrule.se",
+     "telephone": "+46738792244",
+     "contact_type": null
+    }
+   ],
+   "apply_url": "https://www.nordicrule.se/jobs/74-talent-acquisition-specialist-till-vaxande-it-konsultbolag/?pnty_src=platsbanken",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31796569",
+   "keywords": [
+    "rekryterare"
+   ],
+   "description": "Brinner du för att hitta och attrahera IT-branschens främsta talanger? Vill du få en nyckelroll i ett växande IT-konsultbolag där du får stort eget ansvar och möjlighet att påverka både rekryteringsarbetet och bolagets fortsatta utveckling?\nNordicrule söker nu en Talent Acquisition Specialist till ett entreprenöriellt IT-konsultbolag med höga ambitioner och starkt fokus på människor och långsiktiga relationer. Här får du en varierad roll där du arbetar med hela rekryteringsprocessen och blir en viktig del av bolagets fortsatta tillväxt.\nOM FÖRETAGET\nVår kund är ett växande IT-konsultbolag som hjälper företag att möta sina tekniska utmaningar genom kvalificerad IT-kompetens och skräddarsydda konsultlösningar.\nBolaget arbetar nära både kunder och konsulter med ambitionen att skapa långsiktiga samarbeten där rätt kompetens möter rätt behov. Här står individen i centrum och företagskulturen präglas av entreprenörskap, engagemang och en stark tro på personlig utveckling.\nOrganisationen kännetecknas av korta beslutsvägar, nära samarbete och en arbetsmiljö där medarbetarna får möjlighet att påverka sitt arbete och bidra till bolagets fortsatta utveckling.\nOM ROLLEN\nSom Talent Acquisition Specialist får du en central roll i arbetet med att identifiera, attrahera och rekrytera IT-specialister till bolagets konsultverksamhet.\nDu ansvarar självständigt för rekryteringsprocessen, från search och första kandidatkontakt till intervjuer, utvärdering och uppföljning. En viktig del av rollen är att bygga långsiktiga relationer med kandidater och skapa ett starkt nätverk av relevanta IT-profiler.\nDu arbetar nära kollegor inom verksamheten för att förstå kompetensbehoven och säkerställa rätt matchning mellan konsult och uppdrag. Du får även möjlighet att bidra till utvecklingen av bolagets rekryteringsprocesser, employer branding och kandidatkommunikation.\nDINA HUVUDSAKLIGA ARBETSUPPGIFTER\nIdentifiera och attrahera IT-specialister genom aktiv search och olika rekryteringskanaler\nDriva hela rekryteringsprocessen från kravprofil och kandidatkontakt till intervju och utvärdering\nGenomföra intervjuer och bedöma kandidaters kompetens, erfarenhet och lämplighet\nBygga och utveckla långsiktiga relationer med kandidater inom IT och Tech\nSamarbeta med interna kollegor för att förstå kompetensbehov och matcha rätt konsulter mot uppdrag\nSäkerställa en professionell kandidatupplevelse genom hela rekryteringsprocessen\nAnsvara för dokumentation och uppföljning i rekryteringssystem\nBidra till bolagets employer branding och utveckling av rekryteringsarbetet\n\nVI SÖKER DIG SOM\nHar minst 2 års erfarenhet av rekrytering inom IT och Tech\nHar eftergymnasial utbildning inom HR, personalvetenskap, IT eller motsvarande\nHar erfarenhet av att självständigt driva rekryteringsprocesser\nÄr van vid att arbeta med aktiv search och kandidatbearbetning\nHar god administrativ förmåga och uttrycker dig väl i skrift\nKommunicerar obehindrat på svenska och engelska, både i tal och skrift\n\nDet är meriterande om du har erfarenhet av\nRekryteringsverktyg som Teamtailor och LinkedIn Recruiter\nEmployer branding, marknadsföring eller kandidatkommunikation\nHR, försäljning eller arbete inom IT-konsultbranschen\n\nSom person är du driven, relationsskapande och självgående med ett genuint intresse för människor och teknik. Du trivs med att ta eget ansvar, är strukturerad i ditt arbetssätt och motiveras av att hitta rätt matchning. Samtidigt är du en prestigelös lagspelare som uppskattar nära samarbete och vill bidra till ett positivt arbetsklimat.\nVAD BOLAGET ERBJUDER\nEn central roll i ett växande och entreprenöriellt IT-konsultbolag\nStort eget ansvar och möjlighet att påverka rekryteringsarbetet\nGoda möjligheter till personlig och professionell utveckling\nKompetensutveckling, stöd och coachning från erfarna kollegor\nEn flexibel arbetsmiljö med fokus på frihet, ansvar och balans\nEn engagerad företagskultur med nära samarbete och korta beslutsvägar\nFörmåner och belöningar som uppmärksammar prestation och engagemang\n\nÖVRIG INFORMATION\nOmfattning: Heltid\nStart: Omgående eller enligt överenskommelse med hänsyn till uppsägningstid\nPlats: Stockholm\nArbetsmodell: Hybrid, tre dagar per vecka på kontoret\nREKRYTERINGSPROCESS & KONTAKT\nDetta är en direktrekrytering, vilket innebär att kandidaten som får tjänsten blir anställd direkt hos vår kund. Rekryteringsprocessen hanteras av Nordicrule och vår kund önskar att alla frågor rörande tjänsten mejlas in till Nordicrule.\nFahim Gani: fahim.gani@nordicrule.se\nPS. För att säkerställa en trygg och säker hantering av dina personuppgifter tar vi inte emot ansökningar via e-post. Skicka därför in din ansökan genom att klicka på ”Ansök nu”.\nVi ser fram emot din ansökan, lycka till!",
+   "scb_salary": {
+    "ssyk": "2423",
+    "occupation": "Personal- och HR-specialister",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 50400,
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
+   }
+  },
+  {
+   "id": "31796515",
+   "title": "Devops Engineer",
+   "employer": "Techrytera AB",
+   "employer_url": "https://www.techrytera.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-11-30T17:11:33",
+   "deadline": "2027-05-29",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.techrytera.se/jobs/8815954-devops-engineer/applications/new?promotion=2320236-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31796515",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Om oss På Techrytera AB börjar rekryteringen med dig. Vi är ett bemannings- och rekryteringsföretag med spetskompetens och ett tydligt fokus inom IT och Engineering. Med vår branschkunskap och nära dialog med både kandidater och kunder skapar vi träffsäkra matchningar där rätt kompetens möter rätt behov.\nVi tror att en riktigt bra matchning inte bara handlar om en rollbeskrivning – utan om dina erfarenheter, din potential och vad du faktiskt vill utvecklas inom. Därför utgår vi alltid från individen. Genom att förstå din bakgrund, dina drivkrafter och dina ambitioner kan vi koppla ihop dig med uppdrag och roller hos våra kunder där du får rätt förutsättningar att utvecklas och göra skillnad.\nVårt mål är att bygga långsiktiga och meningsfulla samarbeten – både för dig som kandidat och för våra kunder.\nArbetsbeskrivning En större samhällsviktig organisation söker en senior DevOps Engineer för utveckling, drift och förvaltning av en on-premises containerplattform baserad på Red Hat OpenShift.\nUppdraget omfattar klusterhantering, automation, GitOps, CI/CD, säkerhet, monitorering och incidenthantering samt integration med underliggande infrastruktur. Konsulten arbetar praktiskt och rådgivande med att vidareutveckla en säker, robust och automatiserad plattform.\nArbetsuppgifter\nUtveckla, drifta och förvalta Kubernetes- och OpenShift-kluster.\n\n\nHantera installation, uppgraderingar och livscykelhantering.\n\n\nArbeta med GitOps, Argo CD, Helm och Infrastructure as Code.\n\n\nUtveckla automation, CI/CD och automatiserad provisionering.\n\n\nAnsvara för monitorering, incidenthantering och avancerad felsökning.\n\n\nHantera integrationer mot Linux, nätverk, routing, lastbalansering, DNS, lagring och virtualisering.\n\n\nUtveckla standardisering, onboarding och självservice.\n\n\nTa fram tekniska lösningar, dokumentation och bidra med kompetensöverföring.\n\nObligatoriska krav (skallkrav)\nHögskoleutbildning inom IT om minst 120 poäng/180 hp, alternativt minst 10 års relevant yrkeserfarenhet inom IT kopplat till uppdragsbeskrivningen.\n\n\nMinst 5 års arbetslivserfarenhet av Linux, inklusive installation, konfiguration och uppgradering.\n\n\nMinst 4 års arbetslivserfarenhet av Kubernetes och/eller Red Hat OpenShift, inklusive drift, support, felsökning och vidareutveckling av klustermiljöer.\n\n\nMinst 1 års arbetslivserfarenhet av CI/CD samt automatiserad provisionering och konfiguration av infrastruktur och/eller containerplattform.\n\n\nMinst 5 års arbetslivserfarenhet av automation, konfigurationshantering och/eller skriptning.\n\n\nMinst 1 års arbetslivserfarenhet av integration mellan containerplattform och datacenternätverk, inklusive routing, trafikseparering och lastbalansering.\n\n\nMinst 5 års arbetslivserfarenhet av drift och förvaltning av verksamhetskritisk IT-infrastruktur.\n\n\nMinst 1,5 års arbetslivserfarenhet av incidenthantering samt arbete i 24/7-beredskap och/eller jour.\n\n\nMinst 2 års arbetslivserfarenhet av arbete i säkerhetsklassad och/eller säkerhetskänslig IT-miljö.\n\nMeriterande krav\nDokumenterad erfarenhet av Red Hat OpenShift i verksamhetskritisk och/eller säkerhetskänslig produktionsmiljö, med arbete inom drift, förvaltning, uppgraderingar, incidenthantering, felsökning och vidareutveckling av flera kluster.\n\n\nDokumenterad erfarenhet av GitOps-baserad styrning och automatisering av Kubernetes- och/eller OpenShift-plattformar i produktionsmiljö, exempelvis med Argo CD, Helm, Infrastructure as Code och automatiserad provisionering och konfiguration.\n\n\nDokumenterad erfarenhet av sammanhållet tekniskt ansvar för design, implementation och vidareutveckling av plattforms- och/eller infrastrukturlösningar samt att analysera behov och omsätta dessa i praktiska tekniska lösningar.\n\n\nDokumenterad erfarenhet av containerplattformar där arbetet även omfattat tekniska beroenden mot underliggande infrastruktur, exempelvis Linux, nätverk, lastbalansering, DNS, lagring och virtualisering.\n\nUppdragets omfattning\nStart: 2027-05-15\n\n\nSlut: 2029-05-15\n\n\nFörlängning: 1 + 1 + 1 år (längst till 2032-05-15)\n\n\nOmfattning: 100 %\n\n\nPlaceringsort: Stockholm\n\n\nBeredskap: 24/7 under en vecka, följt av cirka fyra veckor utan beredskap.\n\n\nSäkerhet: Säkerhetsprövning och registerkontroll krävs.\nAnsökan När du söker via Techrytera AB söker du inte bara ett jobb – du påbörjar en dialog om din fortsatta karriär. Vi vill lära känna dig, din erfarenhet och dina ambitioner för att kunna matcha dig med rätt möjligheter hos våra kunder.\n\n\nLåter det intressant? Skicka in din ansökan eller hör av dig till oss så berättar vi mer. Vi ser fram emot att hitta nästa steg i din karriär tillsammans med dig.",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31794227",
+   "title": "Administratör till sektion Tunnelbanan - långt uppdrag",
+   "employer": "GVU AB",
+   "employer_url": "www.generokonsult.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-11-30T16:33:10",
+   "deadline": "2026-12-02",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tidsbegränsad anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "eQ4M_CNm_ozj",
+    "label": "Övriga kontorsassistenter och sekreterare",
+    "legacy_ams_taxonomy_id": "4119"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": null,
+   "apply_email": "rekrytering@generokonsult.se",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31794227",
+   "keywords": [
+    "IPS"
+   ],
+   "description": "Genero har i 15 års tid hjälpt offentlig sektor med interimskompetens. Vi söker nu en erfaren administratör till ett långt uppdrag hos Trafikförvaltningen / SL. \n\n\nUppdragets start: 2027-01-11och slut: 2030-01-11 (3 år)\n\n\n\nFörlängningsoptioner: Beställaren har möjlighet att med befintliga kontraktsvillkor förlänga kontraktstiden med ytterligare1+1+1+1 år (totalt max upp till 4 år till)\n\n\n\nUppdragets omfattning: 40 timmar per vecka. \n\n \nSkall-krav som du måste uppfylla (samtliga 6 stycken) för att du ska kunna gå vidare i rekryteringsprocessen.\n1.     Eftergymnasial utbildning inom Informationshantering, Projektadministration, Teknisk dokumentation, Marknadskommunikation eller yrkeserfarenhet av att arbeta med teknisk information i minst 5 år.\n2.     Minst 3 års erfarenhet från rollen som teknisk administratör eller motsvarande roll som informatör, kommunikatör eller redaktör i verksamheter så som inom kollektivtrafik, teknik, industri, fordon, IT.\n3.     Minst 3 års erfarenhet av att samla in och sammanställa komplex information och producera innehåll till text, bild och rörligt material för interna och externa kanaler på svenska och engelska. För att detta ska kunna verifieras måste arbetsprovet vara bifogat i anbudet. Arbetsprover som är högst 5 år gamla krävs för att anbudet ska kunna godkännas och ska därför bifogas.\n4.     Minst 3 års dokumenterad erfarenhet av att ta fram teknisk information samt erfarenhet av att omvandla komplexa tekniska texter och expert-resonemang till begriplig/lättillgänglig text och användaranpassad svenska och engelska.\n5.     Du har vana av att skriva för olika målgrupper och kan anpassa språk, struktur och tonalitet till klarspråk eller enkel svenska, utan att innehållet förlorar i korrekthet. För att detta ska kunna verifieras måste arbetsprovet vara bifogat i anbudet. Arbetsprover som är högst 5 år gamla krävs för att anbudet ska kunna godkännas och ska därför bifogas.\n6.     Minst 3 års vana av att skriva för olika målgrupper (fackkunniga, allmänhet blandade målgrupper) genom att anpassa språk, struktur och tonalitet till klarspråk eller enkel svenska och engelska, utan att innehållet förlorar i korrekthet. För att detta ska kunna verifieras måste arbetsprovet vara bifogat i anbudet. Arbetsprover som är högst 5 år gamla krävs för att anbudet ska kunna godkännas och ska därför bifogas.\n7.     Minst 3 års erfarenhet av att leda och protokollföra möten i större projekt‑ eller linjeorganisationer med fler än 20 projekt-medlemmar och/eller fler än 50 personer i linjeorganisation.\n8.     Minst 3 års erfarenhet av att stötta projektledning och chefer med analyser, sammanfattningar och informationsstöd.\n \nMeriterande (du behöver inte uppfylla detta krav utan det är endast meriterande)\n1.      Minst 2 års dokumenterad erfarenhet från offentlig verksamhet.\n \nBakgrund\nRegion Stockholm har det övergripande ansvaret för att alla som bor i, eller besöker, regionen ska ha tillgång till en väl utbyggd, lättillgänglig och pålitlig kollektivtrafik. I Trafikförvaltningens (TF) uppdrag ligger att bereda och verkställa beslut om riktning och omfattning för en långsiktig hållbar kollektivtrafik. Dessutom ansvarar vi för styrning och uppföljning av trafikdrift samt upprätthållande av infrastrukturens funktion, säkerhet och värde. Varje dag reser mer än 700 000 personer med den allmänna kollektivtrafiken. Avdelningen Investeringsprojekt (IP) inom Trafikförvaltningen ansvarar för genomförandet av trafikförvaltningens projekt och program. I ansvaret ingår att ansvara för en god kvalitet avseende styrning och ledning.\n \nBeskrivning av avdelningen Investeringsprojekt/ Tunnelbana\nPå IP ansvarar vi för planering och genomförande av trafikförvaltningens investeringsprojekt. Vi är organiserade i fem sektioner, varav fyra där vi driver våra spännande projekt.\n \nBeskrivning av uppdraget \nVi söker en erfaren Administratör med erfarenhet av att omsätta komplex information till lättförståelig text. Resursen ska vara behjälplig och bidra till att effektivisera verksamheten genom att bland annat driva och följa upp informationsaktiviteter mot både interna och externa intressenter, ta fram presentationsunderlag samt föra mötesprotokoll. Som administratör ansvarar du för samordning av information i projekt genom att göra projektets möjligheter, insatser och resultat tydliga och främja dialog mellan intressenter. Administratören behöver ha en god prioriteringsförmåga och vana att arbeta med många uppgifter samtidigt. Du kommer att jobba både strategiskt och operativt samt agera utifrån TF:s och IP:s struktur och kultur.\nFör att kunna utföra arbetsuppgifterna krävs förmåga att förstå teknisk svenska och engelska i både tal och skrift samt förmåga att kunna skriva i anpassad ton, ordval och struktur beroende på målgrupp. Projektet arbetar agilt efter SCRUM metoden i tre veckors sprintar.\n \nHuvudsakliga arbetsuppgifter:\nTa fram presentationsunderlag.\nDelta i och protokollföra möten\nTa fram och samordna intern kommunikation som något nyhetsbrev, uppdatera innehållet på projektsidor och eventuella sociala medier.\nSamordna externa och interna aktiviteter\nDriva och hantera begäran om offentliga handlingar från extern del.\nInhämta och sammanställa komplex information och omvandla den till begriplig och användaranpassad svenska för interna och engelska för externa kanaler, i både text och bild samt rörligt material.\nStötta projektledningen och chefer med information utifrån projektets behov och ambitioner.\nSamarbeta med kommunikationsavdelningarna på TF.\n\n \nFör att lyckas i rollen är det viktigt att du är bekväm med att driva, vara självgående och agerar aktivt vid otydligheter för att bidra till projektets framdrift. Uppdraget innehåller för närvarande både arbete på distans och på plats på kontoret på Kungsholmen i Stockholm\n \nVi avböjer oss från kontaktförsök från rekryteringsföretag.",
+   "scb_salary": {
+    "ssyk": "4119",
+    "occupation": "Övriga kontorsassistenter och sekreterare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 36800,
+    "source": "SCB TAB5932",
+    "p10": 27500,
+    "p25": 32000,
+    "p75": 42000,
+    "p90": 48000,
+    "mean": 37500
+   }
+  },
   {
    "id": "31796194",
    "title": "Capio Ögon söker Verksamhetsutvecklare",
@@ -2651,20 +3128,6 @@
    },
    "contacts": [
     {
-     "name": "Jessica Colbro Holm",
-     "description": null,
-     "email": "jessica.colbro.holm@stockholm.se",
-     "telephone": "08-50811737",
-     "contact_type": "enhetschef"
-    },
-    {
-     "name": "Rafal Szoppe, Vision",
-     "description": null,
-     "email": "rafal.szoppe@stockholm.se",
-     "telephone": "08-50849152",
-     "contact_type": null
-    },
-    {
      "name": "Carin Trygg Monvall,  Akademikerförbundet SSR",
      "description": null,
      "email": null,
@@ -2672,10 +3135,24 @@
      "contact_type": null
     },
     {
+     "name": "Jessica Colbro Holm",
+     "description": null,
+     "email": "jessica.colbro.holm@stockholm.se",
+     "telephone": "08-50811737",
+     "contact_type": "enhetschef"
+    },
+    {
      "name": "Carl Korch, Saco",
      "description": null,
      "email": null,
      "telephone": "08-50847960",
+     "contact_type": null
+    },
+    {
+     "name": "Rafal Szoppe, Vision",
+     "description": null,
+     "email": "rafal.szoppe@stockholm.se",
+     "telephone": "08-50849152",
      "contact_type": null
     }
    ],
@@ -4285,32 +4762,11 @@
    },
    "contacts": [
     {
-     "name": "Grace   Larson",
-     "description": null,
-     "email": "grace.larson@jarfalla.se",
-     "telephone": "+46858022690",
-     "contact_type": "Ordförande Vision"
-    },
-    {
-     "name": "Daniel   Rosenberg",
-     "description": null,
-     "email": null,
-     "telephone": "+46858024513",
-     "contact_type": "Akademikerförbundet SSR"
-    },
-    {
      "name": "Lena   Tok",
      "description": null,
      "email": "rekrytering.soc@jarfalla.se",
      "telephone": null,
      "contact_type": "Rekryteringssamordnare"
-    },
-    {
-     "name": "Hanna   Grönvik",
-     "description": null,
-     "email": "hanna.gronvik@jarfalla.se",
-     "telephone": null,
-     "contact_type": "Kommunal"
     },
     {
      "name": "Aiko   Palmqvist Nyström",
@@ -4325,6 +4781,27 @@
      "email": "fenote.mengesha@jarfalla.se",
      "telephone": null,
      "contact_type": "Områdeschef"
+    },
+    {
+     "name": "Grace   Larson",
+     "description": null,
+     "email": "grace.larson@jarfalla.se",
+     "telephone": "+46858022690",
+     "contact_type": "Ordförande Vision"
+    },
+    {
+     "name": "Daniel   Rosenberg",
+     "description": null,
+     "email": null,
+     "telephone": "+46858024513",
+     "contact_type": "Akademikerförbundet SSR"
+    },
+    {
+     "name": "Hanna   Grönvik",
+     "description": null,
+     "email": "hanna.gronvik@jarfalla.se",
+     "telephone": null,
+     "contact_type": "Kommunal"
     }
    ],
    "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=b0993a9e-fe03-4a8a-aecd-99a0928939b5&publishCode=PB&TK=cb107c67-2e33-4fc9-b607-2457f6c342ce",
@@ -5929,95 +6406,6 @@
    }
   },
   {
-   "id": "31784765",
-   "title": "HR-chef och HR-partner",
-   "employer": "Avaron AB",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-27T08:12:20",
-   "deadline": "2026-11-30",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://jobs.avaron.se/jobs/8804886-hr-chef-och-hr-partner/applications/new?promotion=2316302-arbetsformedlingen",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31784765",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Om företaget\nHos Avaron får du tryggheten i en fast anställning kombinerat med variationen av att arbeta ute hos olika kunder. Vi tillsätter specialister inom allt från teknik, IT och industri till projektledning och affärsstöd – och oavsett uppdrag har du en konsultchef som finns där för dig och din utveckling.\nOm rollen\nHär blir du med och forma en division som är under uppbyggnad och utveckling. Du bidrar till organisation, arbetssätt och förmågor för framtiden, samtidigt som du säkerställer stabilitet och kontinuitet i verksamheten.\nUppdraget är hos RISE, Sveriges oberoende statliga forskningsinstitut. RISE arbetar för hållbar tillväxt genom tillämpad forskning, fler än 130 test- och demonstrationsanläggningar och tvärvetenskaplig kompetens.\nDet här är en roll där du får stort inflytande över ledarskap och organisation i en forskningsnära miljö.\nUppdraget omfattar upp till 100 % av heltid, kan variera över tid och är uppdelat 50/50 på två HR-roller. Arbetsplatsen är i Stockholm.\nArbetsuppgifterDu blir strategisk affärspartner till ledning och chefer och omsätter verksamhetens mål och behov i organisation, kompetens, ledarskap och kultur.\nSom HR-chef stödjer du ledningen i uppbyggnaden och utvecklingen av divisionen, inklusive att forma organisation, arbetssätt och förmågor för framtiden.\nSom HR-partner i den andra divisionen ger du strategiskt HR-stöd till chefer och ledare.\nDu ger kvalificerat stöd inom arbetsmiljö, arbetsrätt, kompetensförsörjning och förändring.\nDu förstår snabbt verksamhetens förutsättningar och utmanar och stödjer ledningen.\nKravUniversitetsutbildning inom HRM eller motsvarande.\nDu har minst 5 års erfarenhet av att ge seniort HR-stöd till ledare i rollen som HR-chef i en större organisation.\nDu har djup kunskap inom arbetsrätt, organisations- och verksamhetsutveckling, arbetsmiljö, kompetensförsörjning och förändringsledning.\nDu har minst 5 års erfarenhet av att agera som strategisk affärspartner och omsätta verksamhetens mål och förändringsbehov i organisation, kompetens och ledarskap.\nMeriterandeDu har minst 5 års erfarenhet av att stödja en verksamhet eller organisation i uppbyggnad eller större förändring.\nDu har minst 5 års erfarenhet från kunskapsintensiv, teknik- eller forskningsnära verksamhet.\nVi erbjuderFast anställning hos Avaron AB\nTjänstepension\nFriskvårdsbidrag på 5 000 kr per år\nAnsökan\nVi tillsätter löpande – sök gärna så snart du kan.",
-   "scb_salary": {
-    "ssyk": "1220",
-    "error": "yrkeskoden finns inte i SCB-tabellen",
-    "occupation": "Personal- och HR-chefer"
-   }
-  },
-  {
-   "id": "31784742",
-   "title": "Senior Projekt- och produktledare inom kundbearbetning",
-   "employer": "Avaron AB",
-   "municipality": "Solna",
-   "region": "Stockholms län",
-   "published": "2026-11-27T08:09:58",
-   "deadline": "2026-11-30",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://jobs.avaron.se/jobs/8804887-senior-projekt-och-produktledare-inom-kundbearbetning/applications/new?promotion=2316300-arbetsformedlingen",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31784742",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Om företaget\nHos Avaron får du tryggheten i en fast anställning kombinerat med variationen av att arbeta ute hos olika kunder. Vi tillsätter specialister inom allt från teknik, IT och industri till projektledning och affärsstöd – och oavsett uppdrag har du en konsultchef som finns där för dig och din utveckling.\nOm rollen\nNu ska kundbearbetningen bli mer personlig och bättre samordnad. Du leder produktutvecklingsinitiativ inom kundbearbetning och personalisering i Customer & Retail Solutions.\nDu får vara en drivande kraft i hur produkten ska utvecklas och varför. Det gör rollen intressant om du vill påverka riktningen, inte bara genomföra den.\nUppstarten sker successivt och övergår till 100 % omfattning efter överlämningen.\nArbetsuppgifterDu projektleder en RFP inom framtidens kundorkestrering och är en drivande kraft i hur produkten ska utvecklas och varför.\nDu driver initiativ från idé och behov till lansering mot kund, inklusive kravställning och koordinering med utvecklingsteam.\nDu driver insikts- och testbaserad produktutveckling med fokus på kund- och affärsnytta.\nDu samordnar intressenter och team över verksamhets- och organisationsgränser.\nKravErfarenhet av CRM, Martech och digital kundbearbetning.\nErfarenhet av projektledning och/eller produktledning.\nFörmåga att omsätta verksamhetsbehov till tydliga krav, prioriteringar och aktiviteter.\nMycket god förmåga att skapa struktur, driva framåt och bygga relationer över organisationsgränser.\nMeriterandeErfarenhet av att arbeta i en komplex organisation.\nVi erbjuderFast anställning hos Avaron AB\nTjänstepension\nFriskvårdsbidrag på 5 000 kr per år\nAnsökan\nVi tillsätter löpande – sök gärna så snart du kan.",
-   "scb_salary": {
-    "ssyk": "2512",
-    "occupation": "Mjukvaru- och systemutvecklare m.fl.",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 53600,
-    "source": "SCB TAB5932",
-    "p10": 39800,
-    "p25": 46500,
-    "p75": 63000,
-    "p90": 73200,
-    "mean": 55900
-   }
-  },
-  {
    "id": "31784622",
    "title": "Kost- och Aktivitetssamordnare",
    "employer": "Attendo Sverige AB",
@@ -6380,120 +6768,6 @@
     "p75": 108200,
     "p90": 155400,
     "mean": 91800
-   }
-  },
-  {
-   "id": "31784122",
-   "title": "Dataskyddsexpert inom kunddata och CRM",
-   "employer": "Agile Resources AB",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-26T20:00:50",
-   "deadline": "2026-11-30",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Neethi Gopinadh",
-     "description": null,
-     "email": "neethi.gopinadh@agile.nu",
-     "telephone": "0760203611",
-     "contact_type": "Rekryterare"
-    }
-   ],
-   "apply_url": "https://recruit.agile.nu/apply/jp-fcae4c41c3c17b30?source=platsbanken",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31784122",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Driv det operativa dataskyddsarbetet och möjliggör ansvarsfull utveckling av kunddata, CRM och lojalitetslösningar.\nVi söker en senior dataskyddsexpert som vill stärka det operativa integritetsarbetet i en verksamhet med stort fokus på kunddata och datadriven utveckling. Du får en central rådgivande roll där du omsätter dataskyddskrav till pragmatiska och hållbara arbetssätt.\nOm rollen\nAnsvara för och driva operativt dataskyddsarbete nära verksamheten.\nStödja utveckling inom kunddata, CRM och lojalitetslösningar.\nBalans mellan affärsnytta, regelefterlevnad och kundernas integritet.\n\nDet här kommer du göra\nGe verksamhetsnära rådgivning i dataskyddsfrågor.\nGenomföra dataskyddsbedömningar och integritetsrisker.\nTa fram och förbättra processer, dokumentation och arbetssätt.\nSamarbeta med verksamhet, juridik och dataskyddsfunktioner.\n\nVi söker dig som har\nSenior erfarenhet som dataskyddsexpert, privacy specialist eller GDPR-konsult.\nGod förmåga att tolka och tillämpa GDPR i praktisk verksamhet.\nErfarenhet av dataskyddsarbete kopplat till kunddata och digitala tjänster.\nFörmåga att kommunicera tydligt med både verksamhet och specialister.\n\nTeknik & Verktyg\nGDPR och kompletterande dataskyddskrav.\nDataskyddsbedömningar, inklusive DPIA.\nCRM, kunddata och lojalitetsprogram.\nPrivacy by Design och riskbaserad regelefterlevnad.\n\nUppdragets period och omfattning\n\n2027-01-04 – 2027-06-30. Heltid i Stockholm. Goda kunskaper i svenska krävs. Goda kunskaper i engelska krävs.\nAnsök senast 2026-11-30.",
-   "scb_salary": {
-    "ssyk": "2422",
-    "occupation": "Planerare och utredare m.fl.",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 49000,
-    "source": "SCB TAB5932",
-    "p10": 36100,
-    "p25": 40700,
-    "p75": 58000,
-    "p90": 69900,
-    "mean": 51500
-   }
-  },
-  {
-   "id": "31784076",
-   "title": "Senior Projekt- och Produktledare inom CRM",
-   "employer": "Agile Resources AB",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-26T19:59:46",
-   "deadline": "2026-11-30",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Neethi Gopinadh",
-     "description": null,
-     "email": "neethi.gopinadh@agile.nu",
-     "telephone": "0760203611",
-     "contact_type": "Rekryterare"
-    }
-   ],
-   "apply_url": "https://recruit.agile.nu/apply/jp-026d2fb3ca68e7e1?source=platsbanken",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31784076",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Driv strategiska initiativ inom CRM, kundorkestrering och personalisering i en senior roll med tydligt affärs- och kundfokus.\nHär får du möjlighet att leda utvecklingen av framtidens kundkommunikation och personalisering i en komplex verksamhet. Du arbetar nära både verksamhet och teknik för att skapa lösningar som stärker kundupplevelsen och ger mätbar affärsnytta.\nOm rollen\nDriv produkt- och utvecklingsinitiativ inom CRM, kundbearbetning och personalisering.\nTa ett strategiskt ansvar för kundorkestrering och framtida plattformsval.\nSamverka med utvecklingsteam, verksamhet och andra centrala intressenter.\n\nDet här kommer du göra\nProjektleda en RFP och bidra till utvärdering av framtida lösningar.\nDriva arbetet från behovsanalys och kravställning till implementation och lansering.\nPrioritera initiativ utifrån kundinsikter, tester och affärsvärde.\nSäkerställa struktur, framdrift och tydliga leveranser i flera parallella aktiviteter.\n\nVi söker dig som har\nSenior erfarenhet av projektledning och eller produktledning.\nErfarenhet av CRM, Martech och digital kundbearbetning.\nFörmåga att omsätta verksamhetsbehov till krav, prioriteringar och konkreta aktiviteter.\nErfarenhet av intressenthantering i större och komplexa organisationer.\nMeriterande erfarenhet från retail, e-handel eller kundnära digitala produkter.\n\nTeknik & Verktyg\nCRM-plattformar och Martech-ekosystem.\nMarketing automation och personaliseringsplattformar.\nKundorkestrering och datadriven kundkommunikation.\nRFP-processer och leverantörsutvärdering.\n\nUppdragets period och omfattning\n\nHeltid i Stockholm med upp till 25 procent distansarbete. Uppdragsdatum bekräftas i dialog. Flytande engelska krävs.\nAnsök senast 2026-11-30.",
-   "scb_salary": {
-    "ssyk": "2431",
-    "occupation": "Marknadsanalytiker och marknadsförare m.fl.",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 53000,
-    "source": "SCB TAB5932",
-    "p10": 35200,
-    "p25": 42400,
-    "p75": 65100,
-    "p90": 78500,
-    "mean": 55700
    }
   },
   {

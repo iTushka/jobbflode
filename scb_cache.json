@@ -3380,6 +3380,36 @@
    "p90": 60200,
    "mean": 45500,
    "t": 1796052738.7938066
+  },
+  "v3|5342|kommunal": {
+   "ssyk": "5342",
+   "occupation": "Vårdare, boendestödjare",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 33300,
+   "source": "SCB TAB5932",
+   "p10": 28100,
+   "p25": 30500,
+   "p75": 36200,
+   "p90": 38900,
+   "mean": 33400,
+   "t": 1796104136.2449653
+  },
+  "v3|4119|privat": {
+   "ssyk": "4119",
+   "occupation": "Övriga kontorsassistenter och sekreterare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 36800,
+   "source": "SCB TAB5932",
+   "p10": 27500,
+   "p25": 32000,
+   "p75": 42000,
+   "p90": 48000,
+   "mean": 37500,
+   "t": 1796104138.1352262
   }
  },
  "table": {

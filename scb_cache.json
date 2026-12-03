@@ -3425,6 +3425,21 @@
    "p90": 50000,
    "mean": 37600,
    "t": 1796270017.053612
+  },
+  "v3|3323|privat": {
+   "ssyk": "3323",
+   "occupation": "Inköpare och upphandlare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 49900,
+   "source": "SCB TAB5932",
+   "p10": 38000,
+   "p25": 42300,
+   "p75": 59500,
+   "p90": 70000,
+   "mean": 52600,
+   "t": 1796318407.5198236
   }
  },
  "table": {

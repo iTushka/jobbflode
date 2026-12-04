@@ -1,7 +1,147 @@
 {
- "updated": "2026-12-03T17:19:22+00:00",
- "count": 260,
+ "updated": "2026-12-04T05:16:07+00:00",
+ "count": 256,
  "ads": [
+  {
+   "id": "31812814",
+   "title": "Handledare \"Solna\"",
+   "employer": "JobRivers AB",
+   "employer_url": "www.jobrivers.se",
+   "municipality": "Solna",
+   "region": "Stockholms län",
+   "published": "2026-12-03T23:06:00",
+   "deadline": "2027-02-28",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [
+     {
+      "weight": null,
+      "concept_id": "6R9z_5K1_J4A",
+      "label": "Handledarerfarenhet",
+      "legacy_ams_taxonomy_id": "608688"
+     }
+    ],
+    "languages": [
+     {
+      "weight": 10,
+      "concept_id": "zSLA_vw2_FXN",
+      "label": "Svenska",
+      "legacy_ams_taxonomy_id": "502"
+     }
+    ],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "JobRivers Rekrytering",
+     "description": null,
+     "email": "info@jobrivers.se",
+     "telephone": null,
+     "contact_type": null
+    }
+   ],
+   "apply_url": null,
+   "apply_email": "info@jobrivers.se",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31812814",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Om oss:\nVi är en framstående rekryteringsverksamhet med fokus på att skapa nöjda arbetsgivare och att matcha kompetent personal med olika branscher. Vårt övergripande mål är att skapa tillfredsställda arbetsgivare, identifiera och utnyttja talanger samt bidra till att minska arbetslösheten. Vår vision är att förbättra varje individs livssituation genom att matcha varje individ mot lämpliga arbetsplatser och möjliggöra utbildning.\nVåra värderingar:\nPå JobRivers präglas arbetskulturen av öppenhet, högt i tak och välkomnande kreativitet. Vi söker ständigt efter talangfulla individer som delar våra värderingar och kan bidra till att stärka vår organisation. Vi tror på människors potential och arbetar för att stödja och inspirera dem. Genom vårt arbete för vi samman arbetssökande och arbetsgivare, vilket stärker motivationen och öppnar nya möjligheter för våra deltagare och våra samarbetspartner.\nVår vision: \nVi betraktar varje individ som en ovärderlig resurs och strävar efter att erbjuda utvecklings- och karriärmöjligheter. Vi motiveras av att se människor växa och utvecklas, och därför skapar vi möjligheter för dig att arbeta med det du brinner för. Tillsammans med våra kvalificerade chefer bygger du din karriär och ges möjligheten att fortsätta utvecklas och förverkliga dina mål och drömmar!\nOm tjänsten:\nVi letar efter en engagerad individ som delar vår vision och strävar efter att vara en del av förändringen i människors liv. Du kommer att arbeta både självständigt och i team, där idéer delas för att förbättra och sprida kunskap inom hela teamet. Du bör ha erfarenhet av dokumentation och brinna för att coacha deltagare som strävar efter att nå fram till utbildning eller arbete.\nVi ser gärna att du har akademiska kunskaper motsvarande:\nAlternativ 1:\nHögskoleutbildning om minst 180 högskolepoäng (120 poäng enligt det äldre systemet) eller motsvarande utländsk utbildning.\nMinst ett års arbetslivserfarenhet motsvarande heltid.\n\nAlternativ 2:\nMinst ett års heltidsstudier på eftergymnasial nivå med godkänt resultat. Utbildningen ska vara på en nivå som förutsätter slutförd gymnasieutbildning med grundläggande behörighet eller motsvarande utländsk utbildning.\nMinst tre års arbetslivserfarenhet motsvarande heltid.\nArbetslivserfarenhet från flera anställningar eller uppdrag kan räknas samman. Deltidsarbete och timanställningar räknas utifrån arbetets omfattning. Du ska kunna styrka din utbildning och arbetslivserfarenhet med verifierbara intyg. Ange gärna i din ansökan vilket alternativ du uppfyller.\n\nDet är meriterande om du är flerspråkig, och du bör behärska svenska språket i tal och skrift.\nInformation:\nVi genomför intervjuer kontinuerligt, och tjänsten kommer att tillsättas så snart vi hittar den lämpliga kandidaten. Tjänsten är på deltid 50% och arbetsplatsen är belägen i Solna.\nAnsökningar:\nSkicka in din ansökan via e-post till \"info@jobrivers.se\". Ser fram emot att ta emot era ansökningar.\nVarmt välkomna!\nÖppen för alla\nVi fokuserar på din kompetens, inte dina övriga förutsättningar. Vi är öppna för att anpassa rollen eller arbetsplatsen efter dina behov.",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31812765",
+   "title": "Senior DevOps Engineer",
+   "employer": "Agile Resources AB",
+   "employer_url": null,
+   "municipality": "Södertälje",
+   "region": "Stockholms län",
+   "published": "2026-12-03T20:55:53",
+   "deadline": "2027-01-02",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Neethi Gopinadh",
+     "description": null,
+     "email": "neethi.gopinadh@agile.nu",
+     "telephone": "0760203611",
+     "contact_type": "Rekryterare"
+    }
+   ],
+   "apply_url": "https://recruit.agile.nu/apply/jp-55e28caba10995f1?source=platsbanken",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31812765",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Vi söker en senior DevOps Engineer som vill stärka säkerhet, stabilitet och automation i molnbaserade plattformar.\nHär får du en nyckelroll i att utveckla, säkra och driftsätta moderna molnplattformar för digitala tjänster. Du arbetar nära utvecklare, arkitekter, UX-specialister och dataspecialister för att skapa robusta och effektiva lösningar. Rollen passar dig som trivs med att kombinera utveckling, infrastruktur och operativt ansvar.\nOm rollen\nArbeta hands-on med molninfrastruktur, DevOps och mjukvaruutveckling.\nFörbättra stabilitet, säkerhet och driftbarhet i plattformar för digitalt innehåll.\nBidra självständigt i tekniska initiativ från implementation till dokumentation.\nStötta teamet genom kunskapsdelning och teknisk vägledning.\n\nDet här kommer du göra\nFörvalta och vidareutveckla AWS-baserad molninfrastruktur.\nDriva förbättringar inom CI/CD, automation och Infrastructure as Code.\nFelsöka applikationer, driftsättningsflöden och molnmiljöer.\nHantera incidenter och stärka den operativa stabiliteten.\nSamarbeta med arkitekter och utvecklingsteam kring lösningsdesign.\n\nVi söker dig som har\nSenior erfarenhet av mjukvaruutveckling och molninfrastruktur.\nStark kompetens inom AWS och DevOps-principer.\nErfarenhet av CI/CD-pipelines och Infrastructure as Code.\nGod kunskap om nätverk, operativsystem och felsökning.\nErfarenhet av produktionsmiljöer och incidenthantering.\n\nTeknik & Verktyg\nMoln: AWS och Azure.\nAWS-tjänster: Lambda, EC2, ECS/Fargate, OpenSearch och RDS.\nSpråk: Java, Python, JavaScript, TypeScript, Bash och PowerShell.\nVerktyg: GitLab CI/CD, CloudFormation och Maven.\nMeriterande: Adobe Experience Manager, Marketo, Microsoft Entra ID och SQL.\n\nPraktisk information\nOrt: Södertälje.\nArbetssätt: Hybrid, med arbete på kontoret cirka 2–3 dagar per vecka.\nSpråk: Engelska.",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
   {
    "id": "31812269",
    "title": "QA-Assistent till ALS Sollentuna, Mikrolab Stockholm AB",
@@ -628,9 +768,9 @@
      "contact_type": null
     },
     {
-     "name": "Albin Clarstierna",
+     "name": "Akavia: Malin Andrén",
      "description": null,
-     "email": "albin.clarstierna@svenskakyrkan.se",
+     "email": "Malin.Andren@svenskakyrkan.se",
      "telephone": null,
      "contact_type": null
     },
@@ -642,9 +782,9 @@
      "contact_type": null
     },
     {
-     "name": "Akavia: Malin Andrén",
+     "name": "Albin Clarstierna",
      "description": null,
-     "email": "Malin.Andren@svenskakyrkan.se",
+     "email": "albin.clarstierna@svenskakyrkan.se",
      "telephone": null,
      "contact_type": null
     }
@@ -1060,18 +1200,18 @@
    },
    "contacts": [
     {
-     "name": "Lotta Hallgren",
-     "description": null,
-     "email": null,
-     "telephone": "08-41077600",
-     "contact_type": "Administrationschef"
-    },
-    {
      "name": "Georg  Kotirinne",
      "description": null,
      "email": null,
      "telephone": "08-41077600",
      "contact_type": "Ordförande Vision"
+    },
+    {
+     "name": "Lotta Hallgren",
+     "description": null,
+     "email": null,
+     "telephone": "08-41077600",
+     "contact_type": "Administrationschef"
     },
     {
      "name": "Hans  Haglund",
@@ -1619,13 +1759,6 @@
    },
    "contacts": [
     {
-     "name": "Behiye Arikan, Vision",
-     "description": null,
-     "email": null,
-     "telephone": "08-50840782",
-     "contact_type": null
-    },
-    {
      "name": "Tibor Muhi, Saco",
      "description": null,
      "email": null,
@@ -1638,6 +1771,13 @@
      "email": null,
      "telephone": "08-50833485",
      "contact_type": "Enhetschef"
+    },
+    {
+     "name": "Behiye Arikan, Vision",
+     "description": null,
+     "email": null,
+     "telephone": "08-50840782",
+     "contact_type": null
     }
    ],
    "apply_url": "https://stockholmsstad.varbi.com/se/what:job/jobID:997022/type:job/where:125/apply:1",
@@ -2017,16 +2157,16 @@
    },
    "contacts": [
     {
-     "name": "Ingela Kvist, Vision",
+     "name": "Ahasan Habib, Akademikerförbundet SSR",
      "description": null,
-     "email": "ingela.kvist@stockholm.se",
+     "email": "ahasan.habib@stockholm.se",
      "telephone": null,
      "contact_type": null
     },
     {
-     "name": "Ahasan Habib, Akademikerförbundet SSR",
+     "name": "Ingela Kvist, Vision",
      "description": null,
-     "email": "ahasan.habib@stockholm.se",
+     "email": "ingela.kvist@stockholm.se",
      "telephone": null,
      "contact_type": null
     },
@@ -2275,10 +2415,10 @@
    },
    "contacts": [
     {
-     "name": "Petra Hörnqvist",
+     "name": "Carl Korch, SACO",
      "description": null,
-     "email": "petra.hornqvist@stockholm.se",
-     "telephone": "08-50835764",
+     "email": "carl.korch@stockholm.se",
+     "telephone": "08-50847960",
      "contact_type": null
     },
     {
@@ -2289,10 +2429,10 @@
      "contact_type": null
     },
     {
-     "name": "Carl Korch, SACO",
+     "name": "Petra Hörnqvist",
      "description": null,
-     "email": "carl.korch@stockholm.se",
-     "telephone": "08-50847960",
+     "email": "petra.hornqvist@stockholm.se",
+     "telephone": "08-50835764",
      "contact_type": null
     },
     {
@@ -3317,18 +3457,18 @@
    },
    "contacts": [
     {
-     "name": "Clea Hydman",
-     "description": null,
-     "email": "clea.hydman@vision.se",
-     "telephone": "+46702611921",
-     "contact_type": "Ombud"
-    },
-    {
      "name": "Patrik Säker",
      "description": null,
      "email": "patrik.saker@vision.se",
      "telephone": "+46722232168",
      "contact_type": "Enhetschef"
+    },
+    {
+     "name": "Clea Hydman",
+     "description": null,
+     "email": "clea.hydman@vision.se",
+     "telephone": "+46702611921",
+     "contact_type": "Ombud"
     }
    ],
    "apply_url": "https://web103.reachmee.com/ext/I010/659/main?site=5&validator=b72a49f098198af996e9e53ca31b9b63&lang=SE&rmpage=job&rmjob=986&utm_medium=talentech_publishing&utm_source=jobtip",
@@ -4103,61 +4243,6 @@
     "p75": 54900,
     "p90": 59900,
     "mean": 50300
-   }
-  },
-  {
-   "id": "31795948",
-   "title": "Mainframe DevOps Engineer  Stockholm",
-   "employer": "Soros Consulting AB",
-   "employer_url": null,
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-30T16:07:35",
-   "deadline": "2026-12-03",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Tidsbegränsad anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "cBBa_ngH_fCx",
-    "label": "Systemförvaltare m.fl.",
-    "legacy_ams_taxonomy_id": "2515"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://sorosconsulting.se/2026/11/30/mainframe-devops-engineer-stockholm/",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31795948",
-   "keywords": [
-    "systemförvaltare"
-   ],
-   "description": "Vi söker en erfaren mainframe CI/CD-specialist till ett uppdrag hos en stor nordisk bank.\nOm uppdraget\nRollen fokuserar på mainframe-modernisering, särskilt migrering bort från Broadcom-verktyg, och kräver god teknisk kompetens inom z/OS-miljöer, utvecklingsverktyg och CI/CD-processer. Du agerar expert för mainframe-utveckling och CI/CD-lösningar, designar och implementerar moderna utvecklings- och CI/CD-miljöer, stöttar migrering från äldre utvecklingsverktyg och definierar tekniska lösningar och best practice för att modernisera mainframe-arbetsflöden, i nära samarbete med tekniska team och intressenter.\nObligatoriska krav\nSamtliga krav behöver kunna styrkas tydligt med beskrivningar och hänvisningar till uppdrag i CV.\nDokumenterad erfarenhet av migrering bort från Broadcom-verktyg (t.ex. Endevor, Easytrieve, Telon, TPX, CA Spool, JCL Check).\n Gedigen kunskap och praktisk erfarenhet av IBM z/OS-miljöer.\n Erfarenhet av att designa, implementera eller förvalta CI/CD-pipelines för mainframe-system.\n Tidigare erfarenhet från bank- eller finansbranschen.\n Stark problemlösningsförmåga och förmåga att arbeta självständigt som teknisk expert.\n\nMeriterande\nErfarenhet av moderna utvecklingsverktyg som VS Code, Git och Zowe.\n Kunskap om IBM Dependency Based Build (DBB).\n\nUppdragsinformation\nRoll: Mainframe DevOps Engineer\nPlacering: Stockholm\nOmfattning: 100%\nStart: 2027-01-04\nPeriod: 2027-01-04 – 2027-06-30\nSista ansökningsdag: 2026-12-03\nHar du frågor om uppdraget? Kontakta oss på jobb@sorosconsulting.se\nOm Soros Consulting\nSoros Consulting arbetar med kvalificerad konsultförmedling inom IT, teknik och verksamhetsutveckling. Vi matchar erfarna specialister med uppdrag där deras kompetens skapar tydliga resultat. Vårt fokus är kvalitet, långsiktighet och att skapa goda förutsättningar både för konsulter och uppdragsgivare genom tydlighet, professionalism och hållbara relationer.\nTveka inte på att skicka in din ansökan redan idag!\nfölj oss på Linkedin för fler jobbmöjligheter:\nHemsida – https://sorosconsulting.se/\nInstagram – https://www.instagram.com/sorosconsulting",
-   "scb_salary": {
-    "ssyk": "2515",
-    "occupation": "Systemförvaltare m.fl.",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 53600,
-    "source": "SCB TAB5932",
-    "p10": 39500,
-    "p25": 44400,
-    "p75": 63300,
-    "p90": 71100,
-    "mean": 54900
    }
   },
   {
@@ -9153,53 +9238,6 @@
    }
   },
   {
-   "id": "31785438",
-   "title": "Drift och jour av Linuxsystem (SRE/DevOps)",
-   "employer": "Scalability AB",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-27T09:36:40",
-   "deadline": "2026-12-03",
-   "driving_license_required": false,
-   "scope": "Deltid",
-   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 0,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": null,
-   "apply_email": "jobs@scalability.se",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31785438",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Älskar du Linux? Då kan vi ha det perfekta extrajobbet för dig som önskar ett extrajobb som delvis utförs utanför ordinarie kontorstid. Det kan exempelvis kombineras med studier.\nDin uppgift kommer att vara att delta i ett rullande jourschema tillsammans med andra mycket Linuxkunniga kollegor.\nJouren avser drift av ett antal Linuxmiljöer med servermjukvara som i princip uteslutande består av öppen mjukvara (open source).\nDjupgående Linuxkunskap, erfarenhet av uppsäkring av Linuxmiljöer samt grundmurat intresse för öppen mjukvara är starkt meriterande för rollen.\nHar du erfarenhet av någon eller några av nedanstående mjukvaror är även det meriterande:\nAnsible\nDocker\nElasticsearch\nGrafana\nGrafana Loki\nGrafana Tempo\nKubernetes (K3s)\nMongoDB\nMySQL\nNginx\nPostgreSQL\nPrometheus\nRabbitMQ\nTraefik\nUvicorn\nuWSGI\nXCP-ng\n\n\n\nFör att ansöka, skicka ett kort mail till jobs@scalability.se och inkludera referensen \"jour\" i ämnesraden så tar vi det därifrån.\nVarmt välkommen med din ansökan!",
-   "scb_salary": {
-    "ssyk": "3513",
-    "occupation": "Systemadministratörer",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 46000,
-    "source": "SCB TAB5932",
-    "p25": 38000,
-    "p75": 56000,
-    "mean": 47700
-   }
-  },
-  {
    "id": "31785392",
    "title": "Trafik- och markupplåtelseplanerare - Stadsbyggnadsförvaltningen",
    "employer": "Uppsala kommun",
@@ -10141,63 +10179,6 @@
    }
   },
   {
-   "id": "31784058",
-   "title": "Lösningsarkitekt inom UiPath och automation",
-   "employer": "Agile Resources AB",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-26T19:53:30",
-   "deadline": "2026-12-03",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Neethi Gopinadh",
-     "description": null,
-     "email": "neethi.gopinadh@agile.nu",
-     "telephone": "0760203611",
-     "contact_type": "Rekryterare"
-    }
-   ],
-   "apply_url": "https://recruit.agile.nu/apply/jp-bfa92deda15146ab?source=platsbanken",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31784058",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Ta arkitekturellt ägarskap för skalbara och säkra UiPath-baserade automationstjänster i en komplex företagsmiljö.\nVi söker en senior Solution Architect med djup kompetens inom UiPath och RPA. Du får en central roll i att forma, styra och vidareutveckla skalbara automationstjänster i en komplex verksamhetsmiljö.\nRollen kombinerar teknisk lösningsarkitektur med kravhantering, kvalitetssäkring och samordning av externa leveransteam. Du arbetar nära verksamhet, produktägare och interna arkitekter för att säkerställa långsiktigt hållbara automationslösningar.\nOm rollen\nTa arkitekturellt ägarskap för UiPath-baserade automationstjänster.\nSäkerställa att lösningar är säkra, skalbara och förvaltningsbara.\nDefiniera tydliga arkitekturella gränser mellan UiPath och andra automationsplattformar.\nDriva styrning, kvalitet och kontinuerlig förbättring av tjänsteleveransen.\n\nDet här kommer du göra\nGranska lösningsdesign, integrationer, plattformsanvändning och livscykelhantering.\nStyra och kvalitetssäkra lösningar som levereras av externa partners.\nHantera verksamhetsbehov, kravinsamling och kartläggning av automationscase.\nSamordna leverantörsteam och stödja operativ onboarding, uppdateringar och förbättringsarbete.\nGenomföra lösningsdemonstrationer och samla in återkoppling från verksamheten.\n\nVi söker dig som har\nSenior erfarenhet som Solution Architect inom UiPath och RPA.\nErfarenhet av arkitekturstyrning och teknisk kvalitetssäkring av externa leveranser.\nGod förståelse för enterprise integration och komplexa IT-landskap.\nErfarenhet av leverantörsstyrning, service management och kravhantering.\nFörmåga att kommunicera tydligt med både tekniska och verksamhetsnära intressenter.\n\nTeknik & Verktyg\nUiPath och UiPath Orchestrator.\nRPA, automatisering och händelsedriven automation.\nGitHub och CI/CD-processer.\nMicrosoft Power Platform och ServiceNow.\nAzure API Management och Azure Service Bus.\n\nUppdragets period och omfattning\n\nHeltid i Stockholm med start i december 2026 och planerat slut 31 maj 2027. Goda kunskaper i svenska krävs. Flytande engelska krävs.\nAnsök senast 2026-12-03.",
-   "scb_salary": {
-    "ssyk": "2511",
-    "occupation": "Systemanalytiker och IT-arkitekter m.fl.",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 60000,
-    "source": "SCB TAB5932",
-    "p10": 43800,
-    "p25": 52500,
-    "p75": 70900,
-    "p90": 81300,
-    "mean": 62300
-   }
-  },
-  {
    "id": "31783998",
    "title": "Lawgent: Marknads- och försäljningsansvarig",
    "employer": "Nordic Investin Group Aktiebolag",
@@ -10578,61 +10559,6 @@
     "p75": 36400,
     "p90": 39200,
     "mean": 34200
-   }
-  },
-  {
-   "id": "31783577",
-   "title": "Rekryterare till samhällviktig verksamhet i Stockholm!",
-   "employer": "Sway Sourcing Sweden Aktiebolag",
-   "employer_url": "https://www.swaysourcing.com",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-26T16:40:37",
-   "deadline": "2026-12-03",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "bjqk_F3A_5Hk",
-    "label": "Personal- och HR-specialister",
-    "legacy_ams_taxonomy_id": "2423"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://www.swaysourcing.com/jobs/8507845-rekryterare-till-samhallviktig-verksamhet-i-stockholm/applications/new?promotion=2315899-arbetsformedlingen",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31783577",
-   "keywords": [
-    "rekryterare"
-   ],
-   "description": "Är du en erfaren rekryterare med bakgrund från statlig verksamhet och ett starkt kunnande inom kompetensbaserad rekrytering? Då kan detta vara nästa uppdrag för dig!\n🎯Om uppdraget\nSom rekryterare ansvarar du självständigt för hela rekryteringsprocessen från uppstart och kravprofil till urval, intervjuer och avslut.\nRekryteringarna omfattar såväl specialist- som stödfunktioner. Det kan exempelvis handla om läkare, tandläkare, socionomer, jurister, hälsoekonomer, statistiker och IT-specialister samt roller inom ekonomi, registratur och HR.\nMånga av tjänsterna ställer höga krav på både akademisk bakgrund och specialistkompetens, vilket gör detta till ett uppdrag för dig som är trygg i att driva kvalificerade rekryteringsprocesser och möta seniora kandidater och chefer.\n✅Vi söker dig som:\nHar erfarenhet av att självständigt driva hela rekryteringsprocessen från start till mål\n\n\nÄr senior inom rekrytering och har minst 2 års erfarenhet av rekrytering inom statlig verksamhet\n\n\nHar flerårig erfarenhet och mycket god vana av kompetensbaserad rekrytering (KBR)\n\n\nHar en personalvetarexamen eller likvärdig HR-utbildning.\n\n\n\nPraktiska detaljer:\n📍 Placeringsort: Stockholm ⏱️ Omfattning: Heltid 100 % 📅 Uppdragsperiod: 2027-01-01 till 2027-06-30 ⏳ Ansök senast: 3 december 2026\nLåter det som ett uppdrag för dig?\nSkicka in din ansökan så snart som möjligt. Vi ser fram emot att komma i kontakt med dig som vill bidra med din rekryteringskompetens i en kvalificerad och kunskapsintensiv verksamhet.\nSway Sourcing är en innovativ rekryteringspartner som specialiserar sig på att matcha rätt talang med rätt företag – snabbt och effektivt. Vårt huvudfokus ligger inom Ekonomi, Administration, HR, Marknad och IT, men vi har även den breda expertis och flexibilitet som krävs för att leverera skräddarsydda rekryteringslösningar inom alla branscher.\nTrots att vi är en relativt ny aktör har vi redan byggt förtroende hos många av Sveriges största företag och arbetar både nationellt och internationellt. Med baser i Sverige och Spanien erbjuder vi en unik kombination av lokal expertis och global räckvidd. Vårt starka nätverk och djupa branschinsikter gör oss till en självklar partner för företag som vill ligga steget före i sin rekrytering.",
-   "scb_salary": {
-    "ssyk": "2423",
-    "occupation": "Personal- och HR-specialister",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 50400,
-    "source": "SCB TAB5932",
-    "p10": 36200,
-    "p25": 42400,
-    "p75": 60700,
-    "p90": 74900,
-    "mean": 53700
    }
   },
   {
@@ -11173,69 +11099,6 @@
     "p25": 38000,
     "p75": 56000,
     "mean": 47700
-   }
-  },
-  {
-   "id": "31782709",
-   "title": "Rekryterare",
-   "employer": "Quest Consulting Sverige AB",
-   "employer_url": null,
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-26T14:34:50",
-   "deadline": "2026-12-03",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "bjqk_F3A_5Hk",
-    "label": "Personal- och HR-specialister",
-    "legacy_ams_taxonomy_id": "2423"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Quest Consulting",
-     "description": null,
-     "email": "info@quest.se",
-     "telephone": null,
-     "contact_type": null
-    }
-   ],
-   "apply_url": "https://pnty-apply.ponty-system.se/quest?id=8762&pnty_src=platsbanken",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31782709",
-   "keywords": [
-    "rekryterare"
-   ],
-   "description": "Uppdragsbeskrivning\nVi söker en erfaren rekryterare till ett uppdrag för att självständigt driva hela rekryteringsprocessen från start till mål.\nUppdraget omfattar rekrytering av såväl kvalificerade specialister som medarbetare inom olika stödfunktioner, exempelvis läkare, tandläkare, socionomer, jurister, hälsoekonomer, statistiker, IT-personal, ekonomer, registratorer och HR-personal.\nRekryteringarna avser ofta komplexa kompetensprofiler med hög akademisk utbildningsnivå, ibland dubbla examina, samt lång yrkeserfarenhet.\nObligatoriska krav\nDu ska ha erfarenhet av att självständigt driva hela rekryteringsprocessen från start till mål.\nDu ska ha praktisk erfarenhet av kompetensbaserad rekrytering (KBR), enbart kännedom om metoden är inte tillräckligt.\nDu ska ha erfarenhet av search och aktiv kontakt med potentiella kandidater via LinkedIn.\n\nDin ansökan\nLåter rollen intressant och passande? Ansök i så fall omgående för vi intervjuar löpande och rollen kan tillsättas innan sista ansökningsdatum.\nVi kan enbart ta emot och bearbeta din ansökan genom att du registrerar ditt CV i vår portal. Med avseende på GDPR kan vi ej ta emot ansökningar via e-post. Varmt välkommen med din ansökan! Uppdraget är en del av Quest Consulting personaluthyrning.\nOm oss\nQuest Consulting är ett auktoriserat konsultbolag med kollektivavtal, försäkringar, friskvård och tjänstepension. Vi är specialiserade inom IT, Teknik, HR, Administration och Ekonomi. Vår målsättning är att vara din personliga samarbetspartner och just därför är det så viktigt för oss att arbeta efter våra kärnvärden där våra ledord är att vara Personliga, Nyskapande och Professionella.",
-   "scb_salary": {
-    "ssyk": "2423",
-    "occupation": "Personal- och HR-specialister",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 50400,
-    "source": "SCB TAB5932",
-    "p10": 36200,
-    "p25": 42400,
-    "p75": 60700,
-    "p90": 74900,
-    "mean": 53700
    }
   },
   {
@@ -11827,70 +11690,6 @@
     "p75": 60700,
     "p90": 74900,
     "mean": 53700
-   }
-  },
-  {
-   "id": "31782108",
-   "title": "Hemsjukvårds- och mottagningssköterska till Johannes Husläkarmottagning",
-   "employer": "REGION STOCKHOLM",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-26T13:18:49",
-   "deadline": "2026-12-03",
-   "driving_license_required": true,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Mathias Israelsson, Vårdförbundet",
-     "description": null,
-     "email": null,
-     "telephone": "08-12340141",
-     "contact_type": null
-    },
-    {
-     "name": "Susan Kamareji",
-     "description": null,
-     "email": null,
-     "telephone": "070-2695706",
-     "contact_type": "Enhetschef"
-    }
-   ],
-   "apply_url": "https://regionstockholm.varbi.com/se/what:job/jobID:992930/type:job/where:125/apply:1",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31782108",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Vill du arbeta på en välfungerande vårdcentral med nöjda patienter och medarbetare?\nVår arbetsplats:\nHusläkarmottagningen Johannes är en trivsam vårdcentral på Norrmalm med ca 10 500 listade patienter och drygt 100 inskrivna i hemsjukvården. Vi är olika professioner om ca 30 medarbetare som arbetar tillsammans på vårdcentralen och har nära teamarbete i all patientkontakt. Vi är ett positivt och sammansvetsat team och har en ekonomi i balans.\n \nHusläkarmottagningen Johannes är en del av Stockholms länssjukvårdsområde (SLSO), den regionsägda primärvården i Stockholm. Vår huvudfokus är vård med hög kvalitet och en god arbetsmiljö för alla medarbetare. Tillsammans tar vi ansvar för patienterna och för varandra.\n \nDu kan läsa med om oss på Husläkarmottagningen Johannes - Vår vård\nVi erbjuder också våra medarbetare förmåner såsom flexibla arbetstider, friskvårdsersättning, fri öppen hälso- och sjukvård samt tjänstepension mm. Du kan läsa mer om våra förmåner på Förmåner hos Stockholms läns sjukvårdsområde\nArbetsuppgifter:\n- Vi erbjuder en omväxlande tjänst med alla sedvanligt förekommande arbetsuppgifter för distriktssköterska/sjuksköterska på vårdcentral. På vårdcentralen finns även sköterskeledda mottagningar för astma/KOL-, diabetes-, hypertoni samt äldremottagning.\n- Hemsjukvården är fördelad på tre team där du som distriktssköterska/ sjuksköterska ansvarar för ett team. Du arbetar omväxlande en vecka ute i hemsjukvården och en vecka på mottagning. Du kommer att tillsammans med en annan kollega ansvara för ca 35 hemsjukvårds patienter. Våra undersköterskor arbetar också i hemsjukvården och ingår i teamet. Arbetsuppgifterna innebär stor frihet under ansvar och som sjuksköterska lägger du själv upp din dag och planerar dina besök i samråd med övriga kollegor och i teamet\nUpptagningsområde är litet med gångavstånd mellan patienterna. Mottagningen har en hemsjukvårdsläkare som har hand om alla hemsjukvårdspatienter.\n- Mottagningsarbetet innehåller telefonrådgivning i TeleQ, jourmottagning samt egen bokad mottagning.\n- Arbetssättet är flexibelt och det finns möjlighet att arbeta med telefonrådgivning hemifrån vissa dagar.\n- I uppdraget ingår handledning av studenter och kollegor.\nKvalifikationer:\nLegitimerad distriktssköterska/ sjuksköterska med behörighet att verka inom svensk sjukvård. Diabetes eller astma/KOL-kompetens är meriterande.\nDå vi ligger i innerstaden och vi utför hembesök till fots eller med cykel så behövs inte körkort för denna tjänst.\nPersonliga egenskaper:\nVi lägger stor vikt vid personlig lämplighet.\nVi söker dig som är van att arbeta självständigt, men som uppskattar nära samarbete med andra yrkesgrupper och som är flexibel.\nDu är lyhörd och noggrann samt arbetar med ett etiskt och medicinskt förhållningssätt där du känner ansvar för dina patienter, för dina kollegor och för verksamheten.\nAnställningsform:\nTillsvidare anställning. Dina arbetstider kommer att vara dagtid på vardagar. Tillträde enligt överenskommelse. Provanställning kan komma att tillämpas.\nÖvrig information:\nVi kommer löpande att gå igenom ansökningar och kan kalla till intervju innan sista ansökningsdag.\nVälkommen med din ansökan!\nTjänsten tillsätts under förutsättning att den inte behöver tas i anspråk för intern omplacering, enligt gällande regelverk.\nVid patientnära arbete inom Stockholms läns sjukvårdsområde:\n- tillämpas registerkontroll före beslut om anställning enligt SLSO:s övergripande anvisning för registerkontroll vid anställning.\n- ska medarbetare som kommer att ha patientkontakt genomgå nyanställningsundersökning, enligt gällande direktiv, vilket sker genom företagshälsovården innan anställning.\n- krävs, förutom svensk yrkeslegitimation, goda kunskaper i svenska språket motsvarande nivå C1 enligt den gemensamma europeiska referensramen (GERS). Samma krav är vägledande vad gäller icke-legitimerad personal med patientkontakt.\nStockholms läns sjukvårdsområde (SLSO) är en av Sveriges största vårdgivare med 11 600 medarbetare. Vi erbjuder hälso- och sjukvård i Region Stockholms regi inom psykiatri, primärvård, geriatrik, ASIH, närakuter, somatisk specialistvård, habilitering och hälsa samt hjälpmedel. I samverkan med Karolinska Institutet bedriver vi forskning, utbildning och utveckling. Läs mer om SLSO här.\nAtt söka jobb i Region Stockholm\nVi eftersträvar jämställdhet och jämlikhet på vår arbetsplats och ser gärna sökande med olika bakgrund och förutsättningar.\nVi tar endast emot ansökningar via detta system. Ansök genom att klicka på knappen ”Ansök”. Ansökningar per brev eller e-post beaktas inte. Vi undanber oss direktkontakt med bemannings- och rekryteringsföretag samt säljare av ytterligare jobbannonser.\nVårt rekryteringssystem kan inte hantera anonyma ansökningar eller sökande med skyddade personuppgifter. Om du har skyddade personuppgifter ber vi dig att kontakta den kontaktpersonen som finns angiven i annonsen. Din ansökan kommer då att hanteras utanför rekryteringssystemet. Du bör även vara försiktig med vilken information du lämnar i din ansökan och endast ta med information som är relevant för den aktuella befattningen.\nRegion Stockholm ansvarar för hälso- och sjukvård, kollektivtrafik, regional utveckling och bidrar till kulturlivet. Varje dag, dygnet runt. I landets snabbaste växande region. Tillsammans skapar vi Europas attraktivaste storstadsregion.\nLäs mer om hur det är att jobba hos oss i Region Stockholm",
-   "scb_salary": {
-    "ssyk": "2224",
-    "occupation": "Distriktssköterskor",
-    "sector": "region",
-    "sector_label": "regionsektorn",
-    "year": "2025",
-    "median": 46100,
-    "source": "SCB TAB5932",
-    "p10": 41600,
-    "p25": 43800,
-    "p75": 48600,
-    "p90": 51400,
-    "mean": 46500
    }
   },
   {
@@ -15093,28 +14892,6 @@
   }
  ],
  "scb_table": {
-  "contents": {
-   "median": "Medianlön",
-   "p10": "10:e percentilen",
-   "p25": "25:e percentilen",
-   "p75": "75:e percentilen",
-   "p90": "90:e percentilen",
-   "mean": "Månadslön"
-  },
-  "all_contents": [
-   "Månadslön",
-   "Medianlön",
-   "10:e percentilen",
-   "25:e percentilen",
-   "75:e percentilen",
-   "90:e percentilen",
-   "Månadslön, 95 procent konfidensintervall",
-   "Medianlön, 95 procent konfidensintervall",
-   "Månadslön, 10:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 25:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 75:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 90:e percentilen, 95 procent konfidensintervall"
-  ],
   "table": "TAB5932",
   "api": "v2"
  },

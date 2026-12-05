@@ -1,7 +1,83 @@
 {
- "updated": "2026-12-05T13:24:42+00:00",
- "count": 267,
+ "updated": "2026-12-05T22:19:30+00:00",
+ "count": 268,
  "ads": [
+  {
+   "id": "31818562",
+   "title": "Senior M365 Product Expert  Microsoft 365 & Digital Workplace",
+   "employer": "Hykmann Global Business Solutions AB",
+   "employer_url": "https://www.hykmann.com/careers",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-05T14:46:00",
+   "deadline": "2027-01-04",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tidsbegränsad anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [
+     {
+      "weight": 10,
+      "concept_id": "nFJR_WkF_ir7",
+      "label": "Systemförvaltare",
+      "legacy_ams_taxonomy_id": "2919"
+     }
+    ],
+    "education": [
+     {
+      "weight": 10,
+      "concept_id": "WFCz_teU_KFf",
+      "label": "Teknik och teknisk industri",
+      "legacy_ams_taxonomy_id": "15"
+     }
+    ],
+    "education_level": [
+     {
+      "weight": 10,
+      "concept_id": "SdS6_SLL_mRJ",
+      "label": "Forskarutbildning",
+      "legacy_ams_taxonomy_id": "7"
+     }
+    ]
+   },
+   "contacts": [],
+   "apply_url": "https://www.hykmann.com/careers/jobs/1f474ab2-633e-45da-8792-29f71f1f3a8c",
+   "apply_email": "hr@hykmann.com",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31818562",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "🚀 Vi söker: Senior M365 Product Expert – Microsoft 365 & Digital Workplace\nFöretag: Hykmann Global Business Solutions AB\nRoll: Senior M365 Product Expert\nKompetensnivå: Senior\nPlaceringsort: Stockholm, Sverige\nArbetsmodell: 100 % på plats – distansarbete erbjuds inte\nUppdragsperiod: 11 januari – 31 December 2027\nSista ansökningsdag: 10 december 2026\nSpråk: Mycket god svenska och engelska i tal och skrift\nOm rollen\nVi söker en senior M365 Product Expert med bred teknisk kompetens inom Microsoft 365 och specialistkunskap inom Communication & Collaboration.\nDu kommer att ansvara för teknisk förvaltning och vidareutveckling av M365-tjänster i en komplex hybridmiljö. Rollen kombinerar teknisk expertis med produktförvaltning, Lifecycle Management, governance, säkerhet och förändringsledning.\nHuvudsakliga arbetsuppgifter\nFörvalta och vidareutveckla SharePoint Online/On-Premises, Microsoft Teams, OneDrive och Exchange Online/On-Premises.\nBevaka Microsoft 365 Roadmap, Message Center och Evergreen-uppdateringar samt analysera deras påverkan.\nGenomföra konsekvens- och riskanalyser samt ta fram rekommendationer och beslutsunderlag.\nAnsvara för Lifecycle Management (LCM), från introduktion och uppgradering till avveckling.\nArbeta med M365 Governance, konfiguration, informationshantering, säkerhet och integrationer.\nStödja avancerad felsökning, incident- och problemhantering.\nKravställa, koordinera och kvalitetssäkra tekniska leveranser från externa leverantörer.\nDriva tekniska förbättringsinitiativ och förändringar från analys till genomförande.\nHantera backlog, prioriteringar och kontinuerlig tjänsteutveckling enligt agila och Lean-baserade arbetssätt.\nSäkerställa teknisk dokumentation, riskhantering och förvaltningsprocesser.\n\nObligatoriska kompetenser\nMycket bred och djup teknisk kompetens inom Microsoft 365.\nMycket god praktisk kompetens inom:\nSharePoint Online och SharePoint On-Premises.\nMicrosoft Teams.\nOneDrive.\nExchange Online och Exchange On-Premises.\nDokumenterad erfarenhet av Microsoft 365 Evergreen och hantering av plattformsförändringar.\nErfarenhet av komplexa hybridmiljöer och integrationer mellan cloud och on-premises.\nErfarenhet av produkt- och tjänsteförvaltning samt Lifecycle Management.\nErfarenhet av teknisk kravställning och leveransuppföljning gentemot större outsourcingleverantörer.\nKunskap inom M365 Governance, identitet, autentisering, behörigheter, informationsskydd och informationsklassning.\nErfarenhet av IT-miljöer med höga krav på säkerhet, dokumentation, spårbarhet och regelefterlevnad.\nDokumenterad förmåga att självständigt driva tekniska förändringsinitiativ från behov till genomförande.\nErfarenhet av agila arbetssätt, backloghantering och prioritering.\nMycket god kommunikativ förmåga på svenska och engelska.\n\nMeriterande kompetenser\nErfarenhet från bank-, finans- eller försäkringsbranschen.\nMigreringsprojekt inom SharePoint och Exchange.\nTredjepartsintegrationer med Exchange, SharePoint, Teams och andra M365-tjänster.\nErfarenhet av lösningar för SharePoint Site Provisioning och Governance.\nErfarenhet av Office-mallhantering, e-postsignaturer och kompletterande SaaS-lösningar.\n\nPersonliga egenskaper\nVi söker dig som är självgående, initiativtagande och ansvarstagande. Du är strukturerad, kommunikativ och lösningsorienterad, med förmåga att hantera flera parallella initiativ och driva förändringar i komplexa organisationer. Du kan balansera verksamhetens behov och användarupplevelse mot tekniska krav, informationssäkerhet och regelefterlevnad.\nPlats & behörighet\nArbetsplats: Stockholm, Sverige.\n100 % närvaro på plats krävs.\nGiltigt arbetstillstånd och rätt att arbeta i Sverige är obligatoriskt.\nKandidater ska vara bosatta i Sverige eller villiga att flytta till Stockholm.\nKandidater bör vara tillgängliga omgående eller inom två veckor. Planerad uppdragsstart är 11 januari 2027.\n\nAnsök här: https://www.hykmann.com/careers\nHykmann Global Business Solutions AB\nWebbplats: https://hykmann.com\nRekommenderade hashtags\n#M365 #Microsoft365 #M365ProductExpert #DigitalWorkplace #MicrosoftTeams #SharePoint #SharePointOnline #ExchangeOnline #OneDrive #M365Governance #M365Evergreen #LifecycleManagement #LCM #HybridEnvironment #CloudServices #ITServiceManagement #StockholmJobs #SwedenJobs\nSkills\nM365",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
   {
    "id": "31818511",
    "title": "Project Manager inom fordonsutveckling",

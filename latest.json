@@ -1,7 +1,70 @@
 {
- "updated": "2026-12-04T22:30:22+00:00",
- "count": 271,
+ "updated": "2026-12-05T13:24:42+00:00",
+ "count": 267,
  "ads": [
+  {
+   "id": "31818511",
+   "title": "Project Manager inom fordonsutveckling",
+   "employer": "Agile Resources AB",
+   "employer_url": null,
+   "municipality": "Södertälje",
+   "region": "Stockholms län",
+   "published": "2026-12-05T13:41:59",
+   "deadline": "2027-01-04",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "dUuh_wwa_FGj",
+    "label": "Övriga förmedlare",
+    "legacy_ams_taxonomy_id": "3339"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Neethi Gopinadh",
+     "description": null,
+     "email": "neethi.gopinadh@agile.nu",
+     "telephone": "0760203611",
+     "contact_type": "Rekryterare"
+    }
+   ],
+   "apply_url": "https://recruit.agile.nu/apply/jp-8db1fff9c3761b27?source=platsbanken",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31818511",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Driv tvärfunktionella initiativ inom fordonsutveckling och skapa framdrift i ett projekt med fokus på fordonsinteriör.\nVill du leda ett komplext utvecklingsprojekt där samordning, struktur och framdrift är avgörande? Här får du driva tvärfunktionella initiativ inom fordonsutveckling med fokus på interiöra lösningar.\nOm rollen\nDriv ett utvecklingsprojekt inom fordonsinteriör framåt.\nSamordna team och intressenter över flera funktioner.\nSäkerställ leverans mot mål, tidplan, kostnad och milstolpar.\n\nDet här kommer du göra\nPlanera, koordinera och följa upp projektets aktiviteter.\nUpprätta och underhålla tidplaner och testplaner.\nFölja upp kostnader, beroenden och projektets risker.\nFacilitera projektmöten och skapa samsyn mellan berörda team.\nRapportera status, utmaningar och beslutspunkter till relevanta intressenter.\n\nVi söker dig som har\nMinst tre års erfarenhet av projektledning.\nErfarenhet av att driva tvärfunktionella projekt i komplexa organisationer.\nFörmåga att följa upp tidplaner, tester, kostnader och milstolpar.\nGod vana av intressenthantering och koordinering mellan team.\nMycket god förmåga att kommunicera på engelska i tal och skrift.\n\nTeknik & Verktyg\nProjektplanering och milstolpsstyrning.\nTestplanering och uppföljning.\nKostnadsuppföljning och riskhantering.\n\nPraktisk information\nOrt: Södertälje.\nArbetssätt: Hybrid med huvudsakligen arbete på plats, normalt fyra dagar per vecka.\nSpråk: Engelska, flytande i tal och skrift.",
+   "scb_salary": {
+    "ssyk": "3339",
+    "occupation": "Övriga förmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 40900,
+    "source": "SCB TAB5932",
+    "p10": 33200,
+    "p25": 35500,
+    "p75": 48000,
+    "p90": 61200,
+    "mean": 44800
+   }
+  },
   {
    "id": "31817955",
    "title": "Interim rekryteringschef till myndighet i Solna",
@@ -1611,13 +1674,6 @@
      "contact_type": null
     },
     {
-     "name": "Akavia: Malin Andrén",
-     "description": null,
-     "email": "Malin.Andren@svenskakyrkan.se",
-     "telephone": null,
-     "contact_type": null
-    },
-    {
      "name": "KyrkA: Andreas Sandberg",
      "description": null,
      "email": "Andreas.Sandberg@svenskakyrkan.se",
@@ -1628,6 +1684,13 @@
      "name": "Albin Clarstierna",
      "description": null,
      "email": "albin.clarstierna@svenskakyrkan.se",
+     "telephone": null,
+     "contact_type": null
+    },
+    {
+     "name": "Akavia: Malin Andrén",
+     "description": null,
+     "email": "Malin.Andren@svenskakyrkan.se",
      "telephone": null,
      "contact_type": null
     }
@@ -2043,11 +2106,11 @@
    },
    "contacts": [
     {
-     "name": "Georg  Kotirinne",
+     "name": "Hans  Haglund",
      "description": null,
      "email": null,
      "telephone": "08-41077600",
-     "contact_type": "Ordförande Vision"
+     "contact_type": "Vice orförande Vision"
     },
     {
      "name": "Lotta Hallgren",
@@ -2057,11 +2120,11 @@
      "contact_type": "Administrationschef"
     },
     {
-     "name": "Hans  Haglund",
+     "name": "Georg  Kotirinne",
      "description": null,
      "email": null,
      "telephone": "08-41077600",
-     "contact_type": "Vice orförande Vision"
+     "contact_type": "Ordförande Vision"
     }
    ],
    "apply_url": null,
@@ -2602,18 +2665,18 @@
    },
    "contacts": [
     {
-     "name": "Tibor Muhi, Saco",
-     "description": null,
-     "email": null,
-     "telephone": "070-0904448",
-     "contact_type": null
-    },
-    {
      "name": "Patrik Biverstedt",
      "description": null,
      "email": null,
      "telephone": "08-50833485",
      "contact_type": "Enhetschef"
+    },
+    {
+     "name": "Tibor Muhi, Saco",
+     "description": null,
+     "email": null,
+     "telephone": "070-0904448",
+     "contact_type": null
     },
     {
      "name": "Behiye Arikan, Vision",
@@ -3007,18 +3070,18 @@
      "contact_type": null
     },
     {
-     "name": "Ingela Kvist, Vision",
-     "description": null,
-     "email": "ingela.kvist@stockholm.se",
-     "telephone": null,
-     "contact_type": null
-    },
-    {
      "name": "Malin Sagman",
      "description": null,
      "email": "malin.sagman@stockholm.se",
      "telephone": "08-50814338",
      "contact_type": "Områdeschef"
+    },
+    {
+     "name": "Ingela Kvist, Vision",
+     "description": null,
+     "email": "ingela.kvist@stockholm.se",
+     "telephone": null,
+     "contact_type": null
     }
    ],
    "apply_url": "https://stockholmsstad.varbi.com/se/what:job/jobID:989841/type:job/where:125/apply:1",
@@ -3258,10 +3321,10 @@
    },
    "contacts": [
     {
-     "name": "Carl Korch, SACO",
+     "name": "Rafael Szoppe, Vision",
      "description": null,
-     "email": "carl.korch@stockholm.se",
-     "telephone": "08-50847960",
+     "email": "rafael.szoppe@stockholm.se",
+     "telephone": "08-50849152",
      "contact_type": null
     },
     {
@@ -3272,17 +3335,17 @@
      "contact_type": null
     },
     {
+     "name": "Carl Korch, SACO",
+     "description": null,
+     "email": "carl.korch@stockholm.se",
+     "telephone": "08-50847960",
+     "contact_type": null
+    },
+    {
      "name": "Petra Hörnqvist",
      "description": null,
      "email": "petra.hornqvist@stockholm.se",
      "telephone": "08-50835764",
-     "contact_type": null
-    },
-    {
-     "name": "Rafael Szoppe, Vision",
-     "description": null,
-     "email": "rafael.szoppe@stockholm.se",
-     "telephone": "08-50849152",
      "contact_type": null
     }
    ],
@@ -5322,61 +5385,6 @@
     "p75": 70600,
     "p90": 88500,
     "mean": 62000
-   }
-  },
-  {
-   "id": "31794847",
-   "title": "Recruitment Partner - Sales Market Sweden",
-   "employer": "H & M Hennes & Mauritz GBC AB",
-   "employer_url": null,
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-30T14:32:40",
-   "deadline": "2026-12-04",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "bjqk_F3A_5Hk",
-    "label": "Personal- och HR-specialister",
-    "legacy_ams_taxonomy_id": "2423"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://jobs.smartrecruiters.com/HMGroup/744000164019128-recruitment-partner-sales-market-sweden",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31794847",
-   "keywords": [
-    "rekryterare"
-   ],
-   "description": "Job Description\nWHAT YOU’LL DO\nJoin our newly established HR team of nine professionals and help shape the future of HR for H&M Sweden. You will have the opportunity to impact how we work and enable our people and business to succeed.\nYou will report to the People Manager for H&M Sweden Sales Market and own the full recruitment lifecycle, acting as a trusted advisor to hiring managers and ensuring a high-quality candidate experience from sourcing to onboarding.\nKey responsibilities include:\nManage full-cycle recruitment across multiple roles and business areas, balancing priorities while ensuring quality and efficiency.\nPartner with hiring managers to advise, align expectations, and support strong hiring decisions.\nBuild attraction strategies, proactively source talent, and develop pipelines for key roles.\nLead candidate assessments, interviews, offers, negotiations, and feedback.\nUse recruitment data and KPIs to identify opportunities and continuously improve ways of working.\nCollaborate across People and Business teams to ensure seamless recruitment and respond to evolving business needs.\n\nIf you enjoy collaborating, challenging today’s ways of working, and building something new, this is an exciting opportunity to make a real impact for our people and business in H&M Sweden Sales market.\n\n\nWHO YOU ARE\nWe are looking for people with…\nProven experience in full-cycle recruitment and talent acquisition.\nStrong stakeholder management skills with the ability to advise and influence hiring decisions.\nExcellent communication and negotiation abilities.\nSkilled in sourcing, talent attraction, and data-driven recruitment practices.\nProficient in recruitment systems, sourcing tools, and talent acquisition technologies.\nAble to manage multiple priorities and high recruitment volumes in a fast-paced environment.\nDegree in Human Resources, Business, or a related field.\n\n\n\nWHO WE ARE\nH&M Group is a global company of strong fashion brands and ventures. Our goal is to prove that there is no compromise between exceptional design, affordable prices, and sustainable solutions. We want to liberate fashion for the many, and our customers are at the heart of every decision we make.\nWe are made up of thousands of passionate and talented colleagues united by our shared culture and values. Together, we want to use our power, our scale, and our knowledge to push the fashion industry towards a more inclusive and sustainable future.\n\n\nWHY YOU’LL LOVE WORKING HERE \nAt H&M Group, we are proud to be a vibrant and welcoming company. We offer our employees attractive benefits with extensive development opportunities around the globe.\nAll our employees receive a staff discount card, usable on all our H&M Group brands in stores and online. Brands covered by the discount are H&M (Beauty and Move included), COS, Weekday, Monki, H&M HOME, & Other Stories, ARKET, Afound. In addition to our staff discount, all our employees are included in our H&M Incentive Program – HIP. You can read more about our H&M Incentive Program here.\n\n\nJOIN US\nOur uniqueness comes from a combination of many things – our inclusive and collaborative culture, our strong values, and opportunities for growth. But most of all, it’s our people who make us who we are.\nIf you feel your experience, skills and ambitions are right for this role, apply by sending your application in ENGLISH through the career site as soon as possible but no later than 4/12. As we review applications continuously, the role may be closed early.  \nThis is a permanent position based in our Office in Stockholm, Kungsgatan.\nTake the next step in your career together with us. The journey starts here.\n*We are committed to a recruitment process that is fair, equitable, and based on competency. We therefore kindly ask you to not attach a cover letter in your application.",
-   "scb_salary": {
-    "ssyk": "2423",
-    "occupation": "Personal- och HR-specialister",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 50400,
-    "source": "SCB TAB5932",
-    "p10": 36200,
-    "p25": 42400,
-    "p75": 60700,
-    "p90": 74900,
-    "mean": 53700
    }
   },
   {
@@ -7789,55 +7797,6 @@
    }
   },
   {
-   "id": "31787033",
-   "title": "IT-konsultsamordnare med fokus på inköp och avtalsförvaltning",
-   "employer": "Polismyndigheten",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-27T12:53:35",
-   "deadline": "2026-12-04",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": false,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://polisen.se/jobb-och-utbildning/lediga-jobb/2026/november/it-konsultsamordnare-med-fokus-pa-inkop-och-avtalsforvaltning/",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31787033",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Är du redo för en större uppgift?\nPolismyndigheten är Sveriges största myndighet med nästan 42 000 medarbetare över hela landet. Hos oss får du möjlighet att bidra till Polisens uppdrag – att öka tryggheten och minska brottsligheten i samhället. \nIT-avdelningens främsta uppgift är att tillhandahålla IT-tjänster till hela Polismyndigheten. IT-avdelningen en viktig del av det brottsförebyggande och brottsbekämpande arbetet och IT är ett av de viktigaste verktygen för att effektivisera polisen och öka kvaliteten i polisarbetet. Enheten IT-inköp ansvarar för Polismyndighetens inköpsverksamhet inom IT-området samt juridisk expertkompetens inom relevanta rättsområden såsom integritetsskyddslagstiftning, upphandlingslagstiftning, licensrätt, avtalsrätt och liknande IT-rättsliga områden. IT-inköp har en drivande och proaktiv roll när det gäller att förse polisorganisationen med IT-lösningar.\nArbetsbeskrivning\nArbetet innebär ett tvärfunktionellt nära samarbete med både medarbetare inom den egna sektionen men även med specialister och produktägare inom IT-verksamheten. I rollen kommer du både arbeta individuellt under eget ansvar och i grupp. Rollen kräver att du är prestigelös då du kommer att arbeta med gruppens samtliga förekommande uppgifter samt att du drivs av att vilja utvecklas och vill vara med och utveckla funktionen vidare. Som IT-konsultsamordnare arbetar du med inköpsverksamheten. Du kan även tilldelas att hantera generella inköp och andra uppgifter på sektionen. \nKvalifikationer\nDetta är en möjlighet för dig som har:\nEftergymnasial utbildning inom juridik, ekonomi eller inköp/upphandling alternativt arbetserfarenhet som arbetsgivaren bedömer relevant för tjänsten\nFlerårig erfarenhet av konsultförmedling med inriktning på IT\nGoda kunskaper i svenska och engelska, såväl i tal som i skrift\nSvenskt medborgarskap\n\n\n\nDet är meriterande om du även har: \nErfarenhet av att hantera konsultavrop och kravställning av konsulter inom IT-området.\nErfarenhet från förmedling av konsulter inom offentlig sektor.\nErfarenhet av hur konsultbranschen fungerar.\nHar varit kund- eller leveransansvarig avseende konsulttjänster inom IT-området. \n\n\n\nPersonliga egenskaper \nArbetsuppgifterna ställer krav på att du är strukturerad och noggrann samt har en god förmåga att skapa relationer. Du har en mycket god kommunikativ förmåga, både muntligt och skriftligt. Du tar emot beställningar från interna chefer och översätter dem till tydliga kravspecifikationer. Arbetet kräver att du är flexibel och att du lätt kan anpassa dig efter ändrade omständigheter. Vi ser att du är självgående och kan driva dina ärenden självständigt, samtidigt som du har god samarbetsförmåga och trivs att arbeta i team. Rollen som It-konsultsamordnare hos oss kräver att du arbetar på ett strategiskt arbetssätt, är serviceinriktad och kan bidra till verksamhetens mål.\n \nKontaktpersoner\nHar du frågor om uppdraget är du välkommen att kontakta rekryterande chef på 010-5638373\nHar du frågor gällande rekryteringsprocessen kontakta ansvarig HR-konsult: Linda Hempel Gustafson, linda.hempel-gustafson@polisen.se \n \nFackliga företrädare\nSaco-S, saco-s.avdelningarna@polisen.se \nPolisförbundet, Sofia Ask, tfn 010-563 87 10\nST, st.inom-polisen@polisen.se \nSeko Polisen, Klarna Tillheden, tfn 073-249 04 22\n \nÖvrig information\n Anställningsform: Tillsvidareanställning\n Anställningsbenämning: Handläggare\n Arbetsort: Stockholm\n Arbetstid: Flexibel\n Tillträde: Enligt överenskommelse\n Funktion: IT-konsultsamordnare \nAnsök genom att bifoga ditt CV (vi vill inte ha något personligt brev) och besvara urvalsfrågorna i ditt ansökningsmejl. Frågorna utgår från kravprofilen för den här rekryteringen och dina svar ligger till grund för det urval som sker i processen. Det är därför viktigt att du svarar tydligt och utförligt på frågorna och inte hänvisar till andra handlingar t.ex. CV.\nUrvalsfrågorna hittar du på den annons som är publicera på vår hemsida. (se länk nedan)\nAtt besvara frågorna är en förutsättning för att din ansökan ska anses komplett.",
-   "scb_salary": {
-    "ssyk": "3323",
-    "occupation": "Inköpare och upphandlare",
-    "sector": "statlig",
-    "sector_label": "statlig sektor",
-    "year": "2025",
-    "median": 48400,
-    "source": "SCB TAB5932",
-    "p10": 38500,
-    "p25": 43300,
-    "p75": 54000,
-    "p90": 58000,
-    "mean": 48600
-   }
-  },
-  {
    "id": "31787023",
    "title": "Forskarer inom vetenskaplig och molekylär visualisering",
    "employer": "Kungliga Tekniska Högskolan",
@@ -8850,69 +8809,6 @@
    }
   },
   {
-   "id": "31786116",
-   "title": "Senior Talent Acquisition Advisor (Tech & Engineering)",
-   "employer": "Quest Consulting Sverige AB",
-   "employer_url": null,
-   "municipality": "Sundbyberg",
-   "region": "Stockholms län",
-   "published": "2026-11-27T10:51:22",
-   "deadline": "2026-12-04",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "bjqk_F3A_5Hk",
-    "label": "Personal- och HR-specialister",
-    "legacy_ams_taxonomy_id": "2423"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Quest Consulting",
-     "description": null,
-     "email": "info@quest.se",
-     "telephone": null,
-     "contact_type": null
-    }
-   ],
-   "apply_url": "https://pnty-apply.ponty-system.se/quest?id=8767&pnty_src=platsbanken",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31786116",
-   "keywords": [
-    "rekryterare"
-   ],
-   "description": "Uppdragsbeskrivning\nFör en stor aktör inom energi- och infrastruktursektorn söker vi en erfaren och konsultativ Senior Talent Acquisition Advisor med fokus på Tech & Engineering. Rollen innebär att självständigt äga och driva hela rekryteringsprocessen end-to-end samt bidra i organisationens transformation mot nya digitala arbetssätt och AI-stöd.\nRekryteringsteamet befinner sig i en förändringsresa där en ny leveransmodell (New Delivery Model), digitala arbetssätt och AI-stöd implementeras. Du fungerar som en rådgivande partner till rekryterande chefer för att höja kvaliteten i urval och bedömning samt skapa tydlig framdrift.\nDina huvudsakliga arbetsuppgifter:\nEnd-to-End Rekrytering & Uppstart: Självständigt äga hela rekryteringskedjan – leda uppstartsmöten, fastställa kravprofil, urvalskriterier, tidsplan och intervjuupplägg till referenstagning och överlämning.\nRådgivande Talent Advisor: Utmana och vägleda rekryterande chefer baserat på marknadsinsikter och rekryteringsdata samt hantera invändningar konstruktivt.\nActive Sourcing & Marknadskartläggning: Utforma och genomföra searchstrategier, målgruppsanalys och direktkontakt med passiva kandidater för svårrekryterade tekniska specialistroller.\nStrukturerat Urval & Bedömning: Säkerställa kompetensbaserade intervjuer, testbedömning, spårbar dokumentation och en professionell kandidatupplevelse.\nUtveckling & AI-stöd: Identifiera processrisker, följa upp intressenter samt delta i utvecklingsprojekt inom Attract & Recruit parallellt med den operativa leveransen.\n\nObligatoriska krav\nUtbildning: Relevant akademisk examen (t.ex. PA-programmet) eller motsvarande kompetens förvärvad genom arbetslivserfarenhet.\nSenior end-to-end-rekrytering (Minst 7 år): Dokumenterad erfarenhet av kvalificerad rekrytering, inklusive flerårig vana av att självständigt äga hela processen från kravprofil till tillsättning.\nIT-, engineering- & specialistrekrytering (Minst 7 år): Dokumenterad erfarenhet av rekrytering inom IT och/eller engineering, inklusive svårrekryterade tekniska specialistroller på konkurrensutsatta marknader.\nActive sourcing & search: Praktisk erfarenhet av att utforma searchstrategier, målgruppsanalys, marknadskartläggning, LinkedIn Recruiter / Boolean search samt direktkontakt med passiva kandidater.\nTalent Advisor & chefsrådgivning: Dokumenterad erfarenhet av att agera konsultativ partner till rekryterande chefer och kunna ge konkreta exempel på att ha utmanat/förändrat en kravprofil, searchstrategi eller urvalsbeslut baserat på data och marknadskunskap.\nStor och komplex organisation: Erfarenhet av rekrytering i en stor, komplex organisation med många intressenter och parallella processer, inklusive vana av förändring/transformation och etablering av nya arbetssätt.\nSpråkkunskaper: Flytande svenska och engelska i tal och skrift.\nATS & Verktyg: God erfarenhet av modernt rekryteringssystem (ATS), exempelvis SmartRecruiters eller motsvarande.\nAssessment & AI: Erfarenhet av test-/assessmentverktyg, digitala sourcingverktyg och AI-stöd inom Talent Acquisition.\n\nPersonliga egenskaper\nKonsultativ, affärsnära och modig rådgivare som vågar utmana chefer konstruktivt och driva processer framåt.\nStrukturerad, självgående och förändringsbenägen med starkt fokus på kvalitet och kandidatupplevelse.\n\nOm uppdraget & Praktisk information\nUppdragsperiod: 13-01-2027 - 31-12-2027 (med goda möjligheter till förlängning)\n\nDin ansökan\nLåter rollen intressant och passande? Ansök i så fall omgående för vi intervjuar löpande och rollen kan tillsättas innan sista ansökningsdatum. Vi kan enbart ta emot och bearbeta din ansökan genom att du registrerar ditt CV i vår portal. Med avseende på GDPR kan vi ej ta emot ansökningar via e-post. Varmt välkommen med din ansökan! Uppdraget är en del av Quest Consulting personaluthyrning.\nOm oss\nQuest Consulting är ett auktoriserat konsultbolag med kollektivavtal, försäkringar, friskvård och tjänstepension. Vi är specialiserade inom IT, Teknik, HR, Administration och Ekonomi. Vår målsättning är att vara din personliga samarbetspartner och just därför är det så viktigt för oss att arbeta efter våra kärnvärden där våra ledord är att vara Personliga, Nyskapande och Professionella.",
-   "scb_salary": {
-    "ssyk": "2423",
-    "occupation": "Personal- och HR-specialister",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 50400,
-    "source": "SCB TAB5932",
-    "p10": 36200,
-    "p25": 42400,
-    "p75": 60700,
-    "p90": 74900,
-    "mean": 53700
-   }
-  },
-  {
    "id": "31786122",
    "title": "Trygg och erfaren personlig assistent sökes till ungdom - Dagtidstjänst",
    "employer": "Alma assistans AB",
@@ -9614,61 +9510,6 @@
     "p75": 70600,
     "p90": 88500,
     "mean": 62000
-   }
-  },
-  {
-   "id": "31785646",
-   "title": "Arméstaben söker Tekniksystemsledare Hjulfordon",
-   "employer": "Försvarsmakten",
-   "employer_url": "https://www.forsvarsmakten.se/",
-   "municipality": "Enköping",
-   "region": "Uppsala län",
-   "published": "2026-11-27T09:57:19",
-   "deadline": "2026-12-04",
-   "driving_license_required": true,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "cBBa_ngH_fCx",
-    "label": "Systemförvaltare m.fl.",
-    "legacy_ams_taxonomy_id": "2515"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://web103.reachmee.com/ext/I005/333/main?site=2&validator=a75fbd88f1b2a3a49de2af9c8b7bc228&lang=SE&rmpage=job&rmjob=51201&utm_medium=talentech_publishing&utm_source=jobtip",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31785646",
-   "keywords": [
-    "systemförvaltare"
-   ],
-   "description": "Ett av Arméstabens fokusområden är att bygga den nya Armén. En armé som har fokus på Arméns förmåga i fält och i detta bygga nya såväl som omstrukturera befintliga förband. Parallellt leder Arméstaben förband såväl nationellt som internationellt. Arméstaben utvecklar och produktionsleder i Armén ingående krigsförband samt underställda organisationsenheter som utgörs av förband och skolor. \n \nOvanstående kombinerat med att fortsätta etablera Arméstaben som en sammanhållen och sammanhållande kraft gör att arbetsuppgifterna är mycket omväxlande, utvecklande och dynamiska.\n \nInformation om tjänsten  \nFörsvarsmaktens hjulfordon finns inom samtliga försvarsgrenar och omfattar både äldre och nyare modeller. I hjulfordon ingår även tillhörande materiel som t.ex. underhållsutrustningar. Tjänsten som Tekniksystemledare (TSL) är placerad vid Hjulfordonssektionen med medarbetare i Boden, Östersund, Skövde och Enköping. I din roll är du stabsmedlem i Arméstaben.\n \nRollen innebär varierande arbetsuppgifter med egna ansvarsområden men även att stödja andra. Som TSL stödjer du framtagande av vidmakthållandeåtgärder för hjulfordon, samt ingår i beredningen. Du bidrar till att optimera systemet ur ett tillgänglighetsperspektiv och arbetar för att materielen har rätt status och konfiguration.\n \nHuvussakliga arbetsuppgifter:\nLeder planläggning av materielunderhåll och andra beslutade vidmakthållandeåtgärder.\nLeder styrning och uppföljning av drift och underhåll inom materielsystem.\nFöljer upp och säkerställer nyttjande av befintliga garantier.\nDeltar vid uppföljning av avvikelser.\nDeltar vid framtagande av Tekniska order.\nStödjer brukar- och vidmakthållandemöten\nStödjer framtagandet av systemlivscykelplaner (SLCP).\nStödjer förekommande aktuella kravställningsarbeten vid utveckling, materielanskaffning och materielöverlämning till FM. \n\n \nKvalifikationer\nGymnasieutbildning.\nDeltagit i Reparations-teknisk analys (RTA) för hjulfordon.\nErfarenhet av Försvarsmaktens stödsystem LIFT och SAP (PRIO)\nErfarenhet av arbete inom logistik alternativt teknisk tjänst främst inom FM.\nGod förmåga att arbeta i PC, framför allt i Microsoft Office applikationer.\nGod förmåga att uttrycka dig i tal och skrift på svenska och engelska.\nA, B, C, CE – körkort\nErfarenheter från statusbedömningar av fordon.\n\n \nMeriterande\nErfarenhet av arbete med systemsäkerhet\nFörarbevis för förekommande fordon i FM\nKännedom om FM materielförsörjnings och materielprocesser\nKännedom om materielunderhållsproduktion inom försvarsindustrin\nArbetat med planering och kravställning i flera tidsperspektiv\nDeltagit i Reparations-teknisk analys (RTA) för hjulfordon\n\n \nPersonliga egenskaper\nVi söker dig som har god samarbetsförmåga och lätt för att bygga kontaktnät. Du är lyhörd, handlingskraftig och klarar av att arbeta under press. Vidare är du självständig, initiativrik och har god förmåga att planera och organisera ditt arbete. Stor vikt kommer att läggas vid personliga egenskaper och lämplighet för befattningen.\n \nFackliga företrädare (nås via FM växel 010-8251000)\nOFR/O: Martin Persson\nOFR/S: Claus Dehlin\nSACO: Fredrik Linder\nSEKO: Ulrica Lundh\n \nUpplysningar om tjänsten\nFv Anton Bernats Hager, C. Hjulfordonssektionen\nTelefon: 070-682 97 44\nMail: anton.bernats@mil.se\n \nInformation om rekryteringsprocessen\nAST HR-generalist, Felicia Engvall 070-834 15 56\n \nÖvrigt\nBefattningsnivå: Civil\nLön: Individuell lönesättning enligt kollektivavtal\nAnställningsform: Tillsvidare, inleds med sex månaders provanställning om du inte redan är anställd inom Försvarsmakten\nArbetsort: Enköping\nTillträde: Enligt överenskommelse \nTjänsteresor: Främst nationellt och sporadiskt internationellt\n \nSista ansökningsdag\nVälkommen med din ansökan senast 2026-12-04.\n \n Ansökningar till denna befattning kommer endast tas emot via Försvarsmaktens webbplats. --------------------------------------------------------Information om Försvarsmakten och det rekryterande förbandet:Försvarsmakten är inne i ett omfattande utvecklingsarbete för att bygga ett starkare försvar mot bakgrund av ett försämrat omvärldsläge och ny försvarspolitisk inriktning med fokus på det nationella försvaret. Ledning för ett starkare försvar syftar till att öka robustheten, förenkla lednings- och lydnadsförhållanden samt genom decentralisering av mandat och ansvar öka förutsättningarna för uppdragstaktik.I Försvarsmakten finns en stark värdegrund som bygger på öppenhet, resultat och ansvar. Professionell utveckling och personlig hälsa värdesätts och uppmuntras. Det finns goda förutsättningar för intern karriärrörlighet, friskvård samt bra balans mellan arbete och privatliv.En anställning hos oss innebär placering i säkerhetsklass. Vanligtvis krävs svenskt medborgarskap.Säkerhetsprövning med registerkontroll kommer att genomföras före anställning enligt 3 kap i säkerhetsskyddslagen. Med anställning följer en skyldighet att krigsplaceras. I anställningen ingår även en skyldighet att tjänstgöra utomlands. Innebörden av detta varierar beroende på typ av befattning.Till ansökan om anställning ska CV och personligt brev bifogas. Om du går vidare i anställningsprocessen ska alltid vidimerade kopior av betyg och intyg uppvisas.Samtal från externa rekryteringsföretag och säljare undanbedes.",
-   "scb_salary": {
-    "ssyk": "2515",
-    "occupation": "Systemförvaltare m.fl.",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 53600,
-    "source": "SCB TAB5932",
-    "p10": 39500,
-    "p25": 44400,
-    "p75": 63300,
-    "p90": 71100,
-    "mean": 54900
    }
   },
   {
@@ -15081,63 +14922,6 @@
     "p75": 88400,
     "p90": 120500,
     "mean": 79300
-   }
-  },
-  {
-   "id": "31780273",
-   "title": "Projektering och utredning för Islingekajen",
-   "employer": "Agile Resources AB",
-   "municipality": "Lidingö",
-   "region": "Stockholms län",
-   "published": "2026-11-26T09:27:16",
-   "deadline": "2026-12-04",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Neethi Gopinadh",
-     "description": null,
-     "email": "neethi.gopinadh@agile.nu",
-     "telephone": "0760203611",
-     "contact_type": "Rekryterare"
-    }
-   ],
-   "apply_url": "https://recruit.agile.nu/apply/jp-ad922d424f0ca5b0?source=platsbanken",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31780273",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Vi söker en senior uppdragsledare och konstruktör som vill driva utredning och projektering av en långsiktigt hållbar kajanläggning i Lidingö.\nVi söker stöd för att bedöma kajens tekniska skick och återstående livslängd, jämföra åtgärdsalternativ och projektera vald lösning. Leveransen omfattar undersökningar, förfrågningsunderlag och stöd med tillstånd för vattenverksamhet. Vid behov bistår teamet även under entreprenaden.\nRoller och kompetens\n\nUppdraget kan omfatta kajkonstruktion, geoteknik, VA och dagvatten, belysning, mätning, miljö, kalkyl, BAS-P och projekteringsledning. Beskriv vilken disciplin du kan bidra med och relevanta uppdrag inom kajer eller annan jämförbar anläggning.\nUppdragets period och omfattning\n\n2026-12-14 – 2027-10-29. Hybrid i Lidingö. Timvolym och resursbehov planeras utifrån projektunderlaget.\nAnsök senast 2026-12-04.",
-   "scb_salary": {
-    "ssyk": "3112",
-    "occupation": "Ingenjörer och tekniker inom bygg och anläggning",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 49600,
-    "source": "SCB TAB5932",
-    "p10": 37700,
-    "p25": 42500,
-    "p75": 57800,
-    "p90": 66700,
-    "mean": 51100
    }
   },
   {

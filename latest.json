@@ -1,7 +1,215 @@
 {
- "updated": "2026-12-05T22:19:30+00:00",
+ "updated": "2026-12-06T13:33:47+00:00",
  "count": 268,
  "ads": [
+  {
+   "id": "31819069",
+   "title": "Consultant Manager",
+   "employer": "Avanti Rekrytering & Interim AB",
+   "employer_url": null,
+   "municipality": "Lidingö",
+   "region": "Stockholms län",
+   "published": "2026-12-06T13:02:35",
+   "deadline": "2027-02-28",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "bjqk_F3A_5Hk",
+    "label": "Personal- och HR-specialister",
+    "legacy_ams_taxonomy_id": "2423"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Niklas Almquist",
+     "description": null,
+     "email": "niklas@avantirekrytering.se",
+     "telephone": "+46733640640",
+     "contact_type": "Partner"
+    }
+   ],
+   "apply_url": "https://pnty-apply.ponty-system.se/avantirekryteringinterim?id=530&pnty_src=platsbanken",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31819069",
+   "keywords": [
+    "rekryterare"
+   ],
+   "description": "Consultant Manager - med försäljningsansvar\nVill du vara med och vidareutveckla Avantis interimsaffär?\nAvanti är en rekryterings- och interimspartner med spetskompetens inom Tech & Business. Vi hjälper såväl tillväxtbolag som stora etablerade organisationer att hitta rätt kompetens för att utvecklas och nå sina mål.\nNu söker vi en affärsdriven Consultant Manager som vill vara med och utveckla vår interimsaffär. Här får du en dynamisk och växlande roll med stort eget ansvar och korta beslutsvägar.\nOm rollen\nSom Consultant Manager ansvarar du för att identifiera affärsmöjligheter, utveckla kundrelationer och matcha rätt kompetens med rätt uppdrag. Du arbetar parallellt med att identifiera och utveckla direktkundsaffärer som med att samarbeta med etablerade konsultförmedlare.\nDu äger affären hela vägen från prospektering, första kundkontakt eller förfrågan till tillsättning, avtal och vidareutveckling av kundrelationen.\nTill din hjälp har du Avantis befintliga nätverk av konsulter och kandidater samt stöd inom search och kandidatidentifiering från teamet.\nDin profil\nVi söker dig som har erfarenhet av liknande arbetsuppgifter och ett intresse för B2B-försäljning, gärna inom konsultförmedling, bemanning, rekrytering eller närliggande tjänster. Det är meriterande om du har erfarenhet av offentlig sektor.\nDu har ett starkt affärsdriv och motiveras av att skapa resultat. Du gillar att tävla och att arbeta mot tydligt uppsatta mål. Samtidigt förstår du att framgång bygger på hårt arbete, uthållighet och förmågan att skapa förtroende.\nVi söker dig som är självgående, initiativrik och prestigelös. Du tar ansvar för dina affärer, ser möjligheter där andra ser hinder och trivs i en miljö där du får stort utrymme att påverka både din egen och företagets utveckling.\nDu är en lagspelare som tycker att det är lika självklart att bidra till teamets framgång som att nå dina egna mål.\nVi erbjuder dig\nHos Avanti får du möjlighet att bli en del av ett mindre team med stora ambitioner.\nVi erbjuder dig:\nStort eget ansvar och möjlighet att påverka din utveckling.\nFast grundlön och prestationsbaserad provision.\nEn flexibel arbetsmiljö med korta beslutsvägar.\nMöjlighet att bygga och utveckla din egen kundportfölj.\nEn kultur där vi värdesätter prestation, samarbete och gemensamma framgångar.\nFrihet att planera din arbetsdag, med utrymme för träning och återhämtning.\nFriskvård, semester och ledigt på din födelsedag.\n\nVi tror på höga ambitioner, eget ansvar och att framgång är något vi skapar tillsammans i teamet.\nOm tjänsten\nOmfattning: Heltid, tillsvidare med inledande sex månaders provanställning.\nPlacering: Stockholm, med möjlighet till hybridarbete.\nStart: Enligt överenskommelse.\nErsättning: Fast grundlön + provision.\nÄr du redo för nästa steg?\nVill du kombinera ditt affärsdriv med möjligheten att bygga något långsiktigt tillsammans med oss? Då vill vi gärna höra från dig.\nAvanti – vi rör oss framåt, tillsammans.\n#SempreAvanti",
+   "scb_salary": {
+    "ssyk": "2423",
+    "occupation": "Personal- och HR-specialister",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 50400,
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
+   }
+  },
+  {
+   "id": "31819016",
+   "title": "Logistik och insamlingskoordinator till El-Kretsen",
+   "employer": "Academic Work Sweden AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-06T11:51:36",
+   "deadline": "2027-06-04",
+   "driving_license_required": true,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast och rörlig lön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "vPP6_rsw_dck",
+    "label": "Planerare och utredare m.fl.",
+    "legacy_ams_taxonomy_id": "2422"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [
+     {
+      "weight": 10,
+      "concept_id": "NVxJ_hLg_TYS",
+      "label": "Engelska",
+      "legacy_ams_taxonomy_id": "283"
+     },
+     {
+      "weight": 10,
+      "concept_id": "zSLA_vw2_FXN",
+      "label": "Svenska",
+      "legacy_ams_taxonomy_id": "502"
+     }
+    ],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.academicwork.se/lediga-jobb/p/platsbanken/2NQR5J",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31819016",
+   "keywords": [
+    "kvalitetssamordnare"
+   ],
+   "description": "El-Kretsen söker en Logistikkoordinator som vill optimera deras insamlingssystem och driva ett nära samarbete med kommuner och transportörer. Här får du en nyckelroll i en familjär miljö präglad av kunskapsdelning.\nOm tjänsten\nEl-Kretsen är Sveriges största producentansvarsorganisation för elutrustning och batterier med ett rikstäckande insamlings- och återvinningssystem. Företaget är ett icke-vinstdrivande servicebolag som bland annat hjälper producenter att uppfylla sitt producentansvar enligt svensk lagstiftning och EU Direktiv, genom att möjliggöra en hållbar och miljöriktig hantering av invånarnas elavfall och batterier. El-Kretsen samarbetar med kommuner, transportörer och återvinningsaktörer över hela landet och erbjuder tjänster för insamling, transport, återvinning och rapportering av farligt avfall. Du välkomnas till en familjär arbetsmiljö som präglas av kunskapsdelning och värdeskapande.\nSom Logistikkoordinator är du huvudkontaktpersonen för praktiska ärenden mot transportörer, kommuner och andra aktörer i insamlingskedjan. Du fungerar som länken mellan El-Kretsen och den operativa verkligheten för att säkerställa ett hållbart insamlingssystem.\nDu erbjudsEl-Kretsen erbjuder flexibelt hybridarbete och ett självständigt arbete i nära samarbete med ett engagerat team. Du får en familjär arbetsmiljö präglad av kunskapsdelning och goda möjligheter att påverka.\nArbetsuppgifter\nRollen innebär att hantera och prioritera inkommande logistik- och driftärenden via tickets, telefon och e-post. Du stöttar och utbildar aktörer i våra system samt deltar i fysiska möten och platsbesök för att säkra hög kvalitet i insamlingskedjan.\nHantera och besvara logistikärenden via telefon, e-post och ärendehanteringssystemet SuperOffice  \nEtablera, underhålla och följa upp relationer med kommuner, transportörer och insamlingsentreprenörer  \nUtbilda och stödja kunder och leverantörer kring El-Kretsens system och produkter  \nHantera avvikelser och kvalitetssäkra gemensamma lösningar i insamlingskedjan  \nSamordna och delta i fysiska platsbesök, workshops och evenemang  \nBidra till löpande förbättringsarbeten kopplade till insamlingssystem och informationsflöden\n\nVi söker dig som\nFlytande kunskaper i svenska och goda kunskaper i engelska i både tal och skrift\nGoda kunskaper i Microsoft Office\nInnehar B-körkort och har möjlighet att resa i tjänsten\nStark administrativ förmåga och god systemvana\n\nDet är meriterande om du har\nErfarenhet av CRM-, ERP- och orderhanteringssystem, exempelvis SuperOffice\nTidigare erfarenhet inom logistikbranschen, transportprocesser eller leveranskedjor\nErfarenhet av rådgivning, orderplanering eller kundtjänst\nGod förståelse för logistik och insamlingsstrukturer\n\nFör att lyckas i rollen har du följande personliga egenskaper:\nHjälpsam\nSocial\nIntellektuellt nyfiken\nAnsvarstagande\n\nVår rekryteringsprocess\nDenna rekryteringsprocess hanteras av Academic Work och vår kunds önskemål är att alla frågor rörande tjänsten skickas till Academic Work.\nVi tillämpar löpande urval och kommer plocka ner annonsen när tillräckligt många kandidater har nått slutskedet i rekryteringsprocessen. Vid ansökan efterfrågas ett CV. Personligt brev använder vi inte som urvalsmetod och behöver därför inte bifogas. Rekryteringsprocessen innehåller två urvalstest: ett personlighetstest och ett test i kognitiv förmåga. Testerna är ett verktyg för att kunna hitta den kandidat med högst potential för tjänsten samt främja jämlikhet, mångfald och en rättvis rekryteringsprocess.",
+   "scb_salary": {
+    "ssyk": "2422",
+    "occupation": "Planerare och utredare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 49000,
+    "source": "SCB TAB5932",
+    "p10": 36100,
+    "p25": 40700,
+    "p75": 58000,
+    "p90": 69900,
+    "mean": 51500
+   }
+  },
+  {
+   "id": "31818843",
+   "title": "Handledare \"Solna\"",
+   "employer": "JobRivers AB",
+   "employer_url": "www.jobrivers.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-06T00:16:10",
+   "deadline": "2027-02-28",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Tidsbegränsad anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [
+     {
+      "weight": null,
+      "concept_id": "6R9z_5K1_J4A",
+      "label": "Handledarerfarenhet",
+      "legacy_ams_taxonomy_id": "608688"
+     }
+    ],
+    "languages": [
+     {
+      "weight": 10,
+      "concept_id": "zSLA_vw2_FXN",
+      "label": "Svenska",
+      "legacy_ams_taxonomy_id": "502"
+     }
+    ],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "JobRivers Rekrytering",
+     "description": null,
+     "email": "info@jobrivers.se",
+     "telephone": "010-1 712 712",
+     "contact_type": null
+    }
+   ],
+   "apply_url": null,
+   "apply_email": "info@jobrivers.se",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31818843",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Om oss:\nVi är en framstående rekryteringsverksamhet med fokus på att skapa nöjda arbetsgivare och att matcha kompetent personal med olika branscher. Vårt övergripande mål är att skapa tillfredsställda arbetsgivare, identifiera och utnyttja talanger samt bidra till att minska arbetslösheten. Vår vision är att förbättra varje individs livssituation genom att matcha varje individ mot lämpliga arbetsplatser och möjliggöra utbildning.\nVåra värderingar:\nPå JobRivers präglas arbetskulturen av öppenhet, högt i tak och välkomnande kreativitet. Vi söker ständigt efter talangfulla individer som delar våra värderingar och kan bidra till att stärka vår organisation. Vi tror på människors potential och arbetar för att stödja och inspirera dem. Genom vårt arbete för vi samman arbetssökande och arbetsgivare, vilket stärker motivationen och öppnar nya möjligheter för våra deltagare och våra samarbetspartner.\nVår vision: \nVi betraktar varje individ som en ovärderlig resurs och strävar efter att erbjuda utvecklings- och karriärmöjligheter. Vi motiveras av att se människor växa och utvecklas, och därför skapar vi möjligheter för dig att arbeta med det du brinner för. Tillsammans med våra kvalificerade chefer bygger du din karriär och ges möjligheten att fortsätta utvecklas och förverkliga dina mål och drömmar!\nOm tjänsten:\nVi letar efter en engagerad individ som delar vår vision och strävar efter att vara en del av förändringen i människors liv. Du kommer att arbeta både självständigt och i team, där idéer delas för att förbättra och sprida kunskap inom hela teamet. Du bör ha erfarenhet av dokumentation och brinna för att coacha deltagare som strävar efter att nå fram till utbildning eller arbete.\nVi ser gärna att du har akademiska kunskaper motsvarande:\nDu ska uppfylla både utbildningskravet och kravet på arbetslivserfarenhet i ett av följande alternativ.\nAlternativ 1 – Högskoleutbildning\nMinst 180 högskolepoäng (120 poäng enligt tidigare system) eller motsvarande utländsk högskoleutbildning.\nMinst ett års arbetslivserfarenhet motsvarande heltid.\n\nAlternativ 2 – Eftergymnasial utbildning\nEftergymnasiala studier motsvarande minst ett års heltidsstudier, med godkänt resultat. Utbildningen ska vara på en nivå som förutsätter avslutad gymnasieutbildning med grundläggande behörighet eller motsvarande utländsk utbildning.\nMinst tre års arbetslivserfarenhet motsvarande heltid.\n\nErfarenhet från flera anställningar eller uppdrag kan räknas samman. Deltidsarbete och timanställningar räknas utifrån arbetets omfattning. Du ska kunna styrka din utbildning och arbetslivserfarenhet med verifierbara intyg.\nInformation:\nVi genomför intervjuer kontinuerligt, och tjänsten kommer att tillsättas så snart vi hittar den lämpliga kandidaten. Tjänsten är på deltid 50% och arbetsplatsen är belägen i Solna.\nAnsökningar:\nSkicka in din ansökan via e-post till \"info@jobrivers.se\". Ser fram emot att ta emot era ansökningar.\nVarmt välkomna!\nÖppen för alla\nVi fokuserar på din kompetens, inte dina övriga förutsättningar. Vi är öppna för att anpassa rollen eller arbetsplatsen efter dina behov.",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
   {
    "id": "31818562",
    "title": "Senior M365 Product Expert  Microsoft 365 & Digital Workplace",
@@ -2741,6 +2949,13 @@
    },
    "contacts": [
     {
+     "name": "Behiye Arikan, Vision",
+     "description": null,
+     "email": null,
+     "telephone": "08-50840782",
+     "contact_type": null
+    },
+    {
      "name": "Patrik Biverstedt",
      "description": null,
      "email": null,
@@ -2752,13 +2967,6 @@
      "description": null,
      "email": null,
      "telephone": "070-0904448",
-     "contact_type": null
-    },
-    {
-     "name": "Behiye Arikan, Vision",
-     "description": null,
-     "email": null,
-     "telephone": "08-50840782",
      "contact_type": null
     }
    ],
@@ -10721,63 +10929,6 @@
    }
   },
   {
-   "id": "31784398",
-   "title": "Carpenter (fineworks, boats)",
-   "employer": "BEREDSKAPSLYFTET IDEELL FÖREN",
-   "municipality": "Lidingö",
-   "region": "Stockholms län",
-   "published": "2026-11-27T00:15:51",
-   "deadline": "2026-12-05",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Beredskapslyftet - Connecting Jobs",
-     "description": null,
-     "email": "info@beredskapslyftet.se",
-     "telephone": null,
-     "contact_type": null
-    }
-   ],
-   "apply_url": "https://pnty-apply.ponty-system.se/beredskapslyftet?id=1892&pnty_src=platsbanken",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31784398",
-   "keywords": [
-    "supported employment"
-   ],
-   "description": "Connecting Jobs, run by the non-profit organization Beredskapslyftet, supports newcomers in taking their first steps into the Swedish labour market – while at the same time helping employers access new talent.\nWe are now looking for a Furniture and Fine Carpenter for a Stockholm-based company that provides complete solutions for commercial environments, mainly hotels, restaurants and specialised offices. The company covers the whole project, from concept development and design proposals to construction and interior work.\nLocation:\nStockholm (work at different locations in Stockholm County)\nWho we are looking for:\nFurniture and Fine Carpenter (Fineworks Carpenter)\nResponsibilities:\nCarrying out furniture making and fine carpentry work with high quality and precision\nRepairing, maintaining and improving furniture and wooden details\nTaking part in carpentry work related to interiors and wooden boats\nHandling materials, tools and machinery in a safe and professional way\nHelping with practical tasks and general maintenance when needed\n\nRequirements:\nYou can understand instructions and communicate clearly in Swedish or English\nYou have experience in furniture making, fine carpentry or a similar trade. Relevant vocational training or equivalent practical experience is also valued\nYou have good knowledge of wood, materials, construction and different carpentry techniques\nYou can work with precision and achieve a high-quality finish\nYou have a valid driving licence (Category B)\nYou are ready to work at different locations in Stockholm County\nExperience in interior work, furniture restoration or wooden boats is an advantage\n\nYour profile:\nYou have a genuine interest in craftsmanship and take pride in your work\nYou are practical, solution-oriented and pay attention to detail\nYou are careful, responsible and able to work independently\nYou take initiative and aim for a high-quality result\nYou are flexible, easy to work with and comfortable with a variety of tasks\n\nWhat the employer offers:\nFull-time job\nEmployment with a probation period, with the possibility of permanent employment\n\nImportant: This position is part of a project that is co-funded by the European Union through the Asylum, Migration and Integration Fund (AMIF). The project aims to support third-country nationals in their integration into the Swedish labor market. The participants hold residence permits in Sweden but do not have Swedish citizenship or EU/EEA citizenship.",
-   "scb_salary": {
-    "ssyk": "7522",
-    "occupation": "Fin-, inrednings- och möbelsnickare",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 34000,
-    "source": "SCB TAB5932",
-    "p10": 28700,
-    "p25": 30900,
-    "p75": 36000,
-    "p90": 41800,
-    "mean": 34200
-   }
-  },
-  {
    "id": "31784392",
    "title": "Utredare till riksdagens utvärderings- och forskningssekretariat",
    "employer": "Riksdagsförvaltningen",
@@ -13915,63 +14066,6 @@
    }
   },
   {
-   "id": "31781358",
-   "title": "Carpenter (fineworks, boats)",
-   "employer": "BEREDSKAPSLYFTET IDEELL FÖREN",
-   "municipality": "Lidingö",
-   "region": "Stockholms län",
-   "published": "2026-11-26T11:24:38",
-   "deadline": "2026-12-05",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Beredskapslyftet - Connecting Jobs",
-     "description": null,
-     "email": "info@beredskapslyftet.se",
-     "telephone": null,
-     "contact_type": null
-    }
-   ],
-   "apply_url": "https://pnty-apply.ponty-system.se/beredskapslyftet?id=1892&pnty_src=platsbanken",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31781358",
-   "keywords": [
-    "supported employment"
-   ],
-   "description": "Connecting Jobs, run by the non-profit organization Beredskapslyftet, supports newcomers in taking their first steps into the Swedish labour market – while at the same time helping employers access new talent.\nWe are now looking for a Furniture and Fine Carpenter for a Stockholm-based company that provides complete solutions for commercial environments, mainly hotels, restaurants and specialised offices. The company covers the whole project, from concept development and design proposals to construction and interior work.\nLocation:\nStockholm (work at different locations in Stockholm County)\nWho we are looking for:\nFurniture and Fine Carpenter (Fineworks Carpenter)\nResponsibilities:\nCarrying out furniture making and fine carpentry work with high quality and precision\nRepairing, maintaining and improving furniture and wooden details\nTaking part in carpentry work related to interiors and wooden boats\nHandling materials, tools and machinery in a safe and professional way\nHelping with practical tasks and general maintenance when needed\n\nRequirements:\nYou can understand instructions and communicate clearly in Swedish or English\nYou have experience in furniture making, fine carpentry or a similar trade. Relevant vocational training or equivalent practical experience is also valued\nYou have good knowledge of wood, materials, construction and different carpentry techniques\nYou can work with precision and achieve a high-quality finish\nYou have a valid driving licence (Category B)\nYou are ready to work at different locations in Stockholm County\nExperience in interior work, furniture restoration or wooden boats is an advantage\n\nYour profile:\nYou have a genuine interest in craftsmanship and take pride in your work\nYou are practical, solution-oriented and pay attention to detail\nYou are careful, responsible and able to work independently\nYou take initiative and aim for a high-quality result\nYou are flexible, easy to work with and comfortable with a variety of tasks\n\nWhat the employer offers:\nFull-time job\nEmployment with a probation period, with the possibility of permanent employment\n\nImportant: This position is part of a project that is co-funded by the European Union through the Asylum, Migration and Integration Fund (AMIF). The project aims to support third-country nationals in their integration into the Swedish labor market. The participants hold residence permits in Sweden but do not have Swedish citizenship or EU/EEA citizenship.",
-   "scb_salary": {
-    "ssyk": "7522",
-    "occupation": "Fin-, inrednings- och möbelsnickare",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 34000,
-    "source": "SCB TAB5932",
-    "p10": 28700,
-    "p25": 30900,
-    "p75": 36000,
-    "p90": 41800,
-    "mean": 34200
-   }
-  },
-  {
    "id": "31781327",
    "title": "IT Verksamhetsutvecklare Uppdrag Trafikförvaltningen",
    "employer": "HRonline Sweden AB",
@@ -14024,63 +14118,6 @@
     "p75": 70600,
     "p90": 88500,
     "mean": 62000
-   }
-  },
-  {
-   "id": "31781325",
-   "title": "Carpenter (fineworks, boats)",
-   "employer": "BEREDSKAPSLYFTET IDEELL FÖREN",
-   "municipality": "Lidingö",
-   "region": "Stockholms län",
-   "published": "2026-11-26T11:24:11",
-   "deadline": "2026-12-05",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Beredskapslyftet - Connecting Jobs",
-     "description": null,
-     "email": "info@beredskapslyftet.se",
-     "telephone": null,
-     "contact_type": null
-    }
-   ],
-   "apply_url": "https://pnty-apply.ponty-system.se/beredskapslyftet?id=1892&pnty_src=platsbanken",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31781325",
-   "keywords": [
-    "supported employment"
-   ],
-   "description": "Connecting Jobs, run by the non-profit organization Beredskapslyftet, supports newcomers in taking their first steps into the Swedish labour market – while at the same time helping employers access new talent.\nWe are now looking for a Furniture and Fine Carpenter for a Stockholm-based company that provides complete solutions for commercial environments, mainly hotels, restaurants and specialised offices. The company covers the whole project, from concept development and design proposals to construction and interior work.\nLocation:\nStockholm (work at different locations in Stockholm County)\nWho we are looking for:\nFurniture and Fine Carpenter (Fineworks Carpenter)\nResponsibilities:\nCarrying out furniture making and fine carpentry work with high quality and precision\nRepairing, maintaining and improving furniture and wooden details\nTaking part in carpentry work related to interiors and wooden boats\nHandling materials, tools and machinery in a safe and professional way\nHelping with practical tasks and general maintenance when needed\n\nRequirements:\nYou can understand instructions and communicate clearly in Swedish or English\nYou have experience in furniture making, fine carpentry or a similar trade. Relevant vocational training or equivalent practical experience is also valued\nYou have good knowledge of wood, materials, construction and different carpentry techniques\nYou can work with precision and achieve a high-quality finish\nYou have a valid driving licence (Category B)\nYou are ready to work at different locations in Stockholm County\nExperience in interior work, furniture restoration or wooden boats is an advantage\n\nYour profile:\nYou have a genuine interest in craftsmanship and take pride in your work\nYou are practical, solution-oriented and pay attention to detail\nYou are careful, responsible and able to work independently\nYou take initiative and aim for a high-quality result\nYou are flexible, easy to work with and comfortable with a variety of tasks\n\nWhat the employer offers:\nFull-time job\nEmployment with a probation period, with the possibility of permanent employment\n\nImportant: This position is part of a project that is co-funded by the European Union through the Asylum, Migration and Integration Fund (AMIF). The project aims to support third-country nationals in their integration into the Swedish labor market. The participants hold residence permits in Sweden but do not have Swedish citizenship or EU/EEA citizenship.",
-   "scb_salary": {
-    "ssyk": "7522",
-    "occupation": "Fin-, inrednings- och möbelsnickare",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 34000,
-    "source": "SCB TAB5932",
-    "p10": 28700,
-    "p25": 30900,
-    "p75": 36000,
-    "p90": 41800,
-    "mean": 34200
    }
   },
   {

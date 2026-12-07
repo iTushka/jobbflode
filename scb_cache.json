@@ -3440,6 +3440,36 @@
    "p90": 70000,
    "mean": 52600,
    "t": 1796318407.5198236
+  },
+  "v3|2421|region": {
+   "ssyk": "2421",
+   "occupation": "Lednings- och organisationsutvecklare",
+   "sector": "region",
+   "sector_label": "regionsektorn",
+   "year": "2025",
+   "median": 51700,
+   "source": "SCB TAB5932",
+   "p10": 42100,
+   "p25": 46800,
+   "p75": 58100,
+   "p90": 67700,
+   "mean": 54100,
+   "t": 1796657355.7727716
+  },
+  "v3|2421|statlig": {
+   "ssyk": "2421",
+   "occupation": "Lednings- och organisationsutvecklare",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 55700,
+   "source": "SCB TAB5932",
+   "p10": 45700,
+   "p25": 50000,
+   "p75": 62000,
+   "p90": 69000,
+   "mean": 56800,
+   "t": 1796657358.5298004
   }
  },
  "table": {

@@ -1,7 +1,371 @@
 {
- "updated": "2026-12-08T15:32:25+00:00",
- "count": 141,
+ "updated": "2026-12-09T01:19:11+00:00",
+ "count": 147,
  "ads": [
+  {
+   "id": "31830150",
+   "title": "SAS-plattformsspecialist",
+   "employer": "Agile Resources AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-08T22:01:28",
+   "deadline": "2026-12-15",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Neethi Gopinadh",
+     "description": null,
+     "email": "neethi.gopinadh@agile.nu",
+     "telephone": "0760203611",
+     "contact_type": "Rekryterare"
+    }
+   ],
+   "apply_url": "https://recruit.agile.nu/apply/jp-c81ed2825e779f19?source=platsbanken",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31830150",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Du stöttar en migrering av en befintlig SAS-miljö på Windows Server. Du planerar och kvalitetssäkrar installation, migrering, konfiguration, tester och teknisk dokumentation tillsammans med kundens team.\nRoller och kompetens\n\nDokumenterad senior erfarenhet av installation, administration och migrering av SAS 9.4 på Windows. Praktisk vana av SAS System Evaluation och Software Migration Utility samt konfiguration av SAS/ACCESS for PC Files, ODBC och behörigheter i SAS.\nUppdragets period och omfattning\n\n2027-01-04 – 2027-02-28. Heltid i Stockholm med möjlighet till distansarbete enligt överenskommelse.\nAnsök senast 2026-12-15.",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31830066",
+   "title": "Talent Acquisition Specialist till Coromatic",
+   "employer": "Coromatic AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-08T20:37:28",
+   "deadline": "2027-01-07",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "bjqk_F3A_5Hk",
+    "label": "Personal- och HR-specialister",
+    "legacy_ams_taxonomy_id": "2423"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://karriar.coromatic.se/jobs/321712-talent-acquisition-specialist-till-coromatic?ref=platsbankenv2",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31830066",
+   "keywords": [
+    "rekryterare"
+   ],
+   "description": "Vill du rekrytera talanger som gör skillnad på riktigt?\nPå Coromatic arbetar vi med något som de flesta tar för givet tills det slutar fungera: säker kraftförsörjning och datakommunikation. Våra medarbetare ser till att sjukhus, flygplatser, datacenter och andra verksamhetskritiska anläggningar kan hålla igång dygnet runt, året om.\nNu växer vi vidare och söker två Talent Acquisition Specialists som vill vara med och utveckla både vår organisation och vår TA-funktion. Vi söker både en tillsvidareanställd och ett föräldravikariat på cirka ett år.\nOm rollen\nSom Talent Acquisition Specialist blir du en central partner till verksamheten och ansvarar för kompetensförsörjningen inom ett av våra affärsområden.\nMen rollen handlar om mycket mer än att tillsätta lediga tjänster. Du arbetar nära chefer och HR Business Partner för att förstå verksamhetens kompetensbehov och säkra tillgången på kritisk kompetens. \nHos oss driver du rekryteringsprocesserna från start till mål och arbetar aktivt med search som en naturlig del av vardagen. Du bygger nätverk, utvecklar talangpooler och fungerar som en rådgivande partner i kompetensförsörjningsfrågor.\nParallellt är du med och vidareutvecklar vårt sätt att rekrytera. TA-funktionen är relativt ny och under fortsatt utveckling, vilket innebär att du får stort utrymme att påverka arbetssätt, processer och kandidatupplevelse.\nDu kommer även att:\n•  Agera rådgivare till chefer i rekryterings- och kompetensförsörjningsfrågor\n•  Arbeta proaktivt med search och talentpipelines\n•  Delta i och koordinera employer branding-aktiviteter\n•  Bidra till utvecklingen av våra processer, verktyg och arbetssätt\nRollen är placerad på vårt kontor i Bromma och du rapporterar till Group Head of Employer Branding & Recruitment. Resor kan förekomma.\nVem är du?\nVi tror att du är en person som gillar att bygga relationer, utmana chefer när det behövs och som drivs av att hitta lösningar. Du trivs i en miljö där alla inte alltid har svaren på förhand och där du får vara med och forma arbetssätt och strukturer längs vägen.\nFör att lyckas i rollen tror vi att du har:\n•  Högskole- eller universitetsutbildning inom exempelvis HR, beteendevetenskap eller annat relevant område\n•  Minst några års erfarenhet av kvalificerad rekrytering, antingen från en intern TA-funktion eller rekryteringsbyrå\n•  Erfarenhet av att rekrytera tekniska profiler, exempelvis tekniker, ingenjörer eller andra specialistroller\n•  God erfarenhet av search och proaktiv kandidatbearbetning\n•  Förmåga att bygga förtroendefulla relationer med chefer och kandidater\n•  Ett strukturerat arbetssätt och god administrativ förmåga\n•  Goda kunskaper i svenska och engelska, både i tal och skrift\nMeriterande\n•  Erfarenhet från teknik-, industri-, energi- eller infrastruktursektorn\n•  Erfarenhet från ett bolag i förändring eller stark tillväxt\n•  Certifiering i Aon Assessments\n•  Erfarenhet av Teamtailor\nVi lägger för denna befattning stor vikt vid personlig lämplighet.\nVarför Coromatic?\nHos oss får du möjlighet att kombinera operativ rekrytering med strategiskt utvecklingsarbete i en verksamhet som spelar en viktig roll i samhället. Du blir en del av ett företag med tydliga tillväxtambitioner där kompetensförsörjningen är en affärskritisk fråga.\nDessutom erbjuder vi:\n•  Möjlighet att påverka och utveckla en växande Talent Acquisition-funktion där dina idéer och initiativ gör skillnad\n•  Stor frihet under ansvar och möjlighet att själv planera och påverka din vardag\n•  Ett meningsfullt arbete där du bidrar till att säkra kompetensen bakom samhällsviktig och verksamhetskritisk infrastruktur\n•  Hybridarbete med möjlighet att arbeta hemifrån två dagar i veckan\n•  Generöst friskvårdsbidrag, hemmakontorsbidrag och sommararbetstid under juni-augusti\nOm Coromatic\nCoromatic säkerställer kontinuerlig kraftförsörjning och datakommunikation 24/7 genom att utveckla, serva och driva robusta infrastrukturlösningar för datacenter och reservkraft. Med hållbarhet, säkerhet och innovation i fokus hjälper vi några av Nordens mest samhällskritiska verksamheter att fungera – varje dag, året runt. \nVi är över 800 medarbetare på 21 kontor och servicecenter i Norden och sedan 2019 en del av E.ON-koncernen. Tillsammans skapar vi lösningar som gör samhället mer motståndskraftigt, hållbart och framtidssäkrat.\nSom en del av vårt ansvar inom totalförsvaret kan tjänsten komma att krigsplaceras. Detta innebär att du vid höjd beredskap eller krig kommer att kallas in för att upprätthålla Coromatics samhällsviktiga verksamhet kopplad till din befattning. För vissa tjänster kan även bakgrundskontroll komma att genomföras som en del av rekryteringsprocessen.\nPå grund av jul- och nyårsledigheten kommer vi att gå igenom ansökningarna och återkoppla till kandidater under vecka 1-2. Intervjuer planeras att genomföras under vecka 2-4.",
+   "scb_salary": {
+    "ssyk": "2423",
+    "occupation": "Personal- och HR-specialister",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 50400,
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
+   }
+  },
+  {
+   "id": "31829991",
+   "title": "Systemsäkerhetsingenjör",
+   "employer": "NDP IT AB",
+   "employer_url": "https://ndpconsult.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-08T19:04:05",
+   "deadline": "2027-01-07",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Marcus Wannerfeldt",
+     "description": null,
+     "email": "info@ndpconsult.se",
+     "telephone": null,
+     "contact_type": null
+    }
+   ],
+   "apply_url": null,
+   "apply_email": "info@ndpconsult.se",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31829991",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "NDP AB söker nu en systemsäkerhetsingenjör till ett uppdrag hos vår kund inom försvarsindustrin i Stockholm. Uppdraget startar efter godkänd bakgrundskontroll och eventuell säkerhetsprövning och löper i 12 månader med möjlighet till förlängning.\nArbetsuppgifter\nIdentifiera, analysera och minimera systemrisker.\nGenomföra systemsäkerhetsanalyser ur ett livscykelperspektiv.\nAnalysera mekanisk design samt funktioner inom hårdvara och mjukvara.\nAnalysera interaktionen mellan system, användare och externa system.\nArbeta med kravställning, konstruktionsanalyser och verifieringsunderlag.\nArbeta systematiskt med processer, analyser och dokumentation inom systemsäkerhet.\n\nVi söker dig som har\nMinst tre års erfarenhet av systemsäkerhetsarbete. Erfarenhet av arbete med analyser, dokumentation eller processer. Ingenjörsutbildning, företrädesvis inom elektronik, teknik, mekanik eller mjukvara. Flytande svenska och engelska i såväl tal som skrift. Svenskt medborgarskap samt godkänd bakgrundskontroll och eventuell säkerhetsprövning.\nMeriterande\nIntresse för bakomliggande systemarkitektur och konstruktion. Stort intresse för systemsäkerhet, teknik, mjukvara, elektronik och/eller mekanik.\nÖvrigt\nPlaceringsort: Karlskoga, Karlstad eller Solna. Arbetsmodell: På plats. Omfattning: 100 %.\nOBS: För att underlätta urvalet, skriv gärna i ansökan\nNuvarande ort där du bor, och om du kan pendla eller flytta\nAntal års relevant arbetserfarenhet\nTidigaste startdatum / uppsägningstid\n\nOm ditt CV\nArbetsgivare använder idag maskinavläsning som första urval. För att ge dig bästa möjliga chans kan NDP AB komma att anpassa och förtydliga ditt CV mot uppdraget – utifrån det du själv berättat för oss, vi lägger aldrig till något som inte stämmer. Genom att söka godkänner du att vi behandlar och bearbetar ditt CV för detta ändamål enligt dataskyddsförordningen (GDPR).\nSkicka CV och några rader om dig till info@ndpconsult.se. Vi går igenom ansökningar löpande.\nMed vänliga hälsningar\nMarcus Wannerfeldt\nNDP AB – rekrytering och konsulter inom teknik och industri\ninfo@ndpconsult.se · ndpconsult.se\nRef. 17503",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31829950",
+   "title": "Strategisk samordnare och ledningsstöd till avdelning vård och omsorg",
+   "employer": "Täby kommun",
+   "employer_url": "https://www.taby.se/",
+   "municipality": "Täby",
+   "region": "Stockholms län",
+   "published": "2026-12-08T18:11:23",
+   "deadline": "2026-12-31",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Jonas Sundling",
+     "description": null,
+     "email": "jonas.sundling@taby.se",
+     "telephone": "+46855559000",
+     "contact_type": "Avdelningschef"
+    }
+   ],
+   "apply_url": "https://web106.reachmee.com/ext/I002/1369/main?site=7&validator=13cd78849bc580d57481815b9639e9fa&lang=SE&rmpage=job&rmjob=2766&utm_medium=talentech_publishing&utm_source=jobtip",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31829950",
+   "keywords": [
+    "kvalitetssamordnare"
+   ],
+   "description": "Vill du arbeta nära ledningen i en av Sveriges mest utvecklingsorienterade kommuner och bidra till att styrning, analys och verksamhetsutveckling fungerar i praktiken?\nTäby kommun har samlat sina verksamheter inom funktionsnedsättning och äldreomsorg i en gemensam avdelning för att stärka helhetsperspektivet och skapa bästa möjliga nytta för kommuninvånarna.\nVi söker en strategisk samordnare som vill vara med och skapa struktur, framdrift och kvalitet i en verksamhet som varje dag påverkar människors liv. Rollen kombinerar kvalificerat ledningsstöd med strategiskt analys- och samordningsarbete och ger en unik inblick i styrningen i en av kommunens största verksamheter.\nOm jobbet\nDu utgör en strategisk stödfunktion till avdelningschefen och är en viktig del av avdelningens samlade ledningskapacitet. Genom ditt arbete säkerställer du att rätt frågor får rätt uppmärksamhet vid rätt tidpunkt. Uppdraget innebär att bidra till utvecklingen av avdelningens styrning, uppföljning, kvalitetsarbete och samverkan mellan verksamhetsområden. Du förväntas kunna identifiera samband, utmana invanda arbetssätt och bidra med analyser och perspektiv som stärker ledningens beslutsfattande.\nDu fungerar som ledningens förlängda arm genom att omvandla stora informationsmängder till tydliga underlag, samordna processer och skapa struktur i komplexa frågor. Rollen har en central funktion i att hålla ihop ledningsarbetet, säkerställa framdrift och bidra till välgrundade beslut och effektivt genomförande av beslutade åtgärder.\nDu arbetar nära avdelningschefen och ledningsgruppen men har samtidigt många kontaktytor i organisationen.\nArbetsuppgifter\nI rollen kommer du bland annat att:\nsamordna och förbereda beslutsunderlag till ledningsgrupp och andra styrande forum\ngenomföra omvärldsbevakningar, analyser och sammanställningar av komplex information\nidentifiera risker, avvikelser och förbättringsområden\nfölja upp beslut, uppdrag och aktiviteter\nkoordinera större utvecklings- och förändringsarbeten\nstödja framtagande av presentationer, beslutsunderlag och rapporter\nutveckla och förvalta arbetssätt, mötesstrukturer och processer\nsäkerställa att information når rätt mottagare i rätt tid\nbidra till en samlad lägesbild för avdelningens ledning\n\nVem är du?\nVi söker dig som har mycket god förmåga att skapa ordning och struktur även när förutsättningarna förändras snabbt. Du är analytisk och kan se både detaljerna och helheten. Du trivs med att bearbeta information, identifiera mönster och formulera slutsatser som hjälper andra att fatta beslut. Samtidigt har du en god social förmåga och kan bygga förtroendefulla relationer med många olika personer.\nSom person är du:\nsjälvgående och initiativtagande\nstrukturerad och noggrann\nprestigelös och serviceinriktad\nkommunikativ med mycket god förmåga att uttrycka dig i tal och skrift\ntrygg i att hantera känslig information med integritet\nskicklig på att skapa överblick, prioritera och hålla ihop flera processer samtidigt\n\nVi söker dig som har:\nrelevant akademisk utbildning inom exempelvis statsvetenskap, offentlig förvaltning, samhällsvetenskap, ekonomi eller annan utbildning som arbetsgivaren bedömer likvärdig\nflera års erfarenhet av kvalificerat arbete inom styrning, analys, verksamhetsutveckling eller ledningsstöd i en komplex organisation\nmycket god förmåga att skriva rapporter, underlag och presentationer\ngod kunskap om styrning och uppföljning i större organisationer\nmycket goda kunskaper i Microsoft 365\n\nDet är meriterande om du har:\nerfarenhet från offentlig sektor\nerfarenhet av arbete nära ledning eller chefsgrupper\nerfarenhet av verksamhetsutveckling eller projektledning\nkunskap om vård- och omsorgsverksamhet samt myndighetsutövning\n\nVi lägger mycket stor vikt vid personlig lämplighet.\nÖvrigt\nLåter det intressant? Välkommen att registrera dig via ”Ansök”. Vi tar inte emot ansökningar via e-post eller brev. Urval och intervjuer sker löpande under ansökningstiden.\nSista ansökningsdag är den 31 december 2026\nTjänsten är en tillsvidareanställning på heltid, provanställning kan bli aktuellt.\nTillsättning sker enligt överenskommelse.\nI de fall anställningen är förenad med registerkontroll enligt gällande lagstiftning kommer du få uppvisa ett särskilt utdrag ur polisens belastningsregister före anställning.\n\nOm rekryteringsprocessen - I Täby kommun genomförs rekrytering utifrån metodiken kompetensbaserad rekrytering. Rekryteringen omfattar även olika typer av bakgrundskontroller för en kvalitetssäkrad process.\nI det fall tjänsten är säkerhetsklassad kommer en säkerhetsprövning genomföras före beslut om anställning.\nÄr du inte medborgare i Sverige, EU, EES eller Schweiz måste du kunna uppvisa ett giltigt uppehåll-/arbetstillstånd eller kunna styrka att du är undantagen från skyldigheten att ha arbetstillstånd.\nBehandling av personuppgifter - När du registrerar din ansökan kommer Täby kommun att behandla dina personuppgifter för att administrera din ansökan. Kommunstyrelsen i Täby kommun är personuppgiftsansvarig för dessa behandlingar. Läs gärna mer om hur Täby kommun behandlar personuppgifter på https://www.taby.se/personuppgifter.\n \nOm Täby kommunTäby är en av Sveriges mest välskötta kommuner med stor valfrihet, välfärdstjänster av hög kvalitet, attraktivt näringslivsklimat och stabil ekonomi. Skolorna i kommunen uppvisar toppresultat, förskolorna erbjuder en trygg och stimulerande miljö och vid kommunens äldreboenden är nöjdheten stor. Läget är attraktivt med närhet till både Stockholm och Arlanda, samtidigt som tillgången till skog, hav och strövområden ger möjlighet till naturupplevelser och rekreation.Täby utvecklas med nya attraktiva och trygga miljöer och genom att befintliga områden vidareutvecklas – hållbart, med omsorg om kulturarv och där större sammanhängande grönområden värnas. Halva Täby ska vara grönt och hela Täby hållbart. Trafik och infrastruktur ska fungera i vardagen och utvecklas för framtiden. Social omsorg är ett av Täby kommuns verksamhetsområden. Här ger v",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "kommunal",
+    "sector_label": "kommunal sektor",
+    "year": "2025",
+    "median": 49000,
+    "source": "SCB TAB5932",
+    "p10": 40000,
+    "p25": 44400,
+    "p75": 53800,
+    "p90": 59000,
+    "mean": 49500
+   }
+  },
+  {
+   "id": "31829924",
+   "title": "Jobbcoach och Projektledare",
+   "employer": "Ideella fören Skyddsvärnet-anno 1910 med firma S",
+   "employer_url": "https://gorskillnad.skyddsvarnet.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-08T17:48:19",
+   "deadline": "2027-06-06",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Dirk Kehr",
+     "description": null,
+     "email": "dirk.kehr@skyddsvarnet.se",
+     "telephone": "076-569 92 41",
+     "contact_type": null
+    }
+   ],
+   "apply_url": "https://gorskillnad.skyddsvarnet.se/jobs/8851779-jobbcoach-och-projektledare/applications/new?promotion=2332973-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31829924",
+   "keywords": [
+    "IPS",
+    "arbetsgivarkontakter",
+    "jobbcoach"
+   ],
+   "description": "Om tjänsten\nDu kommer att arbeta med att stödja personer som står långt från arbetsmarknaden, bland annat personer med erfarenhet av kriminalitet och psykisk ohälsa. Arbetet utgår från ett individanpassat förhållningssätt inspirerat av IPS (Individanpassat stöd till arbete).\nTjänsten kombinerar jobbcoaching, arbetsgivarkontakter och projektledning.\nDina huvudsakliga arbetsuppgifter\nCoacha och stödja praktikanter under arbetsträning och i övergången till arbete eller studier.\n\n\nEtablera och utveckla kontakter med arbetsgivare för att skapa hållbara anställningsmöjligheter.\n\n\nStödja arbetsgivare vid introduktion och anställning.\n\n\nPlanera, leda och samordna projektets aktiviteter.\n\n\nUtveckla arbetssätt och samarbeten som stärker deltagarnas möjligheter på arbetsmarknaden.\n\n\nFölja upp, dokumentera och rapportera projektets resultat.\n\n\nArbetsleda eventuell kollega, beroende på projektanslag.\n\nVem är du?\nVi söker dig som har relevant akademisk utbildning och/eller erfarenhet av arbetsintegration, jobbcoaching eller liknande arbete.\nDu har:\n\nKunskap om IPS eller Supported Employment.\n\n\nErfarenhet av att stödja människor på väg mot arbete.\n\n\nVana att etablera kontakter och samarbeta med arbetsgivare.\n\n\nErfarenhet av projektledning eller att driva utvecklingsarbete.\n\n\nGod förmåga att planera, samordna och följa upp aktiviteter.\n\n\nDet är meriterande om du har utbildning inom IPS eller Supported Employment samt erfarenhet av arbete med personer med kriminalitetsbakgrund eller psykisk ohälsa.\nSom person är du självgående, strukturerad och relationsskapande. Du har ett starkt engagemang för människors möjligheter till förändring och förmåga att omsätta idéer till konkreta resultat.\nOm Skyddsvärnet\nSkyddsvärnet anno 1910 är en idéburen organisation som arbetar för att förebygga social utslagning. Genom bland annat våra sociala företag erbjuder vi arbetsträning och stöd till människor som behöver hjälp att närma sig arbetsmarknaden.\nPraktisk information\nOmfattning: 100 % (heltid)\n\n\nAnställning: Tidsbegränsad projektanställning\n\n\nTillträde: Preliminärt februari 2027\n\n\nArbetsgivare: Skyddsvärnet anno 1910\n\n\nArbetsplats: Skyddsvärnet\n\n\nAdress: Skogängsvägen 59, 163 41 Spånga (Skyddsvärnets Secondhand och Café)\n\n\nSista ansökningsdag: 20 januari 2027\n\n\nTjänsten är villkorad av beviljad projektfinansiering. Besked väntas i slutet av januari 2027 och vår ambition är att påbörja anställningen så snart som möjligt efter ett positivt beslut.\nUrval, intervjuer och tillsättning sker löpande, så vänta inte med att skicka in din ansökan. Anställningen kan dock inte påbörjas förrän projektfinansieringen har beviljats.\nVälkommen med din ansökan!",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31829742",
+   "title": "Stöd projektledning (Stockholm)",
+   "employer": "Soros Consulting AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-08T16:57:55",
+   "deadline": "2026-12-16",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://sorosconsulting.se/2026/12/08/stod-projektledning-stockholm/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31829742",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Soros Consulting AB söker för kunds räkning en konsult till rollen Projektledningsstöd – GRC, finansiell verksamhet.\nOm uppdraget\nKonsulten stöttar initiativledare och arbetsgrupp i ett initiativ med fokus på styrning, risk och regelefterlevnad (GRC) inom reglerad finansiell verksamhet. I rollen ingår stöd till planering av projektaktiviteter, dokumentation av status, riskanalyser samt utredningar och analyser, liksom framtagning av kommunikationsmaterial och formella beslutsunderlag.\nObligatoriska krav\nSamtliga krav behöver kunna styrkas tydligt med beskrivningar och hänvisningar till uppdrag i CV.\nViss förståelse för styrning inom reglerad finansiell verksamhet\n Van att utreda, analysera och dokumentera inom projekt\n Erfarenhet av formell rapportering och dokumentation av beslut och beslutsunderlag\n\nUppdragsinformation\nRoll: Projektledningsstöd – GRC, finansiell verksamhet\n Placering: Stockholm\n Omfattning: 80-100%\n Start: 2026-12-07\n Period: 2026-12-07 – 2027-03-12\n Sista ansökningsdag: 2026-12-16\n\nHar du frågor om uppdraget? Kontakta oss på jobb@sorosconsulting.se\nOm Soros Consulting\nSoros Consulting arbetar med kvalificerad konsultförmedling inom IT, teknik och verksamhetsutveckling. Vi matchar erfarna specialister med uppdrag där deras kompetens skapar tydliga resultat. Vårt fokus är kvalitet, långsiktighet och att skapa goda förutsättningar både för konsulter och uppdragsgivare genom tydlighet, professionalism och hållbara relationer.\nTveka inte på att skicka in din ansökan redan idag!\nfölj oss på Linkedin för fler jobbmöjligheter:\nHemsida – https://sorosconsulting.se\nInstagram – https://www.instagram.com/sorosconsulting\nLinkedIn – https://www.linkedin.com/company/soros-consulting-ab",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 56900,
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
+   }
+  },
   {
    "id": "31828974",
    "title": "Allakando läxhjälp Åkersberga, privatlärare, Tyska",
@@ -8354,28 +8718,6 @@
   }
  ],
  "scb_table": {
-  "contents": {
-   "median": "Medianlön",
-   "p10": "10:e percentilen",
-   "p25": "25:e percentilen",
-   "p75": "75:e percentilen",
-   "p90": "90:e percentilen",
-   "mean": "Månadslön"
-  },
-  "all_contents": [
-   "Månadslön",
-   "Medianlön",
-   "10:e percentilen",
-   "25:e percentilen",
-   "75:e percentilen",
-   "90:e percentilen",
-   "Månadslön, 95 procent konfidensintervall",
-   "Medianlön, 95 procent konfidensintervall",
-   "Månadslön, 10:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 25:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 75:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 90:e percentilen, 95 procent konfidensintervall"
-  ],
   "table": "TAB5932",
   "api": "v2"
  },

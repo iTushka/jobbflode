@@ -3485,6 +3485,34 @@
    "p90": 43000,
    "mean": 41700,
    "t": 1796743978.2100403
+  },
+  "v3|4115|privat": {
+   "ssyk": "4115",
+   "occupation": "Inköps- och orderassistenter",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 37500,
+   "source": "SCB TAB5932",
+   "p25": 32600,
+   "p75": 42500,
+   "mean": 38000,
+   "t": 1796839051.453087
+  },
+  "v3|2515|region": {
+   "ssyk": "2515",
+   "occupation": "Systemförvaltare m.fl.",
+   "sector": "alla",
+   "sector_label": "samtliga sektorer",
+   "year": "2025",
+   "median": 52500,
+   "source": "SCB TAB5932",
+   "p10": 39500,
+   "p25": 44600,
+   "p75": 61100,
+   "p90": 69600,
+   "mean": 53800,
+   "t": 1796839053.5096326
   }
  },
  "table": {

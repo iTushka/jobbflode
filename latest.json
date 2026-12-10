@@ -1,7 +1,69 @@
 {
- "updated": "2026-12-09T17:56:58+00:00",
- "count": 163,
+ "updated": "2026-12-10T05:43:25+00:00",
+ "count": 161,
  "ads": [
+  {
+   "id": "31834489",
+   "title": "DevOps Engineer – AWS & Terraform",
+   "employer": "Recruitive AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-09T22:04:51",
+   "deadline": "2027-01-09",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [
+     {
+      "weight": 10,
+      "concept_id": "zSLA_vw2_FXN",
+      "label": "Svenska",
+      "legacy_ams_taxonomy_id": "502"
+     }
+    ],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://app.wopify.se/jobs/6af1f1d3dfea5fddc216724f",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31834489",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Vill du arbeta med modern molninfrastruktur och samtidigt bidra till säkrare och bättre vård?\nRLDatix söker en DevOps Engineer som vill vara med och utveckla, automatisera och säkerställa stabila molnmiljöer för Time Care Cloud i Sverige och Norden.\n\n\nOm rollen\n\n\nSom DevOps Engineer blir du en del av Production Engineering / Cloud Operations-teamet. Du arbetar hands-on med AWS, Terraform, CI/CD och automation och får en viktig roll i att säkerställa hög tillgänglighet, prestanda och säkerhet i produktionsmiljöerna.\n\n\nDu kommer bland annat att:\nBygga och förvalta skalbar infrastruktur i AWS\nArbeta med Terraform och Infrastructure as Code\nUtveckla och förbättra CI/CD-pipelines\nAutomatisera deployment och drift med bland annat PowerShell\nArbeta med monitoring, logging, alerting och observability\nFelsöka produktionsproblem och genomföra root cause analysis\nOptimera systemens prestanda, tillgänglighet och säkerhet\nSamarbeta med utveckling, support, security och produktteam\n\n\n\nVem söker vi?\nVi tror att du har flera års erfarenhet inom DevOps, Cloud Operations, SRE eller Infrastructure Engineering och trivs i en teknisk och verksamhetskritisk miljö.\nDu har erfarenhet av flera av följande områden:\nAWS\nTerraform / Infrastructure as Code\nWindows Server\nPowerShell\nCI/CD\nActive Directory och Remote Desktop Services\nMicrosoft SQL Server\nMonitoring och observability\nOpenTelemetry, SigNoz och/eller Honeycomb\n\n\n\nDu är van vid att felsöka komplexa produktionsmiljöer och gillar att automatisera sådant som annars kräver manuellt arbete. Du är lösningsorienterad, strukturerad och bekväm med att ta ansvar när problem uppstår i produktion.\nDu kommunicerar obehindrat på svenska och engelska.\n\n\nOm RLDatix\nRLDatix är ett globalt healthtechbolag med över 2 000 medarbetare. Företagets lösningar hjälper vårdorganisationer att förbättra bland annat patientsäkerhet, riskhantering och workforce management.\nHär får du kombinera modern cloud- och DevOps-teknik med ett tydligt syfte: att bidra till säkrare och bättre vård.\nTjänsten är baserad i Sverige och erbjuder hybridarbete, med närvaro på RLDatix kontor centralt i Stockholm ett par dagar i veckan.\n\n\nVill du vara med och utveckla nästa generations stabila och skalbara cloudmiljöer inom healthtech? Vi ser fram emot din ansökan.",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
   {
    "id": "31834275",
    "title": "Inköps- och logistikkoordinator – en varierad roll i ett växande företag",
@@ -102,7 +164,7 @@
    "keywords": [
     "systemförvaltare"
    ],
-   "description": "Hos BeyondNow får du som DevOps-utvecklare bidra till innovativa IT-lösningar i en kultur som värdesätter frihet och balans. Hos oss väljer du bland annat själv vilken lön du vill ha och hur mycket du vill jobba.\nBeyondNow är en ledande aktör inom digitalisering och specialistområden som DevOps, AI och cybersäkerhet. Med erfarna konsulter och agila metoder levererar vi hög kvalitet genom moderna verktyg och nära samarbete med våra kunder. Minst 5 års erfarenhet samt kunskap i CI/CD efterfrågas för rollen som DevOps-utvecklare.\n\n\nDitt jobb på BeyondNow\nFör att ta dig an rollen hos BeyondNow behöver du ha minst tre års erfarenhet av att arbeta med arkitektur och CI/CD. Det är också avgörande att du har erfarenhet av att utveckla plattformar inom större organisationer. För att lyckas i rollen krävs att du har kunskaper inom Kubernetes, Jenkins, GitLab, Python och SonarQube.\nBeyondNow erbjuder en arbetsmodell som är unik, där en stor del av det som faktureras går tillbaka till dig. Du har friheten att själv bestämma hur pengarna ska användas, exempelvis hur mycket du vill ta ut i lön, avsätta till pension eller använda för förmåner och utrustning som dator, telefon, förmånsbil eller friskvård.\nHos BeyondNow får du möjligheten att arbeta som en självständig konsult med stor frihet och hög ersättning. Samtidigt slipper du ansvaret för försäljning, administration och fakturering. Du är tryggt anställd, har kollegor och tillgång till ett nätverk som stöttar dig i att hitta ditt nästa uppdrag.\n\n\nKompetenser\nFör att lyckas i rollen som DevOps-utvecklare är det viktigt att ha kompetens inom continuous integration/CI, Git, Jenkins och Python. Dessutom är det betydelsefullt att kunna svenska för att navigera i arbetsuppgifter och kommunikation.\n\n\n***\n\n\nGå in direkt och gör en anonym lönematchning: \n\n\n***\n\n\nVia länken hittar du även bilder, förmåner och mer information om tjänsten och företaget.",
+   "description": "Hos BeyondNow får du som DevOps-utvecklare bidra till innovativa IT-lösningar i en kultur som värdesätter frihet och balans. Hos oss väljer du bland annat själv vilken lön du vill ha och hur mycket du vill jobba.\nBeyondNow är en ledande aktör inom digitalisering och specialistområden som DevOps, AI och cybersäkerhet. Med erfarna konsulter och agila metoder levererar vi hög kvalitet genom moderna verktyg och nära samarbete med våra kunder. Minst 5 års erfarenhet samt kunskap i CI/CD efterfrågas för rollen som DevOps-utvecklare.\n\n\nDitt jobb på BeyondNow\nFör att ta dig an rollen hos BeyondNow behöver du ha minst tre års erfarenhet av att arbeta med arkitektur och CI/CD. Det är också avgörande att du har erfarenhet av att utveckla plattformar inom större organisationer. För att lyckas i rollen krävs att du har kunskaper inom Kubernetes, Jenkins, GitLab, Python och SonarQube.\nBeyondNow erbjuder en arbetsmodell som är unik, där en stor del av det som faktureras går tillbaka till dig. Du har friheten att själv bestämma hur pengarna ska användas, exempelvis hur mycket du vill ta ut i lön, avsätta till pension eller använda för förmåner och utrustning som dator, telefon, förmånsbil eller friskvård.\nHos BeyondNow får du möjligheten att arbeta som en självständig konsult med stor frihet och hög ersättning. Samtidigt slipper du ansvaret för försäljning, administration och fakturering. Du är tryggt anställd, har kollegor och tillgång till ett nätverk som stöttar dig i att hitta ditt nästa uppdrag.\n\n\nKompetenser\nFör att lyckas i rollen som DevOps-utvecklare är det viktigt att ha kompetens inom continuous integration/CI, Git, Jenkins och Python. Dessutom är det betydelsefullt att kunna svenska för att navigera i arbetsuppgifter och kommunikation.\n\n\n***\n\n\nGå in direkt och gör en anonym lönematchning: https://jobnet.se/en/devops-utvecklare-beyond-now-stockholm?utm_source=arbetsformedlingen&utm_medium=annons&utm_content=beyondnow&utm_term=devops-utvecklare\n\n\n***\n\n\nVia länken hittar du även bilder, förmåner och mer information om tjänsten och företaget.",
    "scb_salary": {
     "ssyk": "2515",
     "occupation": "Systemförvaltare m.fl.",
@@ -454,17 +516,17 @@
      "contact_type": "Enhetschef"
     },
     {
-     "name": "Gunilla Wurtzel, Akademikerförbundet SSR",
-     "description": null,
-     "email": null,
-     "telephone": "08-12340487",
-     "contact_type": null
-    },
-    {
      "name": "Ola Tellner, Vision",
      "description": null,
      "email": null,
      "telephone": "08-12340481",
+     "contact_type": null
+    },
+    {
+     "name": "Gunilla Wurtzel, Akademikerförbundet SSR",
+     "description": null,
+     "email": null,
+     "telephone": "08-12340487",
      "contact_type": null
     }
    ],
@@ -1525,13 +1587,6 @@
    },
    "contacts": [
     {
-     "name": "Tania Sjöstedt",
-     "description": null,
-     "email": "tania.sjostedt@regionstockholm.se",
-     "telephone": "08-12348860",
-     "contact_type": null
-    },
-    {
      "name": "Ola Tellner, Vision",
      "description": null,
      "email": null,
@@ -1543,6 +1598,13 @@
      "description": null,
      "email": null,
      "telephone": "08-12340487",
+     "contact_type": null
+    },
+    {
+     "name": "Tania Sjöstedt",
+     "description": null,
+     "email": "tania.sjostedt@regionstockholm.se",
+     "telephone": "08-12348860",
      "contact_type": null
     }
    ],
@@ -1898,18 +1960,18 @@
    },
    "contacts": [
     {
-     "name": "Anna Kurtson",
-     "description": null,
-     "email": "anna.kurtson@extern.sisab.se",
-     "telephone": "08-50847013",
-     "contact_type": "HR-konsult"
-    },
-    {
      "name": "Rolf Amble",
      "description": null,
      "email": "rolf.amble@sisab.se",
      "telephone": "08-50842230",
      "contact_type": "Rekryterande chef / Enhetschef"
+    },
+    {
+     "name": "Anna Kurtson",
+     "description": null,
+     "email": "anna.kurtson@extern.sisab.se",
+     "telephone": "08-50847013",
+     "contact_type": "HR-konsult"
     }
    ],
    "apply_url": "https://stockholmsstad.varbi.com/se/what:job/jobID:996825/type:job/where:125/apply:1",
@@ -3530,13 +3592,6 @@
    },
    "contacts": [
     {
-     "name": "Olof Carlstein (SEKO)",
-     "description": null,
-     "email": "Olof.Carlstein@Kriminalvarden.se",
-     "telephone": "077-2280800",
-     "contact_type": null
-    },
-    {
      "name": "Nilla Mölk (OFR/ST)",
      "description": null,
      "email": "Nilla.Molk@kriminalvarden.se",
@@ -3549,6 +3604,13 @@
      "email": "Linda.Landin@kriminalvarden.se",
      "telephone": null,
      "contact_type": "sektionschef"
+    },
+    {
+     "name": "Olof Carlstein (SEKO)",
+     "description": null,
+     "email": "Olof.Carlstein@Kriminalvarden.se",
+     "telephone": "077-2280800",
+     "contact_type": null
     },
     {
      "name": "Angelica Oxenby (SACO-S)",
@@ -9530,176 +9592,9 @@
     "p90": 74900,
     "mean": 53700
    }
-  },
-  {
-   "id": "31789763",
-   "title": "Extrapersonal inför och under vintern",
-   "employer": "Submit AB",
-   "municipality": "Huddinge",
-   "region": "Stockholms län",
-   "published": "2026-11-29T19:54:10",
-   "deadline": "2027-05-28",
-   "driving_license_required": true,
-   "scope": null,
-   "employment_type": "Behovsanställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": null,
-    "max": null
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://submitab.teamtailor.com/jobs/8806994-extrapersonal-infor-och-under-vintern/applications/new?promotion=2318235-arbetsformedlingen",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31789763",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Vi på Submit söker nu engagerade personer som vill arbeta som extrapersonal under vintern i StockholmOm tjänsten\nSom en del av vår bemanningspool blir du uthyrd till olika kunder och uppdrag runt om i Stockholm. Arbetsuppgifterna varierar och kan omfatta allt från längre projekt till kortare inhopp. Ibland kan du bli erbjuden arbete redan nästa dag, vilket ställer krav på flexibilitet och tillgänglighet.\nMånga av våra uppdrag kan även leda till heltidsanställning hos kund.\nVi ställer inga krav på tidigare erfarenhet – det viktigaste för oss är din inställning och dina personliga egenskaper.\n\nVi söker dig som:\n\nTar egna initiativ\n\n\nÄr engagerad och ansvarstagande\n\n\nÄr flexibel och kan arbeta med kort varsel\n\n\nÄr stresstålig\n\n\nÄr noggrann och tar ditt arbete på största allvar\n\n\nTalar och skriver svenska obehindrat\n\nMeriterande\nB-körkort\n\n\nTruckkort\n\n\nTidigare erfarenhet av fysiska arbeten\n\nBranscher vi arbetar inom:\nSnöskottning\n\n\nLogistik\n\n\nProduktion\n\n\nFlytt\n\n\nMontering\n\n\nTransport\n\n\nPlats: Stockholm Start: Tillsättningar sker löpande Lön: Enligt överenskommelse Arbetstid: Varierande\nLåter detta som något för dig? Ansök idag!",
-   "scb_salary": {
-    "ssyk": "4322",
-    "occupation": "Lager- och terminalpersonal",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 33500,
-    "source": "SCB TAB5932",
-    "p10": 28900,
-    "p25": 30900,
-    "p75": 37500,
-    "p90": 42800,
-    "mean": 34800
-   }
-  },
-  {
-   "id": "31789382",
-   "title": "Personlig assistent till en aktiv och innehållsrik vardag",
-   "employer": "Brukarkooperativet JAG Personlig Assistans AB",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-29T17:16:41",
-   "deadline": "2027-01-28",
-   "driving_license_required": false,
-   "scope": "Deltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 0,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://easyapply.jobs/r/1LgCWs138IqCK12wRuPj",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31789382",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Hej!\n\nJag är en man i 30-årsåldern som bor i egen lägenhet och går på daglig verksamhet några dagar i veckan. På fritiden tycker jag om att lyssna på musik, bada, komma ut och hitta på olika aktiviteter.\n\nJag har intellektuell funktionsnedsättning, autism och en synskada, vilket gör att jag behöver stöd i min vardag. För mig är det viktigt med tydlighet och struktur och att du som arbetar med mig är lugn och trygg. Ibland kan jag känna oro, och då behöver du kunna hjälpa mig att förstå situationen och hitta lugnet igen.\n\nOm jobbet\n\nSom min personliga assistent finns du med och stöttar mig utifrån vad jag behöver för att min vardag ska fungera. Det kan handla om att:\n\nstötta mig i min kommunikation och i sociala situationer\nhjälpa till med vardagliga sysslor hemma\nfölja med på aktiviteter, promenader och utflykter\nhjälpa mig att planera och skapa struktur i vardagen\nuppmuntra mig att vara delaktig och göra så mycket som möjligt själv.\n\n\nEn viktig del av arbetet är att lära känna mig och förstå hur jag kommunicerar, vad jag behöver stöd i och när jag behöver lite extra trygghet.\n\nVem är du?\n\nJag söker dig som är lugn, stabil och lyhörd. Du behöver kunna vara tydlig i din kommunikation och ha tålamod även när något inte blir som planerat.\n\nDet är bra om du har erfarenhet av att arbeta med personer med autism eller intellektuell funktionsnedsättning, men det viktigaste är att vi trivs tillsammans och att du har rätt sätt att bemöta och stötta mig.\n\nDu behöver också:\n\nvara ansvarsfull och pålitlig\nkunna arbeta självständigt och samarbeta med andra\nbehärska svenska väl i tal och skrift\nvara flexibel och trivas med att dagarna kan se olika ut.\n\n\nStor vikt läggs vid personlig lämplighet.\n\nVarmt välkommen med din ansökan!\n\nOm rekryteringsprocessen: Vi tar löpande kontakt med intressanta kandidater och tjänsten kan komma att tillsättas innan sista ansökningsdagen. Som en del av vår rekryteringsprocess genomför vi alltid en bakgrundskontroll via Fortcheck som skickas ut till dig som kandidat via mejl och sms. Bakgrundskontrollen sker helt på dina villkor - du utför själv kontrollen och får ta del av resultatet. Du väljer sedan huruvida du vill skicka vidare informationen till oss eller avbryta.\n\nOm JAG som arbetsgivare: Vi har kollektivavtal med Kommunal och erbjuder alla anställda betald introduktion, fortbildning och friskvårdsbidrag. Här kan du läsa om alla förmåner du erbjuds som personlig assistent hos oss.\n\nSom anställd i JAG gör du skillnad varje dag. Välkommen du också!\n\nVill du veta mer om yrket personlig assistent?\n\nLäs mer om oss på JAG.SE\n\n\n\n\n\nVi är Sveriges största privata assistansanordnare som drivs utan vinstsyfte. Assistansen är särskilt utformad för personer med flera stora funktionsnedsättningar där en är den intellektuella förmågan. Organisationen har en stark ideologisk förankring som bottnar i alla människors lika värde. Namnet JAG valdes för att symbolisera varje assistansanvändares rätt att vara huvudperson i sitt liv, oavsett funktionsnedsättning. Vi finns i hela Sverige och har systerbolag i Norge och Finland.\n\nVälkommen till oss du också!",
-   "scb_salary": {
-    "ssyk": "5343",
-    "occupation": "Personliga assistenter",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 31500,
-    "source": "SCB TAB5932",
-    "p10": 25900,
-    "p25": 28300,
-    "p75": 34400,
-    "p90": 36700,
-    "mean": 31400
-   }
-  },
-  {
-   "id": "31789196",
-   "title": "QA-konsult / testare, webb och mobil",
-   "employer": "Bytelope AB",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-11-29T16:42:40",
-   "deadline": "2026-12-11",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://consultant.dev/via/bytelope/d5sx98p5",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31789196",
-   "keywords": [
-    "Rusta och Matcha"
-   ],
-   "description": "Bytelope AB söker för kunds räkning en konsult till ett uppdrag i Stockholm Metropolitan Area. Blir du vald anställs du av Bytelope AB och arbetar som konsult hos kunden.\nStart: Enligt överenskommelse\n\nOm uppdraget\nTesta webb- och mobilapplikationer med fokus på kvalitet och användarupplevelse\nGenomföra tester av inbyggda appar för iOS och Android\nUtföra API-tester med Postman eller liknande verktyg\nFelsöka med hjälp av nätverksverktyg och logganalys\nArbeta med QA-processer i agila team enligt Scrum\n\nVi söker dig som\nMinst 3 års arbetslivserfarenhet av kvalitetssäkring för webb- och mobilapplikationer\nErfarenhet av testning av inbyggda appar för iOS och Android\nFörståelse för testmetodik, felhantering och QA-processer\nErfarenhet av API-testning med Postman eller liknande verktyg\nFörståelse för nätverksfelsökning och logganalys\nAnalytisk problemlösningsförmåga samt god kommunikation och intressenthantering\n\nMeriterande\nErfarenhet av e-handelsplattformar och digitala produkter riktade till kunder\nErfarenhet av agila utvecklingsmiljöer med Scrum\n\nKompetenser: Agilt arbete, Scrum, Postman, Android, iOS, API\nUrval sker löpande, så skicka gärna din ansökan redan idag. Tjänsten kan tillsättas innan sista ansökningsdag. Ansök via länken. Du laddar upp ditt CV och granskar din ansökan innan den skickas. Vi tar inte emot ansökningar via e-post.",
-   "scb_salary": {
-    "ssyk": "2514",
-    "occupation": "Systemtestare och testledare",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 47200,
-    "source": "SCB TAB5932",
-    "p25": 39900,
-    "p75": 56000,
-    "mean": 48500
-   }
   }
  ],
  "scb_table": {
-  "contents": {
-   "median": "Medianlön",
-   "p10": "10:e percentilen",
-   "p25": "25:e percentilen",
-   "p75": "75:e percentilen",
-   "p90": "90:e percentilen",
-   "mean": "Månadslön"
-  },
-  "all_contents": [
-   "Månadslön",
-   "Medianlön",
-   "10:e percentilen",
-   "25:e percentilen",
-   "75:e percentilen",
-   "90:e percentilen",
-   "Månadslön, 95 procent konfidensintervall",
-   "Medianlön, 95 procent konfidensintervall",
-   "Månadslön, 10:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 25:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 75:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 90:e percentilen, 95 procent konfidensintervall"
-  ],
   "table": "TAB5932",
   "api": "v2"
  },

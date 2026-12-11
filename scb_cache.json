@@ -3513,6 +3513,21 @@
    "p90": 69600,
    "mean": 53800,
    "t": 1796839053.5096326
+  },
+  "v3|2661|kommunal": {
+   "ssyk": "2661",
+   "occupation": "Socialsekreterare",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 41200,
+   "source": "SCB TAB5932",
+   "p10": 35500,
+   "p25": 38000,
+   "p75": 44700,
+   "p90": 48000,
+   "mean": 41600,
+   "t": 1796974695.8777971
   }
  },
  "table": {

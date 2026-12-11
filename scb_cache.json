@@ -3528,6 +3528,36 @@
    "p90": 48000,
    "mean": 41600,
    "t": 1796974695.8777971
+  },
+  "v3|2145|privat": {
+   "ssyk": "2145",
+   "occupation": "Civilingenjörsyrken inom kemi och kemiteknik",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 52600,
+   "source": "SCB TAB5932",
+   "p10": 40000,
+   "p25": 44100,
+   "p75": 59800,
+   "p90": 69500,
+   "mean": 53900,
+   "t": 1797022673.9308612
+  },
+  "v3|2515|statlig": {
+   "ssyk": "2515",
+   "occupation": "Systemförvaltare m.fl.",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 50300,
+   "source": "SCB TAB5932",
+   "p10": 41200,
+   "p25": 44900,
+   "p75": 56000,
+   "p90": 60400,
+   "mean": 50700,
+   "t": 1797022675.9979608
   }
  },
  "table": {

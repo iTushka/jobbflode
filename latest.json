@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T07:44:41+00:00",
+ "updated": "2026-12-12T19:42:18+00:00",
  "count": 155,
  "ads": [
   {
@@ -9263,28 +9263,6 @@
   }
  ],
  "scb_table": {
-  "contents": {
-   "median": "Medianlön",
-   "p10": "10:e percentilen",
-   "p25": "25:e percentilen",
-   "p75": "75:e percentilen",
-   "p90": "90:e percentilen",
-   "mean": "Månadslön"
-  },
-  "all_contents": [
-   "Månadslön",
-   "Medianlön",
-   "10:e percentilen",
-   "25:e percentilen",
-   "75:e percentilen",
-   "90:e percentilen",
-   "Månadslön, 95 procent konfidensintervall",
-   "Medianlön, 95 procent konfidensintervall",
-   "Månadslön, 10:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 25:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 75:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 90:e percentilen, 95 procent konfidensintervall"
-  ],
   "table": "TAB5932",
   "api": "v2"
  },

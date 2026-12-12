@@ -3558,6 +3558,21 @@
    "p90": 60400,
    "mean": 50700,
    "t": 1797022675.9979608
+  },
+  "v3|5241|privat": {
+   "ssyk": "5241",
+   "occupation": "Eventsäljare och butiksdemonstratörer m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 30700,
+   "source": "SCB TAB5932",
+   "p10": 26400,
+   "p25": 28600,
+   "p75": 39500,
+   "p90": 43700,
+   "mean": 33900,
+   "t": 1797061525.2075107
   }
  },
  "table": {

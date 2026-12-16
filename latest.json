@@ -1,7 +1,226 @@
 {
- "updated": "2026-12-16T15:25:31+00:00",
- "count": 175,
+ "updated": "2026-12-16T22:38:31+00:00",
+ "count": 179,
  "ads": [
+  {
+   "id": "31862089",
+   "title": "Erfaren rekryterare inom teknik och engineering till Vattenfall!",
+   "employer": "StudentConsulting Sweden AB (publ)",
+   "employer_url": "https://www.studentconsulting.com",
+   "municipality": "Solna",
+   "region": "Stockholms län",
+   "published": "2026-12-16T17:25:04",
+   "deadline": "2026-12-31",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "bjqk_F3A_5Hk",
+    "label": "Personal- och HR-specialister",
+    "legacy_ams_taxonomy_id": "2423"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Sanne Thörnberg",
+     "description": null,
+     "email": "info@studentconsulting.com",
+     "telephone": null,
+     "contact_type": null
+    }
+   ],
+   "apply_url": "https://www.studentconsulting.com/sv/lediga-jobb/solna/erfaren-rekryterare-inom-teknik-och-engineering-till-vattenfall/88564",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31862089",
+   "keywords": [
+    "rekryterare"
+   ],
+   "description": "Har du erfarenhet av teknisk rekrytering och drivs av att hitta rätt kompetens på en konkurrensutsatt kandidatmarknad? Är du dessutom självgående, affärsmässig och trygg i din roll som rekryterare? Då kan detta vara tjänsten för dig!\n\n\nVattenfall är ett av Europas ledande energiföretag och arbetar för att möjliggöra ett fossilfritt samhälle. Till deras rekryteringsteam i Solna söker vi nu en erfaren rekryterare som snabbt kan ta ansvar för egna rekryteringsprocesser och bidra till teamets operativa leverans.\nI rollen kommer du att självständigt driva hela rekryteringsprocessen med fokus på teknik, engineering och kvalificerade specialistroller. Du arbetar i nära samarbete med rekryterande chefer och fungerar som en rådgivande partner genom hela processen, från behovsanalys och kravprofil till tillsättning och uppföljning.\nHär får du möjlighet att arbeta i en stor internationell organisation där kompetensförsörjning är en viktig del av verksamhetens fortsatta utveckling. Du får även möjlighet att bidra till utvecklingen av rekryteringsprocesser, digitala arbetssätt och användningen av AI inom Talent Acquisition.\nDina huvudsakliga arbetsuppgifter kommer att innefatta:\nSjälvständigt driva flera parallella rekryteringsprocesser från uppstart till tillsättning.\nLeda uppstartsmöten och fastställa kravprofiler, urvalskriterier och tidsplaner tillsammans med rekryterande chefer.\nAgera rådgivande partner till rekryterande chefer kring kandidatmarknad, urval och rekryteringsprocess.\nArbeta proaktivt med search och active sourcing för att identifiera och attrahera relevanta kandidater.\nGenomföra strukturerade urval, kompetensbaserade intervjuer, tester, kandidatpresentationer och referenstagning.\nArbeta med interna och externa kandidatpooler samt olika nätverk och rekryteringskanaler.\nSäkerställa en professionell kandidatupplevelse genom hela rekryteringsprocessen.\nBidra till utveckling av rekryteringsprocesser, digitala arbetssätt och AI-stöd.\n\nTjänsten är ett konsultuppdrag på heltid där du blir anställd av StudentConsulting och arbetar hos Vattenfall i Solna. Uppdraget planeras initailt att starta den 18 januari 2027 och pågå till och med den 31 augusti 2027.\nDetta söker vi\nMinst tre års dokumenterad erfarenhet av att självständigt driva hela rekryteringsprocessen, från uppstart till tillsättning.\nDokumenterad erfarenhet av rekrytering inom engineering, teknik eller tekniska specialistområden.\nErfarenhet av att rekrytera kompetenser på en konkurrensutsatt kandidatmarknad.\nPraktisk erfarenhet av search och active sourcing samt erfarenhet av LinkedIn Recruiter, Boolean search eller motsvarande sourcingverktyg.\nErfarenhet av att självständigt leda uppstartsmöten, ta fram kravprofiler och ge rådgivning till rekryterande chefer kring urval, kandidatmarknad och rekryteringsprocess.\nDokumenterad erfarenhet av att hantera flera parallella rekryteringsprocesser samt förmåga att självständigt planera, prioritera och säkerställa framdrift.\nRelevant akademisk examen, exempelvis inom personalvetenskap, eller motsvarande arbetslivserfarenhet.\nErfarenhet av ATS-system.\nErfarenhet av kompetensbaserad intervjuteknik och strukturerat urval.\nGod digital kompetens och vana att snabbt sätta dig in i nya verktyg och arbetssätt.\nFlytande kunskaper i svenska och engelska, både i tal och skrift.\n\nMeriterande:\nErfarenhet av teknisk rekrytering inom energi eller industri.\nErfarenhet av rekrytering i större organisationer.\nErfarenhet av SmartRecruiters, Alva Labs och Refapp.\nErfarenhet av AI-verktyg inom Talent Acquisition.\nErfarenhet av större volym- och projektrekryteringar.\nErfarenhet av processutveckling och förändringsarbete.\n\nFör att lyckas i rollen ser vi att du är självgående, strukturerad och resultatorienterad. Du är trygg i din rekryteringskompetens och har förmågan att driva processer framåt med hög kvalitet, även när du hanterar flera uppdrag samtidigt. Vidare är du kommunikativ och relationsskapande samt har ett professionellt och rådgivande förhållningssätt i dialogen med såväl kandidater som rekryterande chefer. Du är nyfiken på nya digitala verktyg och motiveras av att utveckla och effektivisera befintliga arbetssätt.\nLåter detta som ditt nästa uppdrag? Skicka in din ansökan redan idag! Säkerställ att det tydligt framgår av ditt CV hur du uppfyller tjänstens krav. Urval och intervjuer sker löpande.",
+   "scb_salary": {
+    "ssyk": "2423",
+    "occupation": "Personal- och HR-specialister",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 50400,
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
+   }
+  },
+  {
+   "id": "31862037",
+   "title": "Allakando läxhjälp, Hässelby, privatlärare, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-16T17:12:45",
+   "deadline": "2026-12-30",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31862037",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar.\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\n⠀\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31862023",
+   "title": "Allakando läxhjälp Södertälje, privatlärare, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Södertälje",
+   "region": "Stockholms län",
+   "published": "2026-12-16T17:09:20",
+   "deadline": "2026-12-30",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": false,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31862023",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31861961",
+   "title": "Team Manager",
+   "employer": "Telenor Sverige Aktiebolag",
+   "employer_url": "https://careers.telenor.se",
+   "municipality": "Solna",
+   "region": "Stockholms län",
+   "published": "2026-12-16T16:53:36",
+   "deadline": "2027-01-17",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Pz9M_srJ_Lc9",
+    "label": "Försäljnings- och marknadschefer",
+    "legacy_ams_taxonomy_id": "1250"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://careers.telenor.se/jobs/8897998-team-manager/applications/new?promotion=2347218-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31861961",
+   "keywords": [
+    "teamledare daglig verksamhet"
+   ],
+   "description": "Letar du efter en arbetsplats för framtiden?\nVill du göra skillnad genom att utveckla människor, skapa resultat och vara med och forma framtidens kundservice? På Telenor får du möjlighet att växa som ledare, påverka på riktigt och bli en del av en organisation där vi ständigt utmanar oss själva att bli bättre.\nNu söker vi dig som vill bli Team Manager inom Customer Service på Telenor!\nSå kommer du göra skillnad med oss\nSom Team Manager har du en nyckelroll i vår interna kundserviceorganisation där ditt uppdrag är att coacha, utveckla och inspirera dina medarbetare att nå sin fulla potential, samtidigt som ni tillsammans levererar en kundupplevelse i världsklass.\nVi är en dynamisk och resultatorienterad verksamhet med höga ambitioner, där kundnöjdhet, försäljning, effektivitet och medarbetarengagemang står i fokus. Försäljning är en viktig del av vårt uppdrag och vi arbetar aktivt med att skapa affärsmöjligheter i varje kundkontakt, alltid med kundens behov i centrum.\nI rollen kommer du bland annat att:\n\nLeda, coacha och utveckla ditt team genom ett tydligt och närvarande ledarskap.\n\n\nAnsvara för teamets prestation och resultat inom kundnöjdhet, försäljning, effektivitet och medarbetarnöjdhet.\n\n\nFölja upp individuella prestationer och genomföra regelbundna mål- och utvecklingssamtal.\n\n\nRekrytera och introducera nya medarbetare.\n\n\nDriva förbättringsinitiativ och bidra till utvecklingen av vår kundserviceorganisation.\n\n\nSom Team Manager ingår du även i vår interna kundserviceorganisations ledningsgrupp. Rollen utgår från Telenors huvudkontor i Solna och eftersom vi tror på värdet av ett nära och närvarande ledarskap ser vi gärna att du arbetar från kontoret fem dagar i veckan.\nÄr du den vi söker?\nVi söker dig som har en naturlig förmåga att leda människor och som motiveras av att skapa resultat genom andra. Du är en engagerad och närvarande ledare som brinner för att coacha, utveckla och se människor växa.\nSamtidigt har du ett starkt resultatfokus, gillar att vinna och trivs i en verksamhet där tempot är högt och målen tydliga. Du är handlingskraftig, trygg i ditt ledarskap och vågar fatta beslut, utmana befintliga arbetssätt och omsätta idéer till konkreta resultat.\nVi tror att du har tidigare erfarenhet av ledarskap i en kundnära och resultatorienterad verksamhet. Erfarenhet från kundservice, försäljning eller telekom är särskilt meriterande, liksom erfarenhet av säljstyrning, coachning och måluppföljning.\nVårt löfte till dig\nVi är bättre tillsammans. Hos oss möts du av en familjär och inkluderande kultur, en stark gemensam värdegrund och ett ledarskap som ger dig frihet och handlingskraft. Vi tror på att ge varandra förtroende och frihet att agera och fatta beslut, samtidigt som vi finns där för varandra i med- och motgångar.\nVi stöttar relationer och samhällen. Telenor är ett samhällsbärande företag där ditt arbete får ett större syfte. Vi skapar värde för miljoner människor varje dag och sätter mänskliga relationer i centrum.\nVi ger plats för livet. Vi erbjuder kollektivavtal, tjänstepension, friskvårdsbidrag och möjlighet att skräddarsy försäkringslösningar efter dina behov.\nVi bjuder in till en spännande karriärresa. Din utveckling står i centrum och hos oss är lärande en del av kulturen. Vi avsätter 40 timmar om året för din utveckling och genom Telenor Academy får du möjlighet att växa i din roll och forma din framtida karriär.\nSök till oss idag \nVill du ta ditt nästa steg i karriären med oss? Vi ser fram emot din ansökan! Vi träffar kandidater löpande så hör av dig redan idag.\nOm du har frågor och vill veta mer är du välkommen att kontakta rekryterande ledare Artin Ghorbani på artin.ghorbani@telenor.se. Vi kan tyvärr inte ta emot ansökan via mejl.",
+   "scb_salary": {
+    "ssyk": "1250",
+    "error": "yrkeskoden finns inte i SCB-tabellen",
+    "occupation": "Försäljnings- och marknadschefer"
+   }
+  },
   {
    "id": "31861790",
    "title": "Erfaren rekryterare inom IT och Tech",
@@ -10424,28 +10643,6 @@
   }
  ],
  "scb_table": {
-  "contents": {
-   "median": "Medianlön",
-   "p10": "10:e percentilen",
-   "p25": "25:e percentilen",
-   "p75": "75:e percentilen",
-   "p90": "90:e percentilen",
-   "mean": "Månadslön"
-  },
-  "all_contents": [
-   "Månadslön",
-   "Medianlön",
-   "10:e percentilen",
-   "25:e percentilen",
-   "75:e percentilen",
-   "90:e percentilen",
-   "Månadslön, 95 procent konfidensintervall",
-   "Medianlön, 95 procent konfidensintervall",
-   "Månadslön, 10:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 25:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 75:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 90:e percentilen, 95 procent konfidensintervall"
-  ],
   "table": "TAB5932",
   "api": "v2"
  },

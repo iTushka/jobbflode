@@ -1,7 +1,91 @@
 {
- "updated": "2026-12-16T00:25:33+00:00",
- "count": 154,
+ "updated": "2026-12-16T07:23:21+00:00",
+ "count": 155,
  "ads": [
+  {
+   "id": "31857165",
+   "title": "Objektspecialist till Utbildningsförvaltningen",
+   "employer": "Stockholms kommun",
+   "employer_url": "http://www.stockholm.se/Arbete/Lediga-jobb-och-praktik/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-16T07:11:01",
+   "deadline": "2027-01-06",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Behiye Arikan, Vision",
+     "description": null,
+     "email": null,
+     "telephone": "08-50840782",
+     "contact_type": null
+    },
+    {
+     "name": "Patrik Sätterberg, Saco",
+     "description": null,
+     "email": null,
+     "telephone": "08-5083362",
+     "contact_type": null
+    },
+    {
+     "name": "Flora Trast",
+     "description": null,
+     "email": "flora.trast@stockholm.se",
+     "telephone": null,
+     "contact_type": "Rekryteringskonsult"
+    },
+    {
+     "name": "Maria Ehrndal",
+     "description": null,
+     "email": "maria.ehrndal@edu.stockholm.se",
+     "telephone": null,
+     "contact_type": "Rekryterande chef"
+    }
+   ],
+   "apply_url": "https://stockholmsstad.varbi.com/se/what:job/jobID:998669/type:job/where:125/apply:1",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31857165",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Stockholm – vår huvudstad med miljoner drömmar, förväntningar och ambitioner. Vi jobbar för alla som lever här idag och i framtiden. Nu söker vi dig som vill tänka stort, nytt och annorlunda med oss – för stockholmarna.\nUtbildningsförvaltningen i Stockholms stad är Sveriges största kommunala förvaltning, med närmare 17 000 medarbetare och cirka 170 kommunala grundskolor och gymnasieskolor.\nVälkommen till oss\nAvdelningen för utveckling och samordning är en av fyra stödavdelningar inom utbildningsförvaltningen i Stockholms stad. Avdelningen stödjer stadens pedagogiska verksamheter inom bland annat digitalisering, portföljstyrning, forskning och utveckling samt statistik, analys och utvärdering.\nEnheten för digitalt administrativt stöd ansvarar för att säkerställa tillgängliga och säkra digitala stöd för verksamheternas administrativa processer. Enheten arbetar med utveckling, verksamhetsnytta, säkerhet och kostnadseffektivitet samt samverkar med berörda enheter och förvaltningar. Det operativa arbetet omfattar bland annat förvaltning, underhåll, användarstöd, test och avtalsuppföljning. Enheten har 16 medarbetare.\nSom objektspecialist bidrar du till viktiga digitala initiativ inom Stockholms stad och säkerställer att våra skolor har tillgång till säkra och effektiva IT-stöd. Vi söker dig kombinerar god verksamhetsförståelse med kompetens inom digital verksamhetsutveckling och fungerar som länken mellan verksamhet, teknik och externa aktörer.\nVi erbjuder dig\nmöjlighet att arbeta för en av Sveriges största arbetsgivare\ntrivsamma lokaler i centrala Stockholm, nära Stadshuset\nett utvecklande och lärorikt arbete med kompetenta kollegor\nsemesterväxling, friskvård och klämdagar\nmöjlighet att växla mellan distans- och kontorsarbete\nläs mer om Stockholms stads förmåner här. \n\nDin roll\nUtbildningsförvaltningens portfölj består av fyra kärnobjekt och ett stödobjekt. Portföljen är organiserad utifrån objektstyrmodellen pm3. För att säkerställa sin verksamhetsnära förvaltning behöver enheten förstärka sin bemanning med en verksamhetsnära objektspecialist (systemförvaltare) inom kärnobjekten Huvudmannaadministration och Skoladministration med ansvar för bland annat stöd för placering, antagning, platsansökan samt ersättningshantering. Inom objekten ansvaras även för grunddata som nyttjas inom hela portföljen för den pedagogiska verksamheten inom Staden.\nDitt uppdrag som objektspecialist innebär bland annat att du\nfungerar som samordnare och expert gentemot skolformerna inom ditt ansvarsområde samt verkställer objektplanens mål inom givna ramar på ett kostnadseffektivt sätt\nansvarar för att objektprodukterna/e-tjänsterna är användbara, tillgängliga och säkra för objektverksamheten\nansvarar för att verksamhetskomponenter är aktuella, relevanta och tillgängliga\nkoordinerar och administrerar verksamhetsbehov i ett tätt samarbete med enhetens it-specialister och objektledare för att genomföra förändringar och utveckling\nföreträder ansvarsområdet och beaktar Stadens pedagogiska verksamheters behov\nstöttar verksamheten i att formulera och beskriva sina behov av tjänster och funktionalitet\nskaffar dig god kännedom om samt efterlever portföljstyrningens struktur och objektförvaltningens processer\nomvärldsbevakar utifrån ett verksamhetsperspektiv. \n\nDin kompetens och erfarenhet\nFör den här tjänsten krävs det att du har\nakademisk utbildning eller motsvarande erfarenhet som vi bedömer relevant för tjänsten\nflerårig aktuell erfarenhet av att ha arbetat som systemförvaltare, objektspecialist, produktägare eller annan erfarenhet som vi bedömer relevant\nerfarenhet av att arbetat i en större organisation med många leverantörer och i en komplex IT-miljö\ngoda kunskaper i officepaket och i andra digitala systemstöd som nyttjas inom en aktiv förvaltning såsom ärendehantering och testverktyg såsom tex ServiceNow och/eller REQ-test\ngoda kunskaper i svenska i tal och skrift.\n\nDet är meriterande om du har\narbetat med projektstyrningsmodeller och/eller förvaltningsmodeller såsom pm3\nerfarenhet av att arbeta med systemstöd för pedagogisk verksamhet såsom barn och elevregister\nerfarenhet av att arbeta enligt ITIL\nerfarenhet av att arbeta informationssäkerhet och med GDPR-frågor.\n\nSom person har du förmågan att se helheten i situationer och tar hänsyn till verksamheten och slutanvändarna. Du är van vid att hantera incidenter, problem, förändringar och kan prioritera både utifrån olika säkerhetsaspekter och användarvänlighet. Du är strukturerad, tar ansvar för dina uppgifter och planerade aktiviteter samt driver ditt arbete i mål. Rollen innebär att du blir en länk mellan representanter för användare och förvaltningens it-specialister. Du har lätt att samarbeta, är lyhörd och en god kommunikatör.\nFör att lyckas och trivas i den här rollen behöver du ha intresse, vilja och förmåga att hjälpa andra och hitta lösningar samtidigt som du behåller fokus på, och håller arbetet inom, objektplanens mål för året.\nVi kommer lägga stor vikt vid personlig lämplighet, engagemang och motivation för tjänsten. \nÖvrigt\nVi rekryterar utan det personliga brevet i denna rekrytering för att stärka fokus på de kompetenser och erfarenheter som efterfrågas för denna roll. Vid bedömningen av din ansökan kommer vi endast att utgå ifrån ditt CV och ett antal frågor du får besvara i samband med att du söker tjänsten. Vi önskar att du svarar konkret och kortfattat på frågorna, och att det finns en tydlig koppling mellan dina svar och ditt CV.\nVi är på ledighet mellan den 18 december-4 januari och kommer kunna svara på eventuella frågor när vi är åter efter ledigheten.\nVarmt välkommen med din ansökan!\nInom Utbildningsförvaltningen tillämpar vi individuell lönesättning reglerat av HÖK och Allmänna Bestämmelser (AB).",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "alla",
+    "sector_label": "samtliga sektorer",
+    "year": "2025",
+    "median": 52500,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44600,
+    "p75": 61100,
+    "p90": 69600,
+    "mean": 53800
+   }
+  },
   {
    "id": "31856987",
    "title": "Gruppledare till beställarenheten funktionsnedsättning",
@@ -498,17 +582,17 @@
    },
    "contacts": [
     {
-     "name": "Shilan Abdulmuhsin, Kommunal",
-     "description": null,
-     "email": "shilan.abdulmuhsin.faidallah@stockholm.se",
-     "telephone": null,
-     "contact_type": null
-    },
-    {
      "name": "Annika Trumstedt",
      "description": null,
      "email": "annika.trumstedt@stockholm.se",
      "telephone": "08-50808032",
+     "contact_type": null
+    },
+    {
+     "name": "Shilan Abdulmuhsin, Kommunal",
+     "description": null,
+     "email": "shilan.abdulmuhsin.faidallah@stockholm.se",
+     "telephone": null,
      "contact_type": null
     }
    ],
@@ -971,17 +1055,17 @@
    },
    "contacts": [
     {
-     "name": "Julia Logård",
-     "description": null,
-     "email": "julia.logard@tiohundra.se",
-     "telephone": "0812326175",
-     "contact_type": null
-    },
-    {
      "name": "Nås via vår växel, tel",
      "description": null,
      "email": null,
      "telephone": "0176-10100",
+     "contact_type": null
+    },
+    {
+     "name": "Julia Logård",
+     "description": null,
+     "email": "julia.logard@tiohundra.se",
+     "telephone": "0812326175",
      "contact_type": null
     }
    ],
@@ -2284,16 +2368,16 @@
    },
    "contacts": [
     {
-     "name": "Fackliga   företrädare",
+     "name": "Rekryterande   chef",
      "description": null,
-     "email": null,
+     "email": "rekrytering@fra.se",
      "telephone": "+46105574600",
      "contact_type": null
     },
     {
-     "name": "Rekryterande   chef",
+     "name": "Fackliga   företrädare",
      "description": null,
-     "email": "rekrytering@fra.se",
+     "email": null,
      "telephone": "+46105574600",
      "contact_type": null
     }
@@ -3116,17 +3200,17 @@
    },
    "contacts": [
     {
-     "name": "Fackliga företrädare kontaktas via växeln",
-     "description": null,
-     "email": null,
-     "telephone": "08-6067000",
-     "contact_type": null
-    },
-    {
      "name": "Anna Sörman",
      "description": null,
      "email": "anna.sorman@haninge.se",
      "telephone": "+4686067012",
+     "contact_type": null
+    },
+    {
+     "name": "Fackliga företrädare kontaktas via växeln",
+     "description": null,
+     "email": null,
+     "telephone": "08-6067000",
      "contact_type": null
     }
    ],
@@ -9154,28 +9238,6 @@
   }
  ],
  "scb_table": {
-  "contents": {
-   "median": "Medianlön",
-   "p10": "10:e percentilen",
-   "p25": "25:e percentilen",
-   "p75": "75:e percentilen",
-   "p90": "90:e percentilen",
-   "mean": "Månadslön"
-  },
-  "all_contents": [
-   "Månadslön",
-   "Medianlön",
-   "10:e percentilen",
-   "25:e percentilen",
-   "75:e percentilen",
-   "90:e percentilen",
-   "Månadslön, 95 procent konfidensintervall",
-   "Medianlön, 95 procent konfidensintervall",
-   "Månadslön, 10:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 25:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 75:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 90:e percentilen, 95 procent konfidensintervall"
-  ],
   "table": "TAB5932",
   "api": "v2"
  },

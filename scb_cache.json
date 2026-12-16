@@ -3588,6 +3588,21 @@
    "p90": 58500,
    "mean": 43000,
    "t": 1797380774.4983332
+  },
+  "v3|4321|privat": {
+   "ssyk": "4321",
+   "occupation": "Arbetsledare inom lager och terminal",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 40700,
+   "source": "SCB TAB5932",
+   "p10": 33200,
+   "p25": 36400,
+   "p75": 45500,
+   "p90": 52300,
+   "mean": 42000,
+   "t": 1797434770.5689943
   }
  },
  "table": {

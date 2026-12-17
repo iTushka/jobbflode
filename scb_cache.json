@@ -3618,6 +3618,21 @@
    "p90": 53800,
    "mean": 43600,
    "t": 1797505197.7989633
+  },
+  "v3|2423|statlig": {
+   "ssyk": "2423",
+   "occupation": "Personal- och HR-specialister",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 46700,
+   "source": "SCB TAB5932",
+   "p10": 39000,
+   "p25": 42500,
+   "p75": 52600,
+   "p90": 58000,
+   "mean": 48000,
+   "t": 1797536727.892912
   }
  },
  "table": {

@@ -3603,6 +3603,21 @@
    "p90": 52300,
    "mean": 42000,
    "t": 1797434770.5689943
+  },
+  "v3|2422|kommunal": {
+   "ssyk": "2422",
+   "occupation": "Planerare och utredare m.fl.",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 42600,
+   "source": "SCB TAB5932",
+   "p10": 34800,
+   "p25": 38200,
+   "p75": 48000,
+   "p90": 53800,
+   "mean": 43600,
+   "t": 1797505197.7989633
   }
  },
  "table": {

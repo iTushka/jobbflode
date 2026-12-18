@@ -3633,6 +3633,36 @@
    "p90": 58000,
    "mean": 48000,
    "t": 1797536727.892912
+  },
+  "v3|3333|statlig": {
+   "ssyk": "3333",
+   "occupation": "Arbetsförmedlare",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 36500,
+   "source": "SCB TAB5932",
+   "p10": 33800,
+   "p25": 35000,
+   "p75": 38600,
+   "p90": 41300,
+   "mean": 37200,
+   "t": 1797590210.6790266
+  },
+  "v3|2432|kommunal": {
+   "ssyk": "2432",
+   "occupation": "Informatörer, kommunikatörer och PR-specialister",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 43800,
+   "source": "SCB TAB5932",
+   "p10": 36500,
+   "p25": 40000,
+   "p75": 48000,
+   "p90": 52500,
+   "mean": 44400,
+   "t": 1797590212.8431392
   }
  },
  "table": {

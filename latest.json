@@ -1,7 +1,84 @@
 {
- "updated": "2026-12-20T10:10:49+00:00",
- "count": 185,
+ "updated": "2026-12-20T19:20:04+00:00",
+ "count": 186,
  "ads": [
+  {
+   "id": "31877295",
+   "title": "Behandlare/Case Manager sökes till Öppenvård vuxen",
+   "employer": "Botkyrka kommun",
+   "employer_url": "http://botkyrka.se/",
+   "municipality": "Botkyrka",
+   "region": "Stockholms län",
+   "published": "2026-12-20T11:13:24",
+   "deadline": "2027-01-07",
+   "driving_license_required": true,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "pok1_ipJ_yzD",
+    "label": "Socialsekreterare",
+    "legacy_ams_taxonomy_id": "2661"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [
+     {
+      "weight": 10,
+      "concept_id": "Fr7W_Yjv_3ik",
+      "label": "Familjebehandlare",
+      "legacy_ams_taxonomy_id": "1795"
+     }
+    ],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Fackliga representanter nås via kommunens växel",
+     "description": null,
+     "email": null,
+     "telephone": "08-53061000",
+     "contact_type": null
+    },
+    {
+     "name": "Greger Blomgren",
+     "description": null,
+     "email": null,
+     "telephone": "0703083692",
+     "contact_type": "Enhetschef"
+    }
+   ],
+   "apply_url": "https://botkyrka.varbi.com/se/what:job/jobID:1004066/type:job/where:125/apply:1",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31877295",
+   "keywords": [
+    "IPS"
+   ],
+   "description": "Vill du ha meningsfulla arbetsuppgifter som gör skillnad i människors liv? Välkommen till kommunen som är långt ifrån lagom!\nSocialförvaltningen ger stöd till Botkyrkaborna och ansvarar för myndighetsutövning, i första hand enligt socialtjänstlagen. Stödet är både för individ och närstående. Socialförvaltningen har ett särskilt ansvar för barn, unga och vuxna i behov av stöd enligt sociallagstiftningen. Vi är ungefär 500 medarbetare som med styrkebaserade arbetssätt ger stöd till Botkyrkaborna på ett jämlikt, rättvist och tryggt sätt.\nLäs mer om socialförvaltningen här: https://www.botkyrka.se/dinbastaarbetsplats\nTjänsten och arbetsuppgifterna\nÖppenvård Vuxen söker en behandlare som vill göra verklig skillnad för vuxna med beroendeproblematik och kriminell livsstil. Hos oss arbetar du nära individen och bidrar till att skapa förutsättningar för ett stabilare och mer självständigt liv.\nSom behandlare/CaseManager erbjuder du stödsamtal, rådgivning och strukturerad behandling som stärker klientens motivation och förmåga till förändring. Du ger stöd, vägleder och lotsar klienten utifrån individuella behov. I rollen ingår också ett uppsökande arbete där du aktivt söker upp personer som inte själva söker hjälp. Genom att möta dem i deras vardag, skapa förtroende och stärka motivationen bidrar du till att fler får tillgång till rätt stöd och chans till förändring.\nDina huvudsakliga arbetsuppgifter är att:\ngenomföra stödjande samtal och hjälpa klienter att skapa en mer fungerande vardag.\narbeta med gruppbaserade insatser, såsom stödgrupp, anhöriggrupp och CRA-grupp.\narbeta med kriminalitetsbehandling genom att stärka prosociala beteenden och förebygga återfall.\ndelta i uppsökande och fältbaserat arbete, bland annat genom Utemåndag, arbete vid stödboenden och öppenvårdsbuss.\nbemanna träffpunkter i olika centrum i kommunen och möta personer som ännu inte nått traditionell behandling. \n\nSom behandlare på Öppenvård Vuxen arbetar du på uppdrag av Utredning Vuxen, där uppdragen registreras i verksamhetssystemet Lifecare. Du möter även personer som kontaktar beroenderådgivningstelefonen och erbjuder dem rådgivning samt kortare samtalsstöd på vår serviceyta. I din roll ingår också samarbete med IPS (Individual Placement and Support), där du bidrar till att stötta personer med psykisk funktionsnedsättning eller beroendeproblematik på vägen tillbaka till arbete eller studier.\nUnder 2026 får vi en egen öppenvårdsbuss som gör det möjligt att möta Botkyrkas invånare direkt där de befinner sig. Genom det uppsökande arbetet erbjuder du stöd på plats, sänker trösklarna till behandling och samverkar med kollegor och externa aktörer för att säkerställa att varje individ får rätt stöd.\nVi erbjuder dig\nPå Öppenvård Vuxen arbetar totalt 19 medarbetare, varav nio är behandlare, sju arbetsmarknadskonsulenter, två arbetsledare och en enhetschef. Vi är ett engagerat team med bred erfarenhet inom behandling, motivationsinsatser och kriminalitetsarbete, där vi tillsammans skapar individuellt anpassat stöd som gör verklig skillnad för våra klienter.\nEnheten präglas av samarbete, prestigelöshet och en kultur där vi stöttar och tar hand om varandra. Som ny medarbetare får du en tydlig introduktionsplan utifrån dina behov och stöd av både arbetsledare och erfarna kollegor.\nDu erbjuds kontinuerlig handledning, både extern och kollegial, för att skapa trygghet i din roll och ge dig möjlighet att utvecklas i ditt arbete. Vi lägger stor vikt vid trivsel och en hållbar arbetsmiljö. Genom gemensamma aktiviteter och trivseldagar stärker vi gemenskapen i teamet. I samråd med chef finns även möjlighet till distansarbete en dag i veckan.\nDu som söker till oss\nDu har en socionomexamen, är beteendevetare eller har annan utbildning som arbetsgivaren bedömer som likvärdig, exempelvis en utbildning till socialpedagog. Du har erfarenhet av att arbeta med personer med skadligt bruk och psykisk ohälsa.\nVi ser det som meriterande om du har:\nErfarenhet av behandlingsarbete med personer med beroendeproblematik och psykisk ohälsa.\n• Erfarenhet av arbete med personer med kriminell livsstil.\n• Erfarenhet av att arbeta utifrån behandlingsmetoder som 12-stegsprogrammet eller CRA.\n• Erfarenhet av att leda gruppbehandlingar.\n• Erfarenhet av spelberoendebehandling.\n• B-körkort.\nSom behandlare inom Öppenvård Vuxen arbetar du nära människor i förändring och behöver kunna växla mellan att stötta, motivera och utmana. Rollen kräver att du samarbetar nära med kollegor, socialsekreterare och andra aktörer för att skapa ett samlat stöd och samordna insatserna. Du möter personer som inte alltid är redo för traditionell behandling, vilket ställer krav på flexibilitet och förmåga att anpassa arbetssättet efter varje individs situation.\nMed din relationsskapande förmåga bygger du tillit och stärker individens motivation till förändring. Samtidigt har du ett strukturerat och lösningsorienterat arbetssätt som gör att du planerar, följer upp och anpassar insatser på ett tydligt och målinriktat sätt. Genom att kombinera engagemang med professionalitet bidrar du till att varje individ får rätt stöd i rätt tid och förutsättningar för en hållbar förändring.\nVälkommen med din ansökan!",
+   "scb_salary": {
+    "ssyk": "2661",
+    "occupation": "Socialsekreterare",
+    "sector": "kommunal",
+    "sector_label": "kommunal sektor",
+    "year": "2025",
+    "median": 41200,
+    "source": "SCB TAB5932",
+    "p10": 35500,
+    "p25": 38000,
+    "p75": 44700,
+    "p90": 48000,
+    "mean": 41600
+   }
+  },
   {
    "id": "31877244",
    "title": "Kvalitets- och systemsamordnare på Nämndemansgården",

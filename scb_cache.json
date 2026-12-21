@@ -3693,6 +3693,19 @@
    "p90": 80000,
    "mean": 58100,
    "t": 1797623175.3742065
+  },
+  "v3|3449|kommunal": {
+   "ssyk": "3449",
+   "occupation": "Övriga utbildare och instruktörer",
+   "sector": "alla",
+   "sector_label": "samtliga sektorer",
+   "year": "2025",
+   "median": 40300,
+   "source": "SCB TAB5932",
+   "p25": 34000,
+   "p75": 47700,
+   "mean": 40600,
+   "t": 1797854008.1112747
   }
  },
  "table": {

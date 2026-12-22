@@ -3781,6 +3781,36 @@
    "p90": 81800,
    "mean": 53600,
    "t": 1797892756.5500822
+  },
+  "v3|2313|kommunal": {
+   "ssyk": "2313",
+   "occupation": "Forskarassistenter m.fl.",
+   "sector": "alla",
+   "sector_label": "samtliga sektorer",
+   "year": "2025",
+   "median": 43600,
+   "source": "SCB TAB5932",
+   "p10": 37300,
+   "p25": 40000,
+   "p75": 47100,
+   "p90": 52400,
+   "mean": 44000,
+   "t": 1797939678.8817246
+  },
+  "v3|1230|kommunal": {
+   "ssyk": "1230",
+   "occupation": "Förvaltnings- och planeringschefer",
+   "sector": "kommunal",
+   "sector_label": "kommunal sektor",
+   "year": "2025",
+   "median": 86800,
+   "source": "SCB TAB5932",
+   "p10": 72600,
+   "p25": 79800,
+   "p75": 97000,
+   "p90": 110000,
+   "mean": 89300,
+   "t": 1797939681.2801566
   }
  },
  "table": {

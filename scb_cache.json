@@ -3811,6 +3811,21 @@
    "p90": 110000,
    "mean": 89300,
    "t": 1797939681.2801566
+  },
+  "v3|2141|privat": {
+   "ssyk": "2141",
+   "occupation": "Civilingenjörsyrken inom logistik och produktionsplanering",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 49300,
+   "source": "SCB TAB5932",
+   "p10": 38100,
+   "p25": 42400,
+   "p75": 59300,
+   "p90": 69500,
+   "mean": 52200,
+   "t": 1797972749.888835
   }
  },
  "table": {

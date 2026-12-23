@@ -3826,6 +3826,51 @@
    "p90": 69500,
    "mean": 52200,
    "t": 1797972749.888835
+  },
+  "v3|5112|privat": {
+   "ssyk": "5112",
+   "occupation": "Tågvärdar och ombordansvariga m.fl.",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 36500,
+   "source": "SCB TAB5932",
+   "p10": 31800,
+   "p25": 33800,
+   "p75": 39200,
+   "p90": 41600,
+   "mean": 36500,
+   "t": 1798025522.6756198
+  },
+  "v3|3331|privat": {
+   "ssyk": "3331",
+   "occupation": "Speditörer och transportmäklare",
+   "sector": "privat",
+   "sector_label": "privat sektor",
+   "year": "2025",
+   "median": 38600,
+   "source": "SCB TAB5932",
+   "p10": 32400,
+   "p25": 35000,
+   "p75": 43400,
+   "p90": 50000,
+   "mean": 40100,
+   "t": 1798025525.0980392
+  },
+  "v3|2432|statlig": {
+   "ssyk": "2432",
+   "occupation": "Informatörer, kommunikatörer och PR-specialister",
+   "sector": "statlig",
+   "sector_label": "statlig sektor",
+   "year": "2025",
+   "median": 47000,
+   "source": "SCB TAB5932",
+   "p10": 40500,
+   "p25": 43200,
+   "p75": 51300,
+   "p90": 56000,
+   "mean": 47700,
+   "t": 1798025527.4411964
   }
  },
  "table": {

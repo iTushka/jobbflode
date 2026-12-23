@@ -1,7 +1,1330 @@
 {
- "updated": "2026-12-22T20:51:47+00:00",
- "count": 245,
+ "updated": "2026-12-23T11:31:24+00:00",
+ "count": 262,
  "ads": [
+  {
+   "id": "31897556",
+   "title": "Allakando läxhjälp Stockholm, privatlärare, Naturvetenskap",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T12:04:45",
+   "deadline": "2027-01-06",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31897556",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31897466",
+   "title": "SAP Specialist  Business Support & Process Development ABB Motion",
+   "employer": "ABB AB",
+   "employer_url": "https://www.abb.com/global/en",
+   "municipality": "Västerås",
+   "region": "Västmanlands län",
+   "published": "2026-12-23T11:56:15",
+   "deadline": "2027-01-17",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://careers.abb/sweden/se/job/JR00051738/SAP-Specialist-Business-Support-Process-Development-ABB-Motion",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31897466",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "På ABB hjälper vi industrier att bli mer resurseffektiva och renare – och varje person här bidrar till resultaten. Du kommer att få möjlighet att leda, få stöd att växa och kunna vara stolt över den påverkan vi skapar tillsammans. Gå med oss och hjälp till att driva det som driver världen.\nDenna position rapporterar till:\nHSE Manager\n__\nWould you like to work at the intersection of business processes, systems and business development? We are now looking for an SAP Specialist to join our Process & order management team within ABB Motion Service Sweden.\nIn this role, you will play an important part in ensuring efficient processes, high data quality and reliable system support for our operations. You will work alongside a colleague to support the business with system-related improvements and SAP development. In the future we are about to transform our SAP to S/4HANA with standardization and possibilities to do a big difference.\nYou will be a key partner to users, process owners and global SAP specialists, contributing to the development and improvement of our processes within sales, service, purchasing and order management. This role is well suited to someone who enjoys combining system expertise, analytical skills and business development to create efficient and sustainable solutions.\nYour role and responsibilities\nIn this role, you will work closely with the business, focusing on SAP and its integration with our business processes. You will provide specialist support, drive improvement initiatives and help the organization resolve complex system- and data-related issues.\nAct as an SAP specialist and provide support to the business, primarily within the SD, MM, PP, CS and FICO modules.\nEnsure high quality in master data, business data and system processes while driving continuous improvements.\nManage and develop system support within OMS, including integrations, price lists, customer data and user administration.\nAct as a superuser for systems such as Business Online (BOL), ABB Shop and SAP Ariba SCC.\nPerform troubleshooting, business analysis and reporting, including Intrastat and other regulatory requirements.\nCollaborate with global SAP teams to translate business needs into clear requirements and effective solutions.\n\nThe position is based in our office in Kista, Västerås (Ottar) or one of our service workshops in Göteborg, Norrköping, Storvik or Luleå. You will work closely with several functions, including strategic and operational purchasing, engineering and other departments.\nYour background\nWe are looking for someone who combines strong system knowledge and business understanding with analytical problem-solving skills.\nExperience with SAP and a good understanding of business processes within areas such as sales, purchasing, service or production. Experience with SAP Ariba SCC, Business Online (BOL), OMS, ABB Shop or similar business-critical systems.\nExperience in business-oriented system management, support or process development.\nAdvanced Excel skills, with the ability to analyze, structure and present data effectively.\nGood understanding of master data, system integrations and information flows between different business systems.\nStrong analytical and problem-solving skills, combined with a structured approach and the ability to identify root causes and drive issues through to resolution.\nKnowledge of Power BI, EDI processes or system integration environments is considered an advantage.\nGood communication skills in Swedish and English, both written and spoken. Fluency in Swedish is required for this position.\n\nAt ABB Motion Service, you will have the opportunity to work in a specialist role closely connected to the business, combining system expertise with a strong understanding of business operations. You will be part of a team focused on developing, improving and digitalizing our processes while collaborating with both local and global stakeholders.\nAdditional information\nRecruiting Manager Lars Lithner, +46 72 506 26 43, will be happy to answer any questions regarding the position. Union representatives - Sveriges Ingenjörer: Håkan Sjöberg, +46 703 96 00 02; Ledarna: Mats Wahlund, +46 767 69 80 80; Unionen: Katja Saari, +46 730 77 05 02; IF Metall: Mathias Johansson, +46 722 15 84 12.  All other questions can be directed to Talent Partner: Robert Norén, 072-461 92 05. For any other questions, please contact Talent Partner Robert Norén, +46 72 461 92 05.\nThe application deadline is January 17. We review applications on an ongoing basis, and the position may be filled before the application deadline. \nWe kindly decline direct contact with staffing and recruitment agencies, as well as providers of additional job advertisements. We look forward to receiving your application in PDF format. \nPlease note that the recruitment process at ABB Sweden includes a reference check, a drug test and, for certain positions, an extended background check. Be part of something bigger. Here, we drive progress, take initiative and move the world forward together. Run what runs the world.\nFör att bygga en renare och smartare framtid krävs alla sorters människor: de nyfikna, de modiga och de kreativa. Därför välkomnar vi människor med alla bakgrunder och erfarenheter.\nÄr du redo att göra skillnad?\nAnsök idag eller besök https://www.abb.com för att lära dig mer om hur våra lösningar påverkar hela världen.",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31897435",
+   "title": "Gästvärd med Team Leader-ansvar på Arlanda",
+   "employer": "Vy Buss AB",
+   "employer_url": null,
+   "municipality": "Sigtuna",
+   "region": "Stockholms län",
+   "published": "2026-12-23T11:52:01",
+   "deadline": "2027-01-22",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "s78G_Zp2_dkq",
+    "label": "Tågvärdar och ombordansvariga m.fl.",
+    "legacy_ams_taxonomy_id": "5112"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://23151000.webcruiter.no/Main/Recruit/Public/5224035434?language=sv&utm_medium=talentech_publishing&utm_source=jobtip",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31897435",
+   "keywords": [
+    "teamledare daglig verksamhet"
+   ],
+   "description": "Vill du kombinera ledarskap med operativt arbete i en miljö där kundglädje och samspel står i centrum?\nPå Vy tror vi att den bästa kundupplevelsen skapas av engagerade medarbetare som tar ansvar och samarbetar för att nå gemensamma mål. Nu söker vi en Team Leader till Arlanda flygplats som vill kombinera ledarskap med operativt arbete och vara med och skapa resor som våra gäster minns av rätt anledning. Som Team Leader arbetar du huvudsakligen som gästvärd, vilket innebär att du möter våra gäster dagligen och har en naturlig närhet till både kunder och medarbetare. Du har personalansvar för våra gästvärdar på Arlanda och ansvarar för att leda, stötta och utveckla teamet i det dagliga arbetet. Genom att vara närvarande i verksamheten skapar du goda förutsättningar för dina medarbetare att lyckas och bidrar till en kultur där vi samarbetar och utvecklas\n \nArbetsuppgifter\nOm rollen:\nSom gästvärd är du en viktig del av våra gästers resa. Du välkomnar gäster, hjälper till med väskor, svarar på frågor och säkerställer att våra bussar avgår enligt tidtabell. Du arbetar aktivt för att skapa en trygg, smidig och positiv upplevelse för varje gäst. Vid behov bemannar du även marknadsytor och arbetar med merförsäljning. I rollen som Team Leader ansvarar för att coacha, stötta och utveckla ditt team av gästvärdar. Du skapar förutsättningar för att medarbetarna ska lyckas, följer upp verksamhetens mål och arbetar tillsammans med teamet för att ständigt förbättra kundupplevelsen. Hos oss kommer de bästa idéerna inte alltid uppifrån. Vi vill att du uppmuntrar initiativ, tar tillvara på förbättringsförslag från teamet och driver utvecklingen framåt tillsammans med medarbetare, kollegor och ledning.\nNågra av dina arbetsuppgifter: \nArbeta operativt som gästvärd på Arlanda.\nPlanera och prioritera arbetsuppgifter samt schema för teamet.\nLeda, coacha och motivera medarbetare i det dagliga arbetet.\nIntroducera och handleda nya medarbetare.\nFölja upp resultat och rapportera till ledningen.\nIdentifiera utvecklingsmöjligheter och driva förbättringsinitiativ.\nSäkerställa att rutiner, riktlinjer och arbetssätt följs.\nSkapa förutsättningar för hög kundnöjdhet och god försäljning.\nSamla in och omsätta förbättringsidéer från teamet.\nSamarbeta med andra funktioner inom Vy för att utveckla verksamheten.\nBeställa uniformer till gästvärdarna.\n\nKvalifikationer (rubrik)\nVi söker dig som har:\nTidigare erfarenhet av ledarskap, gärna med personalansvar.\nErfarenhet av att leda eller driva förbättringsarbete.\nGod kommunikativ förmåga i tal och skrift på svenska och engelska.\nGrundläggande IT-kunskaper och god vana av Office-programmen.\nErfarenhet från service-, försäljnings- eller kundorienterad verksamhet är meriterande.\n\n \nFör att trivas hos oss tror vi att du:\nSätter gästen i centrum och drivs av att skapa kundglädje.\nÄr en närvarande och inspirerande ledare som får människor att växa.\nTar ansvar för både resultat och arbetsmiljö.\nTrivs i en verksamhet där tempot stundtals är högt.\nSer förändringar som möjligheter och gillar att testa nya arbetssätt.\nUppmuntrar samarbete och bygger goda relationer med människor omkring dig.\nÄr lösningsorienterad och ser möjligheter där andra ser hinder.\nTror på att de bästa resultaten skapas tillsammans.\n\n \nDet här får du av oss:\nHos Vy blir du en del av en arbetsplats där kundglädje, ansvar och samspel står i centrum. Vi är ett stort företag med korta beslutsvägar, stark gemenskap och ett nära samarbete. Vi erbjuder bland annat:\nEn varierad roll där du kombinerar ledarskap med operativt arbete.\nMöjlighet att påverka och utveckla både verksamheten och arbetssätt.\nEn arbetsplats där dina idéer och initiativ uppskattas och uppmuntras.\nMöjlighet att utvecklas som ledare genom utbildningar, ledarträffar och coachning.\nEn tillsvidareanställning med inledande provanställning.\nAnställningsvillkor enligt Tjänstemannaavtalet för transportbranschen.\n\nBra att veta:\n \nDin arbetsplats blir vår depå på Arlanda, där du rapporterar till kundservicechefen. Arbetstiderna varierar och tjänstgöring på kvällar och helger förekommer. Säkerheten är viktig för oss och därför genomförs drogtest via företagshälsovården inför anställning, liksom slumpvisa alkohol- och drogtester under anställningstiden.\nLåter det som din nästa hållplats? Då vill vi gärna höra från dig!\nVill du arbeta nära både människor och verksamhet, skapa kundupplevelser i världsklass och leda ett team där samarbete, engagemang och utveckling står i fokus? Då kan det här vara rätt möjlighet för dig! Vi arbetar med löpande urval och tjänsten kan därför tillsättas innan sista ansökningsdag. Vänta inte med att skicka in din ansökan. Vi ser fram emot att lära känna dig! Sista ansökningsdag är 2027-01-31.\nKontaktinformation\nMalin Röste, Kundservicechef, malin.roste@vy.se \nArbetsplats\n \n190 45 Stockholm-Arlanda \nViktig information:\nArbetsgivare: Vy Buss AB \n \nRef.nr: 5224035434 \nTjänstens omfattning: 100% \nTillsvidareanställning \nSista ansökningsdag: 2027-01-31",
+   "scb_salary": {
+    "ssyk": "5112",
+    "occupation": "Tågvärdar och ombordansvariga m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 36500,
+    "source": "SCB TAB5932",
+    "p10": 31800,
+    "p25": 33800,
+    "p75": 39200,
+    "p90": 41600,
+    "mean": 36500
+   }
+  },
+  {
+   "id": "31897403",
+   "title": "Unit4 ERP-konsult – kommun, Stockholm",
+   "employer": "Lynqa AB",
+   "employer_url": "https://jobs.lynqa.se",
+   "municipality": "Solna",
+   "region": "Stockholms län",
+   "published": "2026-12-23T11:50:04",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://jobs.lynqa.se/jobs/8937540-unit4-erp-konsult-kommun-stockholm/applications/new?promotion=2360918-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31897403",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Vi söker en konsult som kan stötta redovisningsenheten på en kommun i Stockholmsområdet i deras miljö i Unit4 ERP, som komplement till leverantörens eget konsultstöd. Det gäller främst integrationer, men kommunens uppsättning och rutiner kan också behöva ses över. Uppdraget är några timmar i månaden och går att ha vid sidan av annat.\nSnabbfaktaStart: januari 2027, när avtalet är klart\nOmfattning: löpande, upp till 10 timmar i månaden\nPlats: Stockholm. Kommunen har inte angett hur mycket som kan göras på distans\nUppdragslängd: till december 2027, med option på förlängning 1 + 1 år\nUpplägg: Anställning hos Lynqa under uppdraget, eller underkonsult med eget bolag\nSista ansökningsdag: 12 januari 2027\nAnbudet lämnas in: 15 januari 2027\nVad du ska göraStötta med integrationer mellan Unit4 ERP och försystem som Proceedo, Edlevo, Rbok, Castor och Combine\nHantera frågor, problem och förändringar i de integrationer som kommunens underleverantör har mappat\nSe över kommunens uppsättning och rutiner i systemet\nStötta kommunens systemförvaltare i uppsättning och arbetssätt\nKrav\nKraven är återgivna som kommunen har skrivit dem, men utan kommunens namn.\nAnbudslämnare ska bilägga CV för offererad konsult.\nInneha minst fem (5) års yrkeserfarenhet inom aktuellt område, inom den senaste 7-årsperioden.\nRelevant högskole-/universitetsutbildning, alternativt gymnasieutbildning\nBehärska svenska språket mycket bra i tal och skrift.\nMycket god kompetens och erfarenhet från Unit4 ERP.\nSka ha haft direkt dialog och kontakt med uppdragsgivare gällande kommuners uppsättning i systemet Unit4 ERP.\nSka ha arbetat med kommuners uppsättning i systemet det närmsta året (2026).\nSka kunna integrationer mycket väl.\nTillgänglighet: Direkt efter tilldelning och signering av kontrakt.\nAnbudsgivare ska offerera en konsult som är van vid kommun mallen och hur kommuner jobbar i systemet.\nEn konsult som har kan integrationer till och från försystem som Proceedo, Edlevo, Rbok, Castor och Combine.\nKommunen har även en underleverantör på IT sidan som \"mappat\" en del av integrationerna därför ska konsulten även kunna hantera sådana frågor om problem eller förändringar uppstår där.\nLeverans ska ske på svenska.\nKonsulten kommer att hantera personuppgifter i sitt uppdrag därför kommer ett sekretessavtal signeras av konsulten innan uppdrag påbörjas.\nReferensuppdragMinst ett (1) referensuppdrag. Det behöver inte vara slutfört.\nReferensuppdraget ska vara kopplat till ditt CV och till rollen som efterfrågas.\nReferensuppdragen ska ha omfattat systemsstöd för kommunens systemförvaltare för uppsättning och arbetssätt i systemet Unit4 ERP.\nEtt slutfört uppdrag ska ha avslutats inom tre år före den 15 januari 2027, vara utfört fackmannamässigt och enligt avtalade villkor.\nUppdraget ska vara utfört åt en extern beställare, och referenspersonen får inte vara i jävsförhållande med anbudsgivaren.\nMeriterandeMinst 10 års erfarenhet av systemet.\nArbetat med flertalet kommuner senaste året och van med den typ av uppsättning, förståelse och erfarenhet av skillnaderna mellan kommun och den privata sektorn.\nMycket goda kunskaper inom systemadministration, kundreskontra, leverantörsreskontra och integrationer för att stötta i arbetssätt, tabeller och uppsättningar.\nVana och erfarenhet av att stötta, hjälpa och guida systemförvaltare i sitt arbete.\nTidrapportering\nTid rapporteras varje månad med specifikation och stäms av med kommunen innan fakturering.\nAnsökan\nAnsök via annonsen med ett CV som visar roll, organisation och period för varje uppdrag. Urvalet sker löpande och rollen kan tillsättas innan sista ansökningsdag. Frågor besvaras av Armin Tankovic, armin@lynqa.se.",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31897191",
+   "title": "Commercial & Project Coordinator inom Digital & IT",
+   "employer": "Eccera Professionals AB",
+   "employer_url": "https://www.eccera.com/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T11:25:38",
+   "deadline": "2027-01-22",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "UXKZ_3zZ_ipB",
+    "label": "Systemanalytiker och IT-arkitekter m.fl.",
+    "legacy_ams_taxonomy_id": "2511"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Cecilia Jorman",
+     "description": null,
+     "email": "cecilia.jorman@eccera.com",
+     "telephone": "+46734159375",
+     "contact_type": "Talent Acquisition Specialist"
+    }
+   ],
+   "apply_url": "https://apply.recman.page/job_post.php?id=496994&apply_only&sub_id=1227&path=ams",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31897191",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Vi är specialister på bemanning och konsulttjänster inom IT och teknik – från lovande talanger och konsulter med bred kompetens till erfarna specialister med djup expertis.\nFör dig som kandidat innebär vi en trygg partner som erbjuder spännande uppdrag, personlig utveckling och nära kontakt med våra rådgivare. Vi ser till att du får rätt uppdrag för din kompetens och dina ambitioner – alltid med människan i centrum.\nFör våra kunder betyder det att vi är en pålitlig leverantör som snabbt kan matcha rätt kompetens med rätt behov. Utöver vår egen starka konsultorganisation har vi även ett utökat partnernätverk, vilket gör att vi kan erbjuda ännu större flexibilitet och bredd i leveransen.\nSamarbete och kvalitet präglar allt vi gör, och våra kärnvärden sammanfattas i vårt löfte: Empowering the Nordics through people.\nEccera har 300 anställda och kontor i Stockholm, Göteborg, Malmö och Linköping. Vi är medlem i Almega Kompetensföretagen och följer deras tecknade kollektivavtal med Unionen.\nVill du arbeta i gränslandet mellan affärsutveckling, digitalisering och IT? Har du erfarenhet av att utveckla kommersiella erbjudanden, driva projekt och skapa affärsvärde genom digitala tjänster? I så fall, se hit!\nVi söker nu en Commercial & Project Coordinator inom Digital & IT till ett spännande uppdrag hos en av våra kunder. I rollen får du en central funktion i att utveckla och samordna kommersiella initiativ inom Digital & IT. Du arbetar med att identifiera affärsmöjligheter, utveckla digitala produkter och tjänster samt koordinera projekt som bidrar till ökad lönsamhet och verksamhetsnytta.\nDu fungerar som en viktig länk mellan affär, verksamhet, IT och externa partners. Rollen kombinerar affärsutveckling med operativ projektkoordinering, ekonomisk uppföljning och ett nära samarbete med olika intressenter.\nSom konsult på Eccera får du en trygg anställning och samlar på dig värdefull arbetslivserfarenhet på uppdrag hos våra kunder. Din konsultchef stöttar dig i din utveckling där du hela tiden fyller på med nya erfarenheter och kunskaper. En utmärkt möjlighet att göra karriär.\nDitt uppdrag\nDu kommer bland annat att:\nIdentifiera affärsmöjligheter och utveckla kommersiella erbjudanden inom digitala produkter och IT-tjänster\nUtveckla och förvalta produkt- och tjänstekataloger med tydliga erbjudanden, priser och tjänstenivåer\nArbeta med prissättning, affärscase och uppföljning av intäkter och lönsamhet\nStötta försäljning och affärsutveckling genom kundmöten, offerter, presentationer och partnerdialoger\nKoordinera och driva utvecklingsinitiativ och tilldelade projekt från planering till leverans\nSamordna interna utvecklingsforum, ta fram beslutsunderlag och följa upp aktiviteter\nArbeta med budgetunderlag, ekonomisk uppföljning och leverantörsavtal\nSäkerställa ett nära samarbete mellan verksamheten, Digital & IT och externa partners\nFölja upp och synliggöra resultat kopplade till intäkter, effektivitet och kundvärde\n\nVi söker dig som har:\nErfarenhet av affärsutveckling och försäljning av digitala produkter eller IT-relaterade tjänster\nErfarenhet av projektledning eller projektkoordinering inom IT, digitalisering eller verksamhetsutveckling\nGod förståelse för digitala tjänster, IT-miljöer och kommersiella processer\nErfarenhet av att identifiera kundbehov och omsätta dem till konkreta erbjudanden och affärsmöjligheter\nVana att arbeta med flera intressenter och samordna parallella initiativ\nErfarenhet av ekonomisk uppföljning, affärscase eller budgetarbete\nGod kommunikativ förmåga och vana att samarbeta med både affärssidan och tekniska funktioner\n\nMeriterande erfarenheter\nErfarenhet av produkt- och tjänsteutveckling inom Digital & IT\nArbetat med prissättning, intäktsmodeller eller kommersiella tjänstekataloger\nErfarenhet av digitala kundresor och konverteringsdrivande initiativ\nArbetat med leverantörsstyrning, partnerrelationer eller avtalshantering\nErfarenhet av att utveckla och paketera digitala tjänster för försäljning\n\nVem är du?\nFör att trivas i rollen tror vi att du är en affärsorienterad och strukturerad person som tycker om att kombinera kommersiellt arbete med operativ koordinering.\nDu är självgående, initiativtagande och har lätt för att skapa goda relationer med både kunder, kollegor och externa samarbetspartners. Du trivs i en roll där du får ta ansvar, driva aktiviteter framåt och hantera flera parallella arbetsuppgifter.\nVi tror också att du är lösningsorienterad, kommunikativ och har en god förmåga att se hur digitala lösningar kan skapa konkret affärsnytta.\nVad vi erbjuder\nPå Eccera får du de verktyg du behöver för att nå dina mål. Vi erbjuder alla våra konsulter kvalificerade utbildningar och certifieringar inom den senaste tekniken. Vi sätter stort värde på att våra medarbetare hela tiden ska fortsätta att utvecklas. Därför erbjuder vi dig möjligheten att lägga upp en individuell utbildningsplan, där vi bekostar såväl studiematerial som själva certifieringarna. Under din utveckling kommer vi matcha din kompetens mot rätt uppdrag i takt med att du avancerar.",
+   "scb_salary": {
+    "ssyk": "2511",
+    "occupation": "Systemanalytiker och IT-arkitekter m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 60000,
+    "source": "SCB TAB5932",
+    "p10": 43800,
+    "p25": 52500,
+    "p75": 70900,
+    "p90": 81300,
+    "mean": 62300
+   }
+  },
+  {
+   "id": "31897185",
+   "title": "Business Consultant inom Customer Engagement",
+   "employer": "Columbus Sweden AB",
+   "employer_url": "https://career.columbusglobal.com",
+   "municipality": "Göteborg",
+   "region": "Västra Götalands län",
+   "published": "2026-12-23T11:25:16",
+   "deadline": "2027-06-21",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast och rörlig lön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "UXKZ_3zZ_ipB",
+    "label": "Systemanalytiker och IT-arkitekter m.fl.",
+    "legacy_ams_taxonomy_id": "2511"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://career.columbusglobal.com/jobs/8932905-business-consultant-inom-customer-engagement/applications/new?promotion=2360839-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31897185",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Ser du möjligheterna bakom tekniken? Tycker du att det är minst lika intressant att förstå varför en verksamhet behöver förändras som att hitta lösningen på hur det ska göras? Toppen, läs vidare då. \nOm rollen\nSom Business Consultant inom Customer Engagement hjälper du våra kunder att utveckla sin marknadsföring, försäljning och sina kundrelationer. Du arbetar nära verksamheten, från ledning till slutanvändare, för att förstå kundens affärsmål, utmaningar och behov.\nTillsammans med kunden identifierar du möjligheter och utvecklar strategier, processer och lösningar som skapar verkligt affärsvärde. Våra kunder finns inom både B2B och B2C, och du hjälper dem att utveckla hela sin kundaffär, från marknadsföring och försäljning till långsiktiga kundrelationer.\nDin styrka ligger i att förstå affären och omsätta den förståelsen till konkreta förbättringar. Samtidigt vill du vara med och förverkliga idéerna genom praktiskt arbete i CRM- och Marketing Automation-plattformar.\nVad kommer du att arbeta med?\nI rollen kombinerar du strategisk rådgivning, verksamhetsutveckling och praktiskt arbete med CRM och Marketing Automation.\nDu kommer bland annat att:\n\nUtveckla kundernas affär och arbetssätt. Förstå verksamhetens utmaningar, leda workshops och utveckla strategier och processer inom marknadsföring, försäljning och Customer Engagement.\n\n\nUtveckla kundresor och kundrelationer. Hjälpa B2B- och B2C-organisationer att förbättra hur de attraherar, konverterar, utvecklar och behåller kunder genom hela kundlivscykeln.\n\n\nSkapa mer datadriven marknadsföring och försäljning. Arbeta med kundinsikter, segmentering, lead management, Marketing Automation, kampanjer och säljprocesser.\n\n\nOmsätta affärsbehov till fungerande lösningar. Kombinera rådgivning med praktiskt arbete där du konfigurerar och vidareutvecklar lösningar inom Microsoft Dynamics 365 Customer Insights och Sales.\n\n\nUtforska möjligheterna med AI. Hjälpa kunder att identifiera hur AI och automation kan förbättra processer, skapa bättre beslutsunderlag och utveckla kundupplevelsen.\n\n\nSkapa förändring som håller över tid. Stötta användare, utveckla arbetssätt och följa upp resultat så att investeringarna i CRM och Marketing Automation ger verklig affärsnytta.\n\n\nUtveckla kundrelationer och nya affärsmöjligheter. Vara en rådgivande partner som ser möjligheter att utveckla både kundens verksamhet och samarbetet med Columbus.\n\n\nDu får också möjlighet att bidra till utvecklingen av vårt eget Customer Engagement-erbjudande, inklusive hur vi använder AI för att förbättra våra arbetssätt och leveranser.\nVem är du?\nVi tror att du är en affärsorienterad och nyfiken person som vill förstå hur företag fungerar och hur de kan utveckla sin marknadsföring, försäljning och sina kundrelationer. Du ser samspelet mellan människor, processer och teknik och trivs med att kombinera strategisk rådgivning med praktiskt arbete.\nKanske arbetar du idag som CRM Manager, Marketing Automation Manager, Marketing Operations Specialist eller CRM-konsult. Det viktiga är inte din titel, utan din erfarenhet och förmåga att omsätta affärsbehov till konkreta förbättringar.\nVi söker dig som har:\n\nStrategisk affärsförståelse och rådgivande förmåga inom marknadsföring, försäljning och kundrelationer.\n\n\nPraktisk erfarenhet av CRM och/eller Marketing Automation, inklusive konfigurering och vidareutveckling av lösningar.\n\n\nFörmåga att omsätta affärsbehov till fungerande lösningar, från behovsanalys och workshops till implementation och förändrade arbetssätt.\n\n\nFlytande svenska och engelska, både i tal och skrift.\n\n\nDet är meriterande om du har erfarenhet av plattformar som Dynamics 365, Salesforce, HubSpot eller Adobe, samt kompetens inom Marketing Operations, CRM-strategi, förändringsledning eller Power Platform.\nVarför Columbus?\nHos oss får du möjlighet att arbeta i gränslandet mellan affärsutveckling, kundupplevelse och modern Microsoft-teknik. Men framför allt får du vara med och påverka.\nVi vill stärka vårt Customer Engagement-erbjudande och utveckla hur vi hjälper våra kunder genom hela deras utvecklingsresa, från strategi och implementation till optimering och långsiktig affärsutveckling. Här finns möjlighet att bidra med din erfarenhet, utveckla nya idéer och vara med och forma hur vi arbetar med Customer Engagement framåt.\nDu får samtidigt möjlighet att utvecklas inom strategisk affärsrådgivning, Microsoft Dynamics 365 och AI. Vi ser AI som en naturlig del av framtidens Customer Engagement och vill utforska hur tekniken kan utveckla marknadsföring, försäljning och kundrelationer för att skapa verklig affärsnytta.\nHos oss blir du en del av ett team som kombinerar teknisk kompetens med stark affärsförståelse och ett gemensamt fokus på kundernas utveckling.\nPraktisk information och nästa steg\nRollen är en tillsvidareanställning med placering i Stockholm, Göteborg eller Malmö.\nVi arbetar hybrid, med flexibilitet utifrån kunduppdrag och verksamhetens behov. Våra kunder finns på olika platser i Sverige, vilket innebär att resor kan förekomma. Vi vill gärna att du börjar så snart som möjligt, men vi tar självklart hänsyn till din uppsägningstid.\nI vår rekryteringsprocess får du möjlighet att träffa både Talent Acquisition, en person från teamet och en rekryterande chef. Processen omfattar även logik- och personlighetstester.\nVill du se mer av oss?\nGenom att följa oss på våra sociala medier får du en inblick i hur det är att jobba på Columbus.\nPå Instagram får du se vad som händer hos oss runt om i alla länder där vi finns. Via LinkedIn kan du ta del av nyheter från oss varje vecka.\nPå Careereye kan nuvarande och tidigare medarbetare dela sina ofiltrerade omdömen om hur det är att arbeta hos oss. Klicka nedan för att läsa deras upplevelser.",
+   "scb_salary": {
+    "ssyk": "2511",
+    "occupation": "Systemanalytiker och IT-arkitekter m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 60000,
+    "source": "SCB TAB5932",
+    "p10": 43800,
+    "p25": 52500,
+    "p75": 70900,
+    "p90": 81300,
+    "mean": 62300
+   }
+  },
+  {
+   "id": "31896876",
+   "title": "Production Manager – Creative Optimization",
+   "employer": "Agile Resources AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T11:13:04",
+   "deadline": "2027-01-22",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "dUuh_wwa_FGj",
+    "label": "Övriga förmedlare",
+    "legacy_ams_taxonomy_id": "3339"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Neethi Gopinadh",
+     "description": null,
+     "email": "neethi.gopinadh@agile.nu",
+     "telephone": "0760203611",
+     "contact_type": "Rekryterare"
+    }
+   ],
+   "apply_url": "https://recruit.agile.nu/apply/jp-86519cbcc6eb1c0f?source=platsbanken",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896876",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Led den kreativa produktionen från brief till leverans och säkerställ relevant, kvalitetssäkrat kampanjinnehåll i rätt kanal och format.\nVi söker en senior Production Manager till en internationell aktör inom retail och marknadsföring. Du får en central roll i att göra godkänt kreativt innehåll relevant, skalbart och leveransklart för olika kanaler och marknader.\nRollen passar dig som trivs med att skapa struktur i komplexa produktioner, samordna många intressenter och driva kampanjer framåt med hög kvalitet.\nOm rollen\nAnsvara för planering, samordning och leverans av kreativt kampanjinnehåll.\nDriva produktionen från brief och överlämning till kvalitetssäkring och slutleverans.\nSäkerställa att innehåll anpassas för rätt kanal, format, målgrupp och marknad.\nArbeta nära kreativa team, kanalansvariga, innehållsansvariga och externa produktionspartners.\n\nDet här kommer du göra\nOmsätta kreativa briefar till tydliga produktionsplaner, leverabler, milstolpar och tidslinjer.\nPlanera versionering, lokalisering och anpassning av bild, film och copy.\nFölja upp feedback, godkännanden och risker för att hålla leveranser enligt plan.\nSamordna behov från marknader och produktionspartners samt hantera frågor i produktionen.\nBidra till kostnadsmedvetna beslut, effektivare arbetsflöden och skalbara produktionsprocesser.\n\nVi söker dig som har\nMinst fem års erfarenhet som Production Manager inom marknadsföring, från byrå eller inhouse-verksamhet.\nErfarenhet av att leda kampanjer och innehållsproduktion från brief till leverans.\nGod erfarenhet av digital marknadsproduktion och anpassning av bild, film och copy i flera format.\nErfarenhet av produktionsplanering, budgetuppföljning och koordinering av flera intressenter.\nErfarenhet av filmproduktion och arbete på inspelningsplats.\n\nTeknik & Verktyg\nKampanj- och contentproduktion.\nCreative optimization och kanaladaptation.\nVersionering och lokalisering av marknadsinnehåll.\nFilmproduktion och digital produktionsleverans.\nAI och automatisering för effektivare produktionsflöden.\n\nPraktisk information\nOrt: Stockholm.\nArbetssätt: arbete på plats.\nSpråk: flytande engelska och svenska, i tal och skrift.",
+   "scb_salary": {
+    "ssyk": "3339",
+    "occupation": "Övriga förmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 40900,
+    "source": "SCB TAB5932",
+    "p10": 33200,
+    "p25": 35500,
+    "p75": 48000,
+    "p90": 61200,
+    "mean": 44800
+   }
+  },
+  {
+   "id": "31896870",
+   "title": "Tech Lead / Tech Architect – Mainframe Modernisering",
+   "employer": "Agile Resources AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T11:12:44",
+   "deadline": "2027-01-22",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Neethi Gopinadh",
+     "description": null,
+     "email": "neethi.gopinadh@agile.nu",
+     "telephone": "0760203611",
+     "contact_type": "Rekryterare"
+    }
+   ],
+   "apply_url": "https://recruit.agile.nu/apply/jp-acb8ac1add30bd1e?source=platsbanken",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896870",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Driv arkitektur och modernisering av mainframeverktyg i en senior teknisk ledarroll inom bank och finans.\nHär får du en central roll i moderniseringen av en etablerad mainframemiljö inom bank och finans. Du leder det tekniska lösningsarbetet när utvalda verktyg ersätts och utvecklingsflöden för mainframe vidareutvecklas.\nOm rollen\nTa tekniskt ansvar som Tech Lead eller Tech Architect i ett moderniseringsinitiativ.\nForma målarkitektur och lösningsdesign för ersättning av Broadcom-baserade mainframeverktyg.\nArbeta nära utveckling och andra tekniska intressenter i en komplex miljö med höga krav på stabilitet.\n\nDet här kommer du göra\nDriva lösningsdesign för mainframeutveckling, CI/CD och DevOps-flöden.\nPlanera och vägleda migrering från utvalda Broadcom-verktyg.\nIdentifiera ersättningslösningar och etablera en hållbar verktygskedja.\nGe teknisk riktning kring z/OS-utveckling, integrationer och moderniseringsarbete.\n\nVi söker dig som har\nSenior erfarenhet av tekniskt ledarskap eller lösningsarkitektur i mainframemiljöer.\nErfarenhet av Broadcom-exit eller migrering från Broadcoms mainframeverktyg.\nPraktisk erfarenhet av flera av följande: Endevor, Easytrieve, Telon, TPX, CA Spool och JCL Check.\nErfarenhet från bank, finans eller annan verksamhet med höga krav på tillförlitlighet.\nMeriterande: erfarenhet av mainframemodernisering och migrering av verktygskedjor.\n\nTeknik & Verktyg\nIBM z/OS och mainframeutveckling\nCI/CD och DevOps för mainframe\nVS Code, Git och Zowe\nIBM DBB\nEndevor, Easytrieve, Telon, TPX och CA Spool\n\nPraktisk information\nOrt: Stockholm\nArbetssätt: på plats\nSpråk: svenska och engelska",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31896916",
+   "title": "API Manager Administrator / Integration Specialist",
+   "employer": "Agile Resources AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T11:11:14",
+   "deadline": "2027-01-22",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "dUuh_wwa_FGj",
+    "label": "Övriga förmedlare",
+    "legacy_ams_taxonomy_id": "3339"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Neethi Gopinadh",
+     "description": null,
+     "email": "neethi.gopinadh@agile.nu",
+     "telephone": "0760203611",
+     "contact_type": "Rekryterare"
+    }
+   ],
+   "apply_url": "https://recruit.agile.nu/apply/jp-3d10ca4a19a4f6f2?source=platsbanken",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896916",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Vi söker en senior integrationsspecialist som vill utveckla och förvalta en säker API-plattform för verksamhetssystem, externa partners och AI-tjänster.\nVi söker en senior integrationsspecialist som vill ta helhetsansvar för design, implementation och drift av en modern API- och integrationsmiljö. Du blir en nyckelperson i arbetet med att skapa säker och tillförlitlig kommunikation mellan interna system, externa parter och AI-baserade tjänster.\nOm rollen\nAnsvara för en API-plattform i utvecklings-, test- och produktionsmiljöer.\nArbeta med integrationer i både lokala miljöer och Azure.\nDriva API-livscykel, styrning och säkerhetsprinciper.\nSamarbeta nära utvecklings-, säkerhets-, AI/ML- och infrastrukturexperter.\n\nDet här kommer du göra\nDesigna, utveckla och förvalta REST-, SOAP- och GraphQL-API:er.\nBygga integrationsflöden för transformation, orkestrering, routning och felhantering.\nAdministrera gateway, utvecklarportal, nyckelhantering och trafikhantering.\nUtveckla och säkra MCP-servrar och integrationer för LLM-baserade klienter.\nÖvervaka prestanda, tillgänglighet och kapacitet samt dokumentera lösningar och driftinstruktioner.\n\nVi söker dig som har\nMinst fyra års praktisk erfarenhet av API Management-plattformar.\nErfarenhet av API-design, integrationsutveckling och integrationsflöden.\nErfarenhet av IAM samt integration med identitets- och nyckelhanteringslösningar.\nGoda kunskaper i Linuxadministration, API-säkerhet, OAuth2, JWT, certifikat och mTLS.\nErfarenhet av Azure AKS samt förståelse för LLM-API:er och MCP-arkitektur.\nMeriterande: erfarenhet av Terraform eller Bicep, egna policyutökningar, mikroservicintegrationer eller MCP-utveckling i TypeScript, Python eller Java.\n\nTeknik & Verktyg\nREST, SOAP och GraphQL.\nAzure AKS, kubectl, Helm, ingress och virtuella nätverk.\nLinux-VM:ar, databaser, lastbalansering och hög tillgänglighet.\nOAuth2, JWT, API-nycklar, mTLS och certifikathantering.\nLLM-API:er, MCP, Azure OpenAI och andra AI-integrationer.\n\nPraktisk information\nOrt: Stockholm.\nArbetssätt: Hybrid, med möjlighet till distansarbete en del av tiden.\nSpråk: Flytande engelska krävs.\nMeriterande: Svenska.",
+   "scb_salary": {
+    "ssyk": "3339",
+    "occupation": "Övriga förmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 40900,
+    "source": "SCB TAB5932",
+    "p10": 33200,
+    "p25": 35500,
+    "p75": 48000,
+    "p90": 61200,
+    "mean": 44800
+   }
+  },
+  {
+   "id": "31896910",
+   "title": "Quality Manager",
+   "employer": "Procruitment AB",
+   "employer_url": "https://jobb.procruitment.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T11:11:00",
+   "deadline": "2027-01-29",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://jobb.procruitment.se/jobs/8519792-quality-manager/applications/new?promotion=2360800-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896910",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Om kunden\nVår kund är ett globalt ledande produktbolag inom försvarsindustrin, verksamt inom flera tekniska områden som bidrar till människors trygghet i samhället. Här får du arbeta med komplex teknik i en miljö där kvalitet, kontinuerligt lärande och långsiktig utveckling står i fokus.\nOm tjänsten\nSom Quality Manager får du en central roll i en verksamhet som befinner sig mitt i en omfattande transformation. Du kommer att arbeta med att utveckla och etablera ledningssystem, processer och arbetssätt som skapar ökad tydlighet, effektivitet och kvalitet i verksamheten.\nEn stor del av vardagen består av att samarbeta med processägare, specialister och andra intressenter för att förstå verksamhetens behov och omsätta dessa till effektiva processer och styrmodeller. Du arbetar med att kartlägga värdeflöden, roller, ansvar och informationsflöden samt bidrar till att skapa strukturer som uppfyller krav kopplade till kvalitet, informationssäkerhet och regulatorisk efterlevnad.\nRollen innebär nära samarbete med flera delar av verksamheten där du fungerar som en sammanhållande länk mellan verksamhet, kvalitet och teknik. Du kommer att analysera nuvarande arbetssätt, identifiera förbättringsområden och driva utvecklingen mot mer effektiva och hållbara processer.\nInitialt ligger fokus på att bygga upp och etablera nya strukturer och ledningssystem. På sikt övergår arbetet mer mot implementering, kvalitetssäkring och vidareutveckling av de processer som etablerats.\nExempel på arbetsuppgifter\n\nLeda och samordna arbetet med nya processer och ledningssystem.\n\n\nKartlägga och utveckla värdeflöden, processer och styrmodeller.\n\n\nSamla in och analysera behov från verksamheten.\n\n\nDefiniera kvalitetskrav, kvalitetsuppföljning och styrning.\n\n\nSäkerställa efterlevnad av standarder, certifieringar och regulatoriska krav.\n\n\nDriva förändringsarbete och implementera nya arbetssätt.\n\n\nSkapa samsyn mellan olika funktioner och intressenter.\n\nVi ser att du har:\nErfarenhet av förändringsledning.\n\n\nErfarenhet av kvalitetsledning och ledningssystem.\n\n\nErfarenhet av arbete enligt EN 9100.\n\n\nGod förståelse för ISO 9001.\n\n\nKunskap om ISO 27001.\n\n\nGod förståelse för informationssäkerhet.\n\n\nFörståelse för mjukvaruutveckling och mjukvaruprocesser.\n\n\nGoda kunskaper i svenska och engelska.\n\n\nDet är meriterande om du har erfarenhet av värdeflödesanalyser, Lean, processutveckling eller verksamhetsutveckling. Vi ser även positivt på erfarenhet från IT-intensiva eller mjukvarutunga verksamheter samt kunskap inom exempelvis GitHub eller Python. \nFör att trivas i rollen tror vi att du är kommunikativ, strukturerad och har lätt för att skapa förtroende hos olika intressenter. Du trivs i samarbetsorienterade miljöer och har förmågan att växla mellan strategiska perspektiv och operativa detaljer.\nTjänsten är säkerhetsklassad och innebär att du behöver bli godkänd i en säkerhetsprövning. I samband med detta kan krav på visst medborgarskap förekomma.\nÖvrigt\nLön: Fast månadslön\nOmfattning: Heltid, tillsvidare\nStart: Omgående med hänsyn tagen till din eventuella uppsägningstid\nPlaceringsort: Stockholm\nVi behandlar ansökningar löpande och tjänsten kan komma att tillsättas innan ansökningstiden har gått ut, skicka din ansökan redan idag!\nOm oss\nProcruitment är Sveriges enda karriärbyrå inom IT, tech och engineering som genom proaktiv rekrytering förenar attraktiva arbetsgivare med människor som delar samma mål och ambitioner. Oavsett om du är en erfaren ledare eller om du ska ta ditt första steg ut i karriären hjälper vi dig att nå dina karriärmål - samtidigt som vi bryr oss om dig, din resa och att du mår bra längs vägen.\nProcruitment är stolta vinnare av Recruitment Awards och är utsedda till Årets Rekryteringsföretag och Årets Raket samt Gasellföretag 2024 av Dagens Industri.",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 56900,
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
+   }
+  },
+  {
+   "id": "31896775",
+   "title": "MAX söker Talent Acquisition Lead",
+   "employer": "Max Burgers Aktiebolag",
+   "employer_url": "https://www.max.se/jobb/jobba-med-oss-pa-max/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T11:00:05",
+   "deadline": "2027-01-10",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "bjqk_F3A_5Hk",
+    "label": "Personal- och HR-specialister",
+    "legacy_ams_taxonomy_id": "2423"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://max.varbi.com/se/what:job/jobID:1005650/type:job/where:125/apply:1",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896775",
+   "keywords": [
+    "rekryterare"
+   ],
+   "description": "Vi söker en person till rollen som Talent Acquisition Lead för att utveckla smartare arbetssätt, skapa grymma  kandidatupplevelser och attrahera framtidens MAXare. Här får du kombinera strategi med förändring och göra skillnad för både människor och verksamhet på alla våra marknader. \nMed mod att tänka nytt, passion för att göra skillnad och gemenskap som drivkraft skapar du smartare arbetssätt, högre kvalitet och bättre rekryteringsresultat i alla våra marknader. Du sätter riktningen, prioriterar förbättringar och ser till att idéer blir verklighet inom överenskomna ramar och budget. \nDitt uppdrag\nLeda det globala arbetet med smarta, skalbara och kvalitetssäkrade rekryteringsprocesser som skapar en bra kandidatupplevelse från A till Ö - även vid stora rekryteringsvolymer. Du följer upp resultaten och driver förbättringar medan rekryterande chefer ansvarar för anställningsbesluten. \nSäkerställa effektiva arbetssätt från behov till anställning och vidare till onboarding. Utveckla systemstödet för rekryteringsprocessen tillsammans med systemägarna och utvärdera var digitalisering och AI kan ge nytta med mänsklig kontroll.\nUtveckla rekryteringsstrategin tillsammans med driften, HR och verksamhetens chefer. Följa nyckeltal, hitta förbättringar och mäta effekten av förbättringarna.\nAnsvara för MAX employer branding-strategi och arbetsgivarerbjudande. Utveckla och följa upp kampanjer för att stärka arbetsgivararumärke och konvertera ansökningar med marknads-, kommunikations- och HR-avdelningarna.\nLeda och följa upp införandet av nya arbetssätt, processer och verktyg inom ditt ansvarsområde tillsammans med driften, lokala HR-team, chefer och systemägare.\nDriva andra projekt inom ramen för Culture & Development-teamets uppdrag. \n\nVem söker vi? \nDu har erfarenhet av att utveckla rekryteringsprocesser i stor skala, leda förändringsprojekt och arbeta strategiskt med employer branding och utveckling av arbetsgivarerbjudanden.\nErfarenhet av att utveckla processer, standarder och arbetssätt inom rekrytering och kompetensförsörjning.\nGod förståelse för volymrekrytering och hur man behåller kvaliteten när många ska rekryteras.\nErfarenhet av projektledning och förändringsledning och av att införa nya arbetssätt och följa upp hur de används.\nFörmåga att samla chefer, drift, HR och systemägare kring gemensamma prioriteringar och driva arbetet framåt utan direkt personalansvar.\n\nÖvriga krav\nErfarenhet av rekryteringssystem och digitala rekryteringsflöden samt av att utvärdera eller använda AI-stöd i rekrytering.\nFörmåga att analysera rekryteringsdata och använda nyckeltal (KPI:er) för att prioritera och följa upp förbättringar.\nErfarenhet av strategiskt employer branding-arbete och av att utveckla ett arbetsgivarerbjudande.\nRelevant eftergymnasial utbildning inom HR, marknadsföring eller ekonomi, eller motsvarande kompetens genom arbetslivserfarenhet.\nErfarenhet av att arbeta i en internationell verksamhet är meriterande.\n\nOm teamet \nHR-organisationen på MAX består av består av flera team och specialistfunktioner - men samarbetet över teamen är en viktig del av framgången. Du blir en del av Culture & Development-teamet som arbetar med att utveckla medarbetare, arbetssätt och verksamheten genom lärande, utbildning, rekrytering och förändringsarbete.\nI rollen som Talent Acquisition Lead arbetar du nära driften, rekryterande chefer, marknads-, och kommunikationsavdelningen, systemägare och övriga delar av HR. Du jobbar med vår Talent Acquisition Specialist, både med individuella ansvarsområden och gemensamma utvecklingsfrågor. Du rapporterar till Head of Culture and Development.\nOm processen \nDetta är en tillsvidareanställning med inledande provanställning med placering i Stockholm. I rekryteringsprocessen använder vi psykometriska tester och arbetsprov som en del av urvalsarbetet. \nTillträde: Enligt överenskommelse\nSista ansökningsdag är 2027-01-10.\nHar du frågor om tjänsten är du välkommen att kontakta rekryterande chef Jenny Hedberg på jenny.hedberg@max.se. Har du frågor om rekryteringsprocessen är du välkommen att kontakta Fanny Winkfield på fanny.winkfield@max.se. \nVälkommen med din ansökan!\n \nOm oss\nPå MAX är vi ett team. Vi bemöter varandra med respekt, hjälper till där det behövs och bidrar till en arbetsplats där alla känner sig välkomna. Vi tror att olika bakgrunder, erfarenheter och perspektiv gör oss starkare. Därför förväntar vi oss att alla medarbetare bidrar till en trygg, respektfull och inkluderande arbetsmiljö för både kollegor, chefer och gäster.\nMAX har cirka 7 000 anställda och är Sveriges näst största burgarkedja. Vi befinner oss i en spännande expansion både i Sverige och internationellt där vi idag har restauranger i Sverige, Norge, Danmark och Polen.\nSmak, kvalitet och renlighet är värden vi aldrig tummar på. Med hjälp av våra värderingar Mod, Passion och Gemenskap lägger vi stort fokus på hälsa, miljö och socialt ansvar. Vi vill bli världens bästa burgarkedja och vägen dit är att göra världen lite godare – både genom att servera de godaste burgarna och genom att vara en god kraft i samhället.\nVi har kontor i Stockholm, Luleå och Warszawa, moderna arbetsplatser med mycket liv och rörelse och en härlig laganda. Som anställd på MAX kan du ta del av uppskattade personalförmåner som friskvårdsbidrag, rabatt på burgare, rabatt hos flera gymkedjor, frukostar, after works och möjlighet att provsmaka en nylanserad variant av Sveriges godaste burgare.\nVill du läsa om hur vi hanterar dina personuppgifter? Gå in på www.max.se/dataskydd",
+   "scb_salary": {
+    "ssyk": "2423",
+    "occupation": "Personal- och HR-specialister",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 50400,
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
+   }
+  },
+  {
+   "id": "31896767",
+   "title": "Strategisk tjänsteutvecklare inom digitalisering",
+   "employer": "Arbetsförmedlingen",
+   "employer_url": "https://arbetsformedlingen.se/om-oss/jobba-hos-oss",
+   "municipality": "Solna",
+   "region": "Stockholms län",
+   "published": "2026-12-23T10:57:36",
+   "deadline": "2027-01-25",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Camilla Veide, ST",
+     "description": null,
+     "email": "camilla.veide@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": null
+    },
+    {
+     "name": "Anette Eriksson",
+     "description": null,
+     "email": "Anette.Eriksson@adecco.se",
+     "telephone": "0736847116",
+     "contact_type": "Senior Rekryteringskonsult"
+    },
+    {
+     "name": "Nora Salem, Saco-S",
+     "description": null,
+     "email": "nora.salem@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": null
+    },
+    {
+     "name": "Victoria Greland, Seko",
+     "description": null,
+     "email": "victoria.greland@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": null
+    },
+    {
+     "name": "Emma Atleström",
+     "description": null,
+     "email": "emma.atlestrom@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": "Rekryteringspartner"
+    },
+    {
+     "name": "Elin Yilmaz",
+     "description": null,
+     "email": "elin.yilmaz@arbetsformedlingen.se",
+     "telephone": "0104864682",
+     "contact_type": "Sektionschef"
+    }
+   ],
+   "apply_url": "https://arbetsformedlingen.varbi.com/se/what:job/jobID:1002758/type:job/where:125/apply:1",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896767",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Vill du bidra till framtidens arbetsförmedling genom att arbeta i gränslandet mellan verksamhet, utveckling och digitalisering? Vi söker dig som vill stärka våra processer och skapa resultat för arbetssökande och arbetsgivare. Hos oss får du en central roll i en organisation i förändring, med möjlighet att påverka arbetssätt och utveckling i en samhällsviktig verksamhet. Tillsammans får vi Sverige i arbete. Vill du bli en av oss?\nSektionens uppdrag\nSektionen Litet behov av stöd har ett nationellt uppdrag att ansvara för utbudet av tjänster för arbetssökande och arbetsgivare med litet behov av stöd från Arbetsförmedlingen. Utbudet består idag huvudsakligen av digitala tjänster och i sektionens ansvar ingår att identifiera behov av utökat eller utvecklat utbud av insatser inom stödinriktningen samt utveckling tillsammans med IT som behövs för att leverera dessa. Därutöver ingår i ansvaret att förvalta regelverk och att tillhandahålla handläggarstöd, metoder och andra former av informationsmaterial för hur den praktiska handläggningen ska ske. I sektionen finns också Utvecklingsledning, analys och arkitektur där särskild kompetens rörande processer, information, krav, servicedesign och arkitektur samlas.\nBeskrivning av tjänsten\nVi söker en strategisk tjänsteutvecklare som ska utveckla och förvalta Arbetsförmedlingens utbud av insatser för gruppen arbetsgivare och arbetssökande, med litet behov av stöd, från Arbetsförmedlingen.\nDu kommer att ha ett strategiskt och övergripande ansvar för insatser och digitala tjänster för stödbehovet: \"Litet behov av stöd\". I rollen arbetar du med att säkerställa att utbudet är ändamålsenligt och möter verksamhetens och arbetsmarknadens behov. Arbetet omfattar ansvar för utbud och samordning av intern kommunikation. Det innebär att analysera befintligt utbud, identifiera utvecklingsmöjligheter och behov av nya eller förändrade insatser och digitala tjänster samt bidra till att utveckla förutsättningarna för att utbudet ska kunna levereras på ett effektivt och kvalitativt sätt.\nFör att lyckas i rollen behöver du ha en stark strategisk och analytisk förmåga. Du kan se hur utbudet behöver utvecklas utifrån arbetsmarknadens behov samt verksamhetens uppdrag, mål och behov och har förmåga att identifiera utvecklingsmöjligheter även när det saknas färdiga lösningar.\nDu är självständig och initiativtagande och har förmåga att driva strategiska frågor framåt. Du vågar utmana befintliga lösningar och kan göra välgrundade avvägningar mellan olika behov, verksamhetsnytta och förutsättningar.\nDu har god verksamhetsförståelse och kan se sambandet mellan regelverk, insatser, processer och den praktiska tillämpningen i verksamheten. Du har erfarenhet av att leda grupper och projekt eller initiativ.\nVårt erbjudande\nTjänsten är en tillsvidareanställning på heltid som kan komma att inledas med sex månaders provanställning. Placeringen av tjänsten är geografiskt obunden, men du behöver ha närhet till någon av Arbetsförmedlingens kontor i landet.\nI denna rekrytering samarbetar vi med Adecco. För frågor om tjänsten är du välkommen att kontakta: Anette Eriksson, Anette.Eriksson@adecco.se, 073-6847116.\nGrundläggande krav för tjänsten\nKandidatexamen om minst 180 hp samt ytterligare minst 60 hp högskolestudier på heltid. Den sammanlagda utbildningen ska således omfatta minst 240 hp inom ett område som arbetsgivaren bedömer relevant (160 poäng enligt tidigare poängsystem).\nMinst tre års aktuell erfarenhet från offentlig och regelstyrd verksamhet där du arbetat med verksamhetsutveckling och digitalisering utifrån lagar, förordningar eller interna regelverk.\nErfarenhet av strategisk beredning, framtagande av beslutsunderlag och föredragning av komplexa verksamhetsfrågor för beslutsnivå.\nMycket god förmåga att uttrycka dig på svenska i både tal och skrift.\n\nÖvriga meriter för tjänsten\nMinst tre års erfarenhet av övergripande verksamhetsansvar för nationell eller regional nivå för insatser, program, tjänster eller motsvarande.\nMinst tre års erfarenhet av att utveckla och ansvara för digitala tjänster i offentlig verksamhet, både i egen och upphandlad regi.\nErfarenhet av att driva strategiska frågor och utvecklingsarbete i en större eller komplex organisation.\nErfarenhet av målgruppsanalys, behovssegmentering eller arbete med verksamhetslogik.\nErfarenhet av intern och extern kommunikation om insatser, program, tjänster eller motsvarande.\n\nDen statliga värdegrunden guidar oss i vårt dagliga arbete. Som anställd hos oss förväntas du arbeta rättvist, opartiskt och med hög integritet, samt bidra till att upprätthålla och stärka förtroendet för vår myndighet.\nUtöver detta har du personlig förmåga och fallenhet att arbeta i enlighet med Arbetsförmedlingens medarbetarkriterier. Läs mer om den statliga värdegrunden och våra medarbetarkriterier på vår hemsida. Som medarbetare på Arbetsförmedlingen förväntas du vara:\nAnsvarstagande – ta ansvar för ditt arbete, samarbeta och bidra till en god arbetsmiljö.\nHandlingskraftig – ta initiativ, bidra till förbättringar och hantera förändringar.\nResultatfokuserad – planera, följa upp och bidra till verksamhetsnytta och resultat.\nAnsökan\nLåter det här som en tjänst för dig? Välkommen med din ansökan senast 2027-01-25.\nBifoga ditt CV där du specificerar årtal, månad och arbetsuppgifter för varje anställning, samt intyg som styrker kraven om utbildning och/eller arbetslivserfarenhet i din ansökan. Du behöver inte skicka in ett personligt brev.\nDet är viktigt att du besvarar urvalsfrågorna detaljerat och sanningsenligt, för att vi ska få en tydlig bild av din erfarenhet, annars riskerar du bli bortsållad i urvalet.\nUnder rekryteringsprocessen kan urvalstester förekomma. Vi kommer att hålla dig informerad genom hela rekryteringsprocessen. Mer om vår rekryteringsprocess. Har du skyddade personuppgifter kontaktar du den rekryteringspartner som finns namngiven i annonsen så får du hjälp med att skicka in din ansökan.",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "statlig",
+    "sector_label": "statlig sektor",
+    "year": "2025",
+    "median": 55700,
+    "source": "SCB TAB5932",
+    "p10": 45700,
+    "p25": 50000,
+    "p75": 62000,
+    "p90": 69000,
+    "mean": 56800
+   }
+  },
+  {
+   "id": "31896680",
+   "title": "Teamleader Tulladministration",
+   "employer": "SAAB Aktiebolag",
+   "employer_url": null,
+   "municipality": "Järfälla",
+   "region": "Stockholms län",
+   "published": "2026-12-23T10:52:10",
+   "deadline": "2027-01-20",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "AuTi_FEo_j3R",
+    "label": "Speditörer och transportmäklare",
+    "legacy_ams_taxonomy_id": "3331"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.aplitrak.com/?adid=YW5uYS5vbHNzb24uOTQ0NDMuMTM3NjVAc2FhYi5hcGxpdHJhay5jb20",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896680",
+   "keywords": [
+    "teamledare daglig verksamhet"
+   ],
+   "description": "Drivs du av att se dina idéer bli verklighet? Välkommen till vår spännande och teknikintensiva värld.\n\n\nDin Roll\n\nVill du vara med och bygga upp en ny funktion och leda ett team med en viktig roll i verksamhetens internationella försörjningskedja? Här får du möjlighet att kombinera arbetsledning med din kompetens inom tullhantering och bidra till att utveckla effektiva och hållbara arbetssätt.\nSom Teamleader ansvarar du för att leda och samordna det dagliga arbetet i teamet som hanterar verksamhetens importdeklarationer. Du säkerställer att arbetet bedrivs effektivt, med hög kvalitet och i enlighet med gällande tullagstiftning. I rollen ingår att fördela och prioritera arbetsuppgifter, stötta medarbetarna i det dagliga arbetet med exempelvis frågor och bidra med din egen kompetens vid mer komplexa tullärenden.\nDu har en viktig roll i att etablera strukturer, rutiner och arbetssätt för den nya funktionen. Tillsammans med teamet arbetar du för att utveckla importhanteringen och identifiera förbättringsmöjligheter.\n\n\nDin Profil\n\nVi söker dig som har flera års erfarenhet av tulladministration och god kunskap om importprocesser och olika tullförfaranden. Du är trygg i att självständigt hantera tulldeklarationer och har förståelse för de krav och regelverk som styr tullhanteringen.\nVi ser gärna att du har erfarenhet av att leda eller samordna andra, exempelvis som teamleader, arbetsledare eller i en liknande roll.\nSom person ser vi gärna att du:\nÄr kommunikativ och har lätt för att skapa goda relationer och samarbeta med olika intressenter.\nÄr trygg i din kompetens, vågar göra egna bedömningar och kan stå för dina beslut.\nArbetar strukturerat och noggrant samt har förmågan att prioritera och driva ärenden framåt även när tempot är högt.\nÄr initiativtagande och motiveras av att utveckla arbetssätt, skapa struktur och bidra till förbättringar.\n\nDet är meriterande för rollen om du har erfarenhet av:\nArbete med Aktiv förädling.\nFörståelse och erfarenhet av logistik och supply chain.\n\nBefattningen kan komma att placeras i säkerhetsklass, vilket innebär att du måste genomgå och godkännas i en säkerhetsprövning med registerkontroll enligt gällande bestämmelser för säkerhetsskydd innan anställning.\n\n\nVad du blir en del av\n\nUpptäck oändliga möjligheter. Anta utmaningar, skapa smarta innovationer och uppgradera dina förmågor. Det här är en plats för kluriga tänkare, modiga pionjärer och alla däremellan. Tillsammans uppnår vi det extraordinära, var och en tar med sitt unika perspektiv. Varje bidrag räknas.\nSaab är ett ledande försvars- och säkerhetsföretag med syfte att hjälpa nationer att skydda sin befolkning och bidra till trygghet för människor och samhällen. Med talangfulla medarbetare utvecklar Saab teknik och lösningar för en säkrare och mer hållbar värld.\nSaab utvecklar, tillverkar och underhåller avancerade system inom flygteknik, vapen, ledningssystem, sensorer och undervattenssystem. Saab har sitt huvudkontor i Sverige men en global verksamhet där Saab är en del av många nationers försvarsförmåga. Läs mer om oss här.",
+   "scb_salary": {
+    "ssyk": "3331",
+    "occupation": "Speditörer och transportmäklare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 38600,
+    "source": "SCB TAB5932",
+    "p10": 32400,
+    "p25": 35000,
+    "p75": 43400,
+    "p90": 50000,
+    "mean": 40100
+   }
+  },
+  {
+   "id": "31896648",
+   "title": "Allakando läxhjälp Norrtälje, 1 lektion/vecka, Generellt studiestöd",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Norrtälje",
+   "region": "Stockholms län",
+   "published": "2026-12-23T10:49:55",
+   "deadline": "2027-01-06",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896648",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31896209",
+   "title": "Rekryteringsassistent till Asta",
+   "employer": "Asta Agency AB",
+   "employer_url": "https://jobs.astaagency.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T10:08:18",
+   "deadline": "2027-06-21",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "bjqk_F3A_5Hk",
+    "label": "Personal- och HR-specialister",
+    "legacy_ams_taxonomy_id": "2423"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://jobs.astaagency.se/jobs/8938807-rekryteringsassistent-till-asta/applications/new?promotion=2360589-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896209",
+   "keywords": [
+    "rekryterare"
+   ],
+   "description": "Om Asta\nVi på Asta är ett av Sveriges snabbast växande rekrytering- och bemanningsföretag med kraftiga expansionsplaner de kommande åren, med fokus på tjänstemannasektorn. Samlat i bolaget idag har vi en lång erfarenhet av rekryterings- och bemanningsbranschen och har ett väletablerat nätverk i Sverige. Kulturen hos oss präglas av hög kvalitet, högt tempo, tävlingar, fin sammanhållning och välmående - som vi ser ett värde av att bygga tillsammans på daglig basis på kontoret. Vi garanterar våra medarbetare en känsla av att ha roligt varje dag på jobbet, samtidigt som du får arbeta med spännande partners tillsammans med dina kollegor.\nVi söker nu nya kollegor till vårt kontor i Stockholm med start under Q1 2027. \nOm tjänsten\nVi söker en assistent med ett intresse för försäljning och rekrytering som söker ett kvalificerat och flexibelt arbete på deltid vid sidan av sina studier. I rollen som rekryteringsassistent arbetar du en till två dagar per vecka och fokuserar på att vara behjälplig i alla delar av rekryteringsprocessen. I tätt samarbete med vårt rekryteringsteam levererar vi rekryteringar i världsklass där vi tillsammans fokuserar på att göra processen kvalitativ och professionell. Vidare kan arbetet innebära uppgifter kopplat till vår kontorsservice.\nSom rekryteringsassistent är du en nyckelspelare för oss på Asta. Det kommer bland annat finnas möjligheter att utvecklas, arbete i flera roller och ansvarsområden. Hur just din roll kommer att utvecklas över tid är du själv med och skapar med möjlighet till ett heltidsarbete efter dina studier – för rätt person.\nArbetsuppgifter;\n\nArbeta i rekryteringsprocessens alla delar i samarbete med ett rekryteringsteam, från start till mål\n\n\nBygga och underhålla kandidatnätverk i vårt ATS samt på LinkedIn\n\n\nGenomföra urval och telefonintervjuer\n\n\nAdministrativa delar, exempelvis boka telefonintervjuer, skriva annonser och kandidatpresentationer, ringa referenssamtal samt återkoppling till kandidater\n\n\nAndra administrativa delar kring vår konsultuppföljning och interna projekt kan förekomma\n\n\nKontorsservice inklusive att hålla rent och snyggt i våra allmäna ytor samt hantera och förbereda i konferensrum när vi får externa besökare\n\nKvalifikationer och egenskaper\nEn framåtlutad person med ett intresse för människor och relationsskapande då du kommer vara i kontakt med våra kandidater på daglig basis, speciellt via telefon. Du är därtill en person som drivs av att vara kreativ och initiativtagande för att hitta nya sätt att komma framåt i ditt arbete på ett självständigt sätt. Du har ett intresse för affärer och rekrytering och är genom det orädd inför att lära dig nya saker och tillämpa det i praktiken på ett handlingskraftigt sätt. Vi söker dig som är ambitiös och vill utvecklas inom rekrytering och försäljning tillsammans med Asta på vår tillväxtresa.\nDärtill har du:\n\nPågående eftergymnasial utbildning med minst 1 år kvar av dina studier samt möjlighet att arbeta 1-2 vardagar per vecka\n\n\nMycket goda kunskaper i svenska och engelska, tal och skrift\n\n\nErfarenhet av arbete inom service och/eller försäljning på heltid eller deltid\n\n\nTelefonvana är starkt meriterande\n\nÖvrig information\nStart: Q1 2027\n\n\nPlats: Centrala Stockholm\n\n\nOmfattning: Deltid, ca två dagar per vecka\n\n\nLön: Timlön enligt överenskommelse \n\n\nVi tillämpar löpande urval i denna process vilket innebär att tjänsten kan tillsättas innan annonsen avpubliceras. Vi rekommenderar dig därför att ansöka så snart som möjligt!\nHar du frågor eller funderingar kring Asta Agencys rekryteringsprocess, tveka inte att höra av dig till ellen@astaagency.se. \nOm Asta Agency\nAsta Agency är ett rekryterings- och bemanningsföretag som hjälper företag att hitta rätt tjänstemän i hela Sverige med fokus på Stockholm, Göteborg och Malmö. Vi rekryterar och hyr ut specialister och generalister inom försäljning, marknad, HR, kundservice, ekonomi, administration, IT och tech. Med fokus på kvalitet, långsiktighet och smarta lösningar stöttar vi både företag och kandidater i nästa steg.\nLäs mer om hur vi arbetar med rekrytering, bemanning och hyrrekrytering på astaagency.se.",
+   "scb_salary": {
+    "ssyk": "2423",
+    "occupation": "Personal- och HR-specialister",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 50400,
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
+   }
+  },
+  {
+   "id": "31896177",
+   "title": "Recruitment Consultant till Asta",
+   "employer": "Asta Agency AB",
+   "employer_url": "https://jobs.astaagency.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T10:05:44",
+   "deadline": "2027-06-21",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast och rörlig lön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "bjqk_F3A_5Hk",
+    "label": "Personal- och HR-specialister",
+    "legacy_ams_taxonomy_id": "2423"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://jobs.astaagency.se/jobs/8938912-recruitment-consultant-till-asta/applications/new?promotion=2360583-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896177",
+   "keywords": [
+    "rekryterare"
+   ],
+   "description": "Om företaget\nVi är ett av de snabbast växande bolagen inom kompetensförsörjning och har vuxit organiskt genom starka kundrelationer, hög leveransförmåga och ett arbetssätt där kvalitet och tempo går hand i hand. Asta är grundat 2023 av toppresterare i branschen som startade verksamheten med ett tydlig syfte: att höja kvaliteten i hur vi arbetar långsiktigt med våra kunder i en bransch där det kan brista. Vår ambition är tydlig, vi vill vara en av de mest kvalitativa och träffsäkra aktörerna och våra siffror kvalificerar oss redan i toppskiktet av branschen.\nHos oss finns mycket senioritet, vilja och personlighet. Vi tror på smarta arbetssätt, tydliga mål, det fysiska mötet och människor som bryr sig om både affären och varandra. Vi tävlar gärna, både med och mot varandra, men vi gör det som ett lag. Det är den kombinationen som gör att vi kan ställa höga krav och samtidigt ha väldigt roligt tillsammans.\nVi sitter mitt i city, byggt för att matcha tempot vi är i och vi ser fram emot att bli fler kollegor på plats. Vi söker därför en rekryterare med bakgrund inom konsultbranschen. Vi söker dig som vet att du vill jobba med rekrytering och arbeta med några av de bästa i branschen.\nOm tjänsten\nSom Recruitment Consultant ansvarar du för och driver rekryteringsprocesser för Astas kunder. Du agerar expert mot kunder och kandidater genom att vara insiktsdriven, rådgivande och utmanande i ditt arbete. Du samarbetar nära tillsammans med kunden samt andra interna personer på Asta. Vi ställer höga krav och önskar att rollen genomsyras av kvalitet och professionalism. Därtill tillkommer ett arbetsgivaransvar för en växande andel konsulter genom att säkerställa och följa upp dem under uppdrag hos våra kunder/samarbetspartners. Dina arbetsuppgifter innebär därför uppföljning i det löpande arbetet, tidrapportering, säkerställa god arbetsmiljö och tillhörande administrativa uppgifter.\nI rollen som Recruitment Consultant är du en nyckelspelare för oss på Asta och får vara med i ett tidigt skede att forma vår framgång. Det kommer bland annat finnas möjligheter att specialiseras, skapa nya affärsområden och kliva in i ledarroller. Hur just din roll kommer att utvecklas över tid är du själv med och skapar tillsammans med oss. \nArbetsuppgifter;\n\nDriva egna rekryteringsprocesser inom varierande affärsområden, från start till mål\n\n\nSamarbeten och insiktsdrivna dialoger tillsammans med kunder\n\n\nBygga och underhålla kandidatnätverk, primärt via Linkedin\n\n\nIdentifiera nya affärsmöjligheter och bidra till försäljningen\n\n\nArbetsgivar- och arbetsmiljöansvar för konsulter\n\n\nTillhörande administrativa arbetsuppgifter enligt processer\n\nKvalifikationer och egenskaper\nEn framåtlutad person med ett intresse för rekrytering som drivs av att arbeta med människor och relationsskapande. Du är därtill en person som drivs av att vara kreativ och initiativtagande för att hitta nya sätt att komma framåt i ditt arbete på ett självständigt sätt. Du har ett intresse för affärer, resultat och är genom det orädd inför att lära dig nya saker och tillämpa det i praktiken på ett handlingskraftigt sätt. Vi söker dig som är ambitiös och vill fortsätta utvecklas tillsammans med Asta på vår tillväxtresa.\nDärtill har du:\n\nMinst ett års arbete inom rekrytering\n\n\nErfarenhet från rekryterings- och bemanningsbranschen\n\n\nKunskap inom search och sourcingstrategi via LinkedIn Recruiter\n\n\nErfarenhet av arbete där du haft kundkontakt inom B2B\n\n\nEftergymnasial utbildning, exempelvis inom ekonomi, försäljning, marknad eller beteendevetenskap, det viktigaste är att du har ett intresse för rekrytering\n\n\nMycket goda kunskaper i svenska och engelska, både i tal och skrift\n\n\nDet är meriterande med erfarenhet av konsulthantering inom bemanning av tjänstemän och kollektivarbetare\n\nÖvrig information\nStart: Q1, enligt överenskommelse\n\n\nPlats: Centrala Stockholm\n\n\nOmfattning: Heltid\n\n\nLön: Månadslön enligt överenskommelse\n\n\nIncitament: Attraktiv provisionsmodell, utan tak och övriga förmåner enligt överenskommelse\n\n\nVi tillämpar löpande urval i denna process vilket innebär att tjänsten kan tillsättas innan annonsen avpubliceras. Vi rekommenderar dig därför att ansöka så snart som möjligt!\nHar du frågor eller funderingar kring Asta Agencys rekryteringsprocess, tveka inte att höra av dig till ellen@astaagency.se.\nOm Asta Agency\nAsta Agency är ett rekryterings- och bemanningsföretag som hjälper företag att hitta rätt tjänstemän i hela Sverige med fokus på Stockholm, Göteborg och Malmö. Vi rekryterar och hyr ut specialister och generalister inom försäljning, marknad, HR, kundservice, ekonomi, administration, IT och tech. Med fokus på kvalitet, långsiktighet och smarta lösningar stöttar vi både företag och kandidater i nästa steg.\nLäs mer om hur vi arbetar med rekrytering, bemanning och hyrrekrytering på astaagency.se.",
+   "scb_salary": {
+    "ssyk": "2423",
+    "occupation": "Personal- och HR-specialister",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 50400,
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
+   }
+  },
+  {
+   "id": "31896066",
+   "title": "Projektledare/industrialiseringsingenjör",
+   "employer": "Soros Consulting AB",
+   "employer_url": null,
+   "municipality": "Järfälla",
+   "region": "Stockholms län",
+   "published": "2026-12-23T09:56:35",
+   "deadline": "2027-01-25",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tidsbegränsad anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://sorosconsulting.se/2026/12/23/projektledare-forstudie-produktionsflytt-jarfalla/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31896066",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Projektledare/industrialiseringsingenjör – förstudie inför produktionsflytt (Järfälla)\n\n\n﻿Har du flyttat en produktion förut? Då vet du vad som avgör om det går bra. Vi söker en senior person som kan lägga grunden för en stor framtida flytt.\nOm uppdraget\nEn omfattande produktionsverksamhet ska om några år byta plats. Innan dess behövs en grundlig genomlysning av hur verksamheten ser ut i dag och vilka utmaningar som väntar.\nDitt arbete ska mynna ut i en rekommendation om vilket flyttscenario som passar bäst, med hänsyn till förutsättningar, komplexitet och åtaganden.\nArbetsuppgifter\nKartlägga och analysera nuvarande produktion\n Identifiera kommande utmaningar och beroenden\n Ta fram och jämföra möjliga flyttscenarier\n Presentera ett välgrundat förslag och förbereda för nästa steg\n\nObligatoriska krav\nSamtliga krav behöver kunna styrkas tydligt med beskrivningar och hänvisningar till uppdrag i CV.\nAkademisk utbildning\n Flera års erfarenhet från produktion eller tillverkande industri inom industrialisering, projektledning eller verksamhetsledning\n Gedigen erfarenhet av att flytta komplexa verksamheter och kunskap om vad som krävs för att lyckas\n God förståelse för produktionsflöden och vad en effektiv produktion kräver\n Du ska kunna genomgå och godkännas i säkerhetsprövning; krav på visst medborgarskap kan förekomma\n\nMeriterande\nAtt själv ha planerat eller genomfört flytt av en eller flera komplexa verksamheter\n\nPersonliga egenskaper\nInitiativrik med starkt självledarskap\n Flexibel när läget förändras\n Lyhörd och bra på att bygga förtroende\n\nUppdragsinformation\nRoll: Projektledare/industrialiseringsingenjör – förstudie inför produktionsflytt\n Ort: Järfälla, på plats\n Omfattning: 100 %\n Start: andra halvan av januari 2027\n Period: till omkring slutet av juli 2027\n Sista ansökningsdag: 25 januari 2027\n\nHar du frågor om uppdraget? Kontakta oss på jobb@sorosconsulting.se\nOm Soros Consulting\nSoros Consulting arbetar med kvalificerad konsultförmedling inom IT, teknik och verksamhetsutveckling. Vi matchar erfarna specialister med uppdrag där deras kompetens skapar tydliga resultat. Vårt fokus är kvalitet, långsiktighet och att skapa goda förutsättningar både för konsulter och uppdragsgivare genom tydlighet, professionalism och hållbara relationer.\nTveka inte på att skicka in din ansökan redan idag!\nHemsida – https://sorosconsulting.se\nInstagram – https://www.instagram.com/sorosconsulting\nLinkedIn – https://www.linkedin.com/company/soros-consulting-ab",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 56900,
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
+   }
+  },
+  {
+   "id": "31895188",
+   "title": "Verksamhetsutvecklare inom digital kommunikation",
+   "employer": "Arbetsgivarverket",
+   "employer_url": "https://www.Arbetsgivarverket.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T08:30:23",
+   "deadline": "2027-01-13",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "k1Nx_auG_sNh",
+    "label": "Informatörer, kommunikatörer och PR-specialister",
+    "legacy_ams_taxonomy_id": "2432"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.arbetsgivarverket.se/om-oss/jobba-hos-oss/lediga-jobb?rmpage=job&rmjob=110&utm_medium=talentech_publishing&utm_source=jobtip",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31895188",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Vill du vara med och utveckla framtidens digitala kommunikation? \nVi söker en erfaren kommunikatör som vill driva Arbetsgivarverkets digitala kommunikationsutveckling med särskilt fokus på webbprojekt, lärplattformar och smartare användning av digitala verktyg och AI. \nArbetsgivarverket är statlig sektors arbetsgivarorganisation och en av regeringens myndigheter. Våra medlemmar är regeringens myndigheter och privata arbetsgivare med anknytning till det statliga området. Tillsammans utvecklar och samordnar vi arbetsgivarpolitik i statlig sektor och tecknar centrala kollektivavtal för cirka 320 000 anställda. \nTjänsten är placerad på kommunikationsenheten och har ett verksamhetsövergripande uppdrag. Du arbetar nära kollegor i hela organisationen för att utveckla kommunikationen, effektivisera arbetssätt och skapa större medlems- och verksamhetsnytta. Projekt som rör webbutveckling utvecklar du i nära samarbete med webbansvarig. \nArbetsuppgifter \nHos oss får du en nyckelroll i att utveckla våra digitala kanaler, effektivisera kommunikationsflöden och skapa mer målgruppsanpassade och användarvänliga lösningar. Du driver utvecklingsinsatser utifrån verksamhetens behov, med varierande uppdrag som spänner från webbprojekt och digitalt lärande till utveckling av kommunikationsflöden och digitala mötesformer. \nI rollen kommer du att: \nOptimera användningen av våra digitala verktyg och AI-lösningar för att effektivisera kommunikationsarbetet, förbättra arbetsflöden och skapa större verksamhetsnytta. \nUtveckla vår datadrivna kommunikation genom analys, uppföljning och visualisering av resultat som stöd för utveckling och beslut. \nUtveckla våra digitala utbildningserbjudanden och lärplattformar med fokus på kommunikativt och pedagogiskt innehåll, användarupplevelse och tillgänglighet. \nArbeta med webbprojekt som förbättrar webbplatsernas innehåll, struktur, användarvänlighet och tillgänglighet utifrån målgruppernas behov.  \nDriva och samordna kommunikativa utvecklingsprojekt, från behovsanalys och kravställning till genomförande, uppföljning och vidareutveckling. \nUtveckla våra digitala mötesformer, exempelvis webbinarier och digitala möten, med fokus på tydlig kommunikation, pedagogik och tillgänglighet. \nStödja och utbilda kollegor i hur digitala verktyg och AI kan användas för att utveckla kommunikationen och effektivisera arbetet. \n\nKvalifikationer \nVi söker dig som har: \nAkademisk examen inom medie- och kommunikationsvetenskap, journalistik eller annan utbildning som arbetsgivaren bedömer som relevant för tjänsten. \nMinst fem års bred erfarenhet av strategiskt och operativt kommunikationsarbete. \nMinst tre års erfarenhet av att utveckla och förvalta webbplatser. \nGod förståelse för hur webbpubliceringssystem (CMS), lärplattformar (LMS) och medlemshanteringssystem (CRM) kan användas för att utveckla medlemsnyttan. \nErfarenhet av att projektleda kommunikativa utvecklingsprojekt, inklusive behovsanalys, kravställning, genomförande och uppföljning. \nPraktisk erfarenhet av att använda och implementera digitala verktyg och AI-lösningar för att utveckla och effektivisera kommunikationsflöden.  \nErfarenhet av datadriven analys och uppföljning av digital kommunikation. \nFlerårig erfarenhet av att vara skribent.  \nErfarenhet av digital produktutveckling, tjänstedesign, UX eller agila arbetssätt. \nKunskap om digital tillgänglighet, WCAG (Web Content Accessibility Guidelines), SEO (Search Engine Optimization) och GEO (Generative Engine Optimization). \nErfarenhet av webbanalys och verktyg som Google Analytics. \n\nDet är meriterande om du har: \nErfarenhet av att hålla utbildningar inom kommunikation. \nErfarenhet av arbete inom offentlig sektor. \nErfarenhet av arbete inom en arbetsgivar- eller arbetstagarorganisation. \n\nVi söker dig som är: \nUtvecklingsorienterad - har ett starkt driv att förbättra och förenkla. \nAnalytisk och kan identifiera behov, lösa problem och omsätta idéer till konkreta resultat. \nPedagogisk och har lätt för att förklara, inspirera och skapa förståelse för nya digitala möjligheter. \nRelationsskapande och har mycket god förmåga att samarbeta med andra. \nKreativ. \nOmvärldsorienterad och håller dig uppdaterad inom digital kommunikation och AI. \n\nOm anställningen \nAnställningen är en tillsvidareanställning. Vi tillämpar sex månaders provanställning.  \nArbetsgivarverkets värdegrund utgår från att medarbetarna är professionella, engagerade, proaktiva partners. Vi tillämpar ett inkluderande synsätt och eftersträvar mångfald ur alla aspekter. Arbetsgivarverkets kansli är beläget på Mäster Samuelsgatan 60 i Stockholm. \nLäs gärna mer om Arbetsgivarverket och vårt uppdrag på https://www.arbetsgivarverket.se/om-oss \nÄr du intresserad? \n \nHar du några frågor eller vill du veta mer om jobbet, kontakta kommunikationschef Elsa Saboonchi via e-post: elsa.saboonchi@arbetsgivarverket.se eller på telefon via växeln: 08-700 13 00. \nVälkommen att registrera din ansökan i vårt rekryteringsverktyg senast 13 januari 2027. Vi tar gärna emot samtal från dig som är intresserad av tjänsten men vi tackar nej till dig som säljer annonser och rekryteringstjänster.",
+   "scb_salary": {
+    "ssyk": "2432",
+    "occupation": "Informatörer, kommunikatörer och PR-specialister",
+    "sector": "statlig",
+    "sector_label": "statlig sektor",
+    "year": "2025",
+    "median": 47000,
+    "source": "SCB TAB5932",
+    "p10": 40500,
+    "p25": 43200,
+    "p75": 51300,
+    "p90": 56000,
+    "mean": 47700
+   }
+  },
+  {
+   "id": "31895169",
+   "title": "Teknisk Projektledare inom Systemutveckling – Försvarsindustrin",
+   "employer": "Eccera Professionals AB",
+   "employer_url": "https://www.eccera.com/",
+   "municipality": "Solna",
+   "region": "Stockholms län",
+   "published": "2026-12-23T08:27:43",
+   "deadline": "2027-01-22",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "UXKZ_3zZ_ipB",
+    "label": "Systemanalytiker och IT-arkitekter m.fl.",
+    "legacy_ams_taxonomy_id": "2511"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Cecilia Jorman",
+     "description": null,
+     "email": "cecilia.jorman@eccera.com",
+     "telephone": "+46734159375",
+     "contact_type": "Talent Acquisition Specialist"
+    }
+   ],
+   "apply_url": "https://apply.recman.page/job_post.php?id=496922&apply_only&sub_id=1227&path=ams",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31895169",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Vi är specialister på bemanning och konsulttjänster inom IT och teknik – från lovande talanger och konsulter med bred kompetens till erfarna specialister med djup expertis.\nFör dig som kandidat innebär vi en trygg partner som erbjuder spännande uppdrag, personlig utveckling och nära kontakt med våra rådgivare. Vi ser till att du får rätt uppdrag för din kompetens och dina ambitioner – alltid med människan i centrum.\nFör våra kunder betyder det att vi är en pålitlig leverantör som snabbt kan matcha rätt kompetens med rätt behov. Utöver vår egen starka konsultorganisation har vi även ett utökat partnernätverk, vilket gör att vi kan erbjuda ännu större flexibilitet och bredd i leveransen.\nSamarbete och kvalitet präglar allt vi gör, och våra kärnvärden sammanfattas i vårt löfte: Empowering the Nordics through people.\nEccera har 300 anställda och kontor i Stockholm, Göteborg, Malmö och Linköping. Vi är medlem i Almega Kompetensföretagen och följer deras tecknade kollektivavtal med Unionen.\nVill du vara med och utveckla och effektivisera arbetssätt inom mjukvaruutveckling i en tekniskt avancerad verksamhet? Har du erfarenhet av att leda komplexa systemutvecklingsprojekt och ett intresse för DevOps, automatisering och moderna utvecklingsmiljöer? Då kan detta vara nästa utmaning för dig!\nEccera söker nu en erfaren teknisk projektledare till ett spännande uppdrag hos vår kund inom försvarsindustrin. Du kommer att ha en central roll i ett större utvecklingsinitiativ med fokus på att modernisera och effektivisera arbetssätt, verktyg och processer inom systemutveckling.\nI rollen arbetar du nära utvecklingsteam, tekniska specialister och olika delar av organisationen för att driva förbättringar inom mjukvaruutveckling. Det kan exempelvis handla om att utveckla arbetssätt inom DevOps, förbättra utvecklingsmiljöer, effektivisera bygg- och integrationsprocesser samt införa automatiserade tester och AI-stödda utvecklingsverktyg. Du ansvarar för att samordna arbetet mellan olika team, driva förändringsinitiativ och säkerställa att förbättringarna skapar långsiktigt värde för verksamheten.\nSom konsult på Eccera får du en trygg anställning och samlar på dig värdefull arbetslivserfarenhet på uppdrag hos våra kunder. Din konsultchef stöttar dig i din utveckling där du hela tiden fyller på med nya erfarenheter och kunskaper. En utmärkt möjlighet att göra karriär.\nDitt uppdrag\nDu kommer bland annat att:\nLeda och driva tekniska projekt med inriktning mot systemutveckling och förbättring av utvecklingsprocesser.\nPlanera, koordinera och följa upp aktiviteter mellan flera utvecklingsteam och tekniska funktioner.\nDriva förbättringar av arbetssätt, verktyg och rutiner inom mjukvaruutveckling och DevOps.\nSamordna initiativ kopplade till CI/CD, automatisering, utvecklingsmiljöer och integrationsprocesser.\nBidra till införandet av nya tekniker och arbetssätt, exempelvis AI-stödd mjukvaruutveckling.\nHantera projektberoenden, risker och resurser samt säkerställa framdrift och leverans.\nSamarbeta med tekniska specialister, utvecklingsteam och ledning för att skapa effektiva och hållbara lösningar.\nSäkerställa att utvecklingsinitiativ genomförs med hänsyn till verksamhetens pågående leveranser och åtaganden.\n\nVi ser att du har:\nMinst 9 års relevant erfarenhet av projektledning, gärna med inriktning mot systemutveckling.\nErfarenhet av att leda komplexa tekniska projekt med flera involverade team och intressenter.\nGod förståelse för systemutvecklingsprocesser och moderna arbetssätt inom mjukvaruutveckling.\nKunskap om CI/CD, DevOps och hur utvecklingsteam arbetar med automatisering och kontinuerliga förbättringar.\nErfarenhet av att driva förändringsarbete och implementera nya verktyg, processer eller arbetssätt.\nFörmåga att koordinera tekniska team och skapa struktur i komplexa utvecklingsmiljöer.\nGod kommunikativ förmåga och vana att samarbeta med både tekniska specialister och verksamhetsrepresentanter.\nFörmåga att arbeta självständigt, ta ansvar och driva projekt framåt.\nMycket goda kunskaper i svenska och engelska.\n\nMeriterande erfarenheter\nStorskalig systemutveckling eller mjukvaruintensiv produktutveckling.\nFörsvarsindustrin, flygindustrin eller annan verksamhet med höga krav på kvalitet och säkerhet.\nAI-stödd mjukvaruutveckling och införande av AI-baserade utvecklingsverktyg.\nUtvecklingsinfrastruktur, automatiserade tester och bygg- och integrationsprocesser.\nFörbättringsarbete inom DevOps-team eller andra agila utvecklingsorganisationer.\n\nErfarenhet av att driva tekniska förändringsinitiativ över flera organisatoriska enheter.\n\n\nSäkerhetsprövning\nTjänsten är placerad i säkerhetsklass och en säkerhetsprövning kommer därför att genomföras innan anställning.\nVem är du?\nVi söker dig som är strukturerad, kommunikativ och lösningsorienterad med ett stort intresse för teknik och systemutveckling. Du trivs i en roll där du får kombinera projektledning med teknisk förståelse och där du arbetar nära utvecklingsteam för att förbättra processer och arbetssätt. Du är van vid att hantera många kontaktytor, skapa goda samarbeten och driva förändring i komplexa organisationer. Som person är du självgående, initiativtagande och har förmågan att skapa framdrift även när flera team och intressenter är involverade.\nVad vi erbjuder\nPå Eccera får du de verktyg du behöver för att nå dina mål. Vi erbjuder alla våra konsulter kvalificerade utbildningar och certifieringar inom den senaste tekniken. Vi sätter stort värde på att våra medarbetare hela tiden ska fortsätta att utvecklas. Därför erbjuder vi dig möjligheten att lägga upp en individuell utbildningsplan, där vi bekostar såväl studiematerial som själva certifieringarna. Under din utveckling kommer vi matcha din kompetens mot rätt uppdrag i takt med att du avancerar.",
+   "scb_salary": {
+    "ssyk": "2511",
+    "occupation": "Systemanalytiker och IT-arkitekter m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 60000,
+    "source": "SCB TAB5932",
+    "p10": 43800,
+    "p25": 52500,
+    "p75": 70900,
+    "p90": 81300,
+    "mean": 62300
+   }
+  },
+  {
+   "id": "31895057",
+   "title": "BI- och integrationsansvarig till Strukton Rail",
+   "employer": "Strukton Rail Aktiebolag",
+   "employer_url": "https://jobb.strukton.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T08:09:41",
+   "deadline": "2027-01-31",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://jobb.strukton.se/jobs/8266223-bi-och-integrationsansvarig-till-strukton-rail/applications/new?promotion=2360287-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31895057",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Engagerad ledare till vårt nya affärssystem\nNu tar vi nästa steg för att öka nyttan med vår digitalisering genom att koppla informationsflöden och ge beslutsfattare tillgång till mer relevanta analyser. Det ger dig och oss fantastiska möjligheter att jobba automatiserat och mer effektivt - en dröm för oss IT-människor!\nHos oss blir du den viktiga länken mellan medarbetarna och leverantörerna. Du får stort handlingsutrymme redan från start, både i din roll som BI- och Integration manager. Du ingår i ett litet serviceinriktat team där alla kollegor jobbar både operativt och strategiskt.\nInformations- och IT-säkerhet är mycket viktigt hos oss eftersom våra kunder hanterar samhällskritisk verksamhet. I rollen ansvarar du för utveckling och förvaltning av våra IT-system. Du leder och följer upp arbetet med våra leverantörer och stödjer Struktons verksamhet i både Sverige och Danmark. Du kommer förvärva stor insikt om företagets processer och informationsflöden vilket kan skapa ytterligare karriärvägar för dig.\nVad är skillnaden mellan oss och andra?\nVi kan inte veta säkert, men vi vet att här hos oss hjälper vi och lär av varandra och att du redan från start får förtroendet att ta ansvar och bidra med det du kan. Vi tycker väldigt mycket om det vi gör och som Sveriges största privata järnvägsentreprenör vill vi att det ska märkas både i och utanför spåret.\nVarför välja Strukton?\nVi jobbar hållbart och har en bra balans mellan jobb och fritid. Vår värdegrund RÄLS; Respekt, Ärlighet, Lita på och Säkerhet, genomsyrar allt vi gör. Som anställd hos oss får du föräldralön vid föräldraledighet, friskvårdsbidrag, arbetstidsförkortning, täckta sjukvårdskostnader inom högkostnadsskyddet, rabatter via vår förmånsportal och pensionsrådgivning. Vi vill att du ska ha en bra chef, därför rekryterar vi chefer som är modiga, engagerade, kommunikativa och agerar som förebilder. Att du utvecklas med oss är också viktigt, därför satsar vi mycket på kompetensutveckling och erbjuder både interna och externa utbildningar.\nFör att kunna leverera och känna att du är på rätt plats\nVi vill att du har eftergymnasial utbildning inom IT, digitalisering eller motsvarande. Du har erfarenhet av business intelligence och/eller integration i affärskritiska IT-system. Du är trygg i dig själv och har troligtvis mer än 10 års arbetslivserfarenhet. Du är prestigelös, tar ansvar och gillar utmaningar. Du har förmåga att hantera komplexa frågeställningar och kommunicerar flytande i tal och skrift på svenska och engelska\nLåter det här som du?\nVänta inte med att skicka in din ansökan, vi intervjuar löpande och du kan komma att erbjudas tjänsten innan sista ansökningsdag den 31 Januari.\nInnan anställning kommer slutkandidat att genomgå en hälsoundersökning och kan även komma att säkerhetsprövas för placering i säkerhetsklass.\nHar du frågor är du varmt välkommen att höra av dig till rekryterande chef Richard Wenell på richard.wenell@strukton.se, eller till våra fackliga parter, SACO-TJ: tj@strukton.se, Unionen: unionen.vastberga@strukton.se, SEKO: sekoklubb2015@strukton.se.\nVi hörs!",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31894827",
+   "title": "AI-verksamhetsutvecklare till Prima Arbetsliv",
+   "employer": "Prima Vård Sverige AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T06:30:03",
+   "deadline": "2027-01-17",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [
+     {
+      "weight": 10,
+      "concept_id": "fUJp_V4d_ueo",
+      "label": "Verksamhetsutvecklare",
+      "legacy_ams_taxonomy_id": "7695"
+     }
+    ],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Mandus Frykman",
+     "description": null,
+     "email": "mandus@primaarbetsliv.se",
+     "telephone": "0706334325",
+     "contact_type": "Vd"
+    }
+   ],
+   "apply_url": "https://www.recruto.se/apps/listings/view/id/98769/tracking/5",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31894827",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Vill du få AI att göra verklig skillnad i vardagen för psykologer, företagssköterskor, företagsläkare, specialistkonsulter och administratörer? Prima Arbetsliv söker en AI-verksamhetsutvecklare för ett sexmånadersprojekt med start i april 2027.\n \nPrima Arbetsliv består av åtta bolag inom företagshälsa och specialiserade arbetsmiljö- och hälsotjänster, med cirka 120 medarbetare i Stockholm, Malmö, Jönköping, Kronoberg och Skaraborg. Vi är en del av Prima Vård. Vårt mål är att under 2027 ytterligare utveckla vår förmåga att använda AI i arbetet, och vi vill ha med alla medarbetare på den resan. Nu söker vi dig som vill leda det arbetet tillsammans med oss.\n \nUppdraget\nDu blir vår interna kraft för AI i arbetet. Du kartlägger behov, utbildar och bygger gemensamma arbetssätt, och du stödjer vd:arna i bolagen, som äger frågan i sina verksamheter. Arbetet är verksamhetsnära och utgår alltid från verksamheternas behov. Du reser till våra bolag och möter medarbetare som befinner sig på allt från nybörjarnivå till mer erfarna. I uppdraget ingår att:\nkartlägga hur olika yrkesgrupper arbetar och var AI kan göra störst nytta\nutbilda och stötta medarbetare och chefer, i grupp och individuellt\nbygga gemensamma AI-stödda arbetssätt, mallar och verktyg som kan användas i flera bolag\nbidra till en hållbar och säker struktur för hur vi använder AI, i nära samarbete med koncernens centrala IT\nfölja upp vad satsningen ger och lämna över arbetssätten så att de lever vidare efter projektet\nDu rapporterar till vd för Prima Arbetsliv och arbetar nära koncernens centrala IT och våra verksamheter.\n \nVem vi söker\nDu använder AI-verktyg i vardagen och har lätt för att visa andra hur de kan göra detsamma. Vi tror att du har:\ngod praktisk vana av generativ AI, till exempel Claude, ChatGPT eller Copilot, och förståelse för hur verktygen kan kopplas till befintliga system och dokument\nerfarenhet av verksamhetsutveckling, digitalisering, systemutveckling eller liknande\npedagogisk förmåga och erfarenhet av att utbilda, leda workshops eller stötta människor i förändring\nförståelse för informationssäkerhet och hantering av personuppgifter\ngod förmåga att uttrycka dig på svenska i tal och skrift\nDet är meriterande om du har erfarenhet av vård, hälsa eller tjänsteföretag.\n \nSom person är du nyfiken, självgående och lyhörd. Du trivs med att arbeta i många olika miljöer och med människor som har olika förkunskaper. Du ser möjligheter men har respekt för att förändring tar tid.\n \nVad vi erbjuder\nEtt uppdrag där du får bygga från grunden i åtta bolag och se resultatet av ditt arbete.\nMandat och nära stöd från vd för Prima Arbetsliv, och vd:ar som vill driva frågan i sina bolag.\nKollegor med djup kunskap om arbetsliv och hälsa och med olika vana av AI – från nyfikna nybörjare till vana användare.\nEtt tydligt avgränsat projekt på sex månader, med möjlighet till förlängning.\nPraktisk information och ansökan\nAnställningsform: projektanställning i sex månader, med möjlighet till förlängning\nTillträde: 1 april 2027 eller enligt överenskommelse\nArbetsgivare: Prima Arbetsliv\nPlacering: Stockholm. Distansarbete är möjligt efter överenskommelse, och arbetet innebär resor till våra verksamheter.\nSista ansökningsdag: 17 januari 2027. Vi gör urval löpande, så skicka gärna in din ansökan redan nu.\nAnsök med CV och ett kort personligt brev. Berätta gärna om ett exempel där du har hjälpt andra att börja använda AI eller ett nytt arbetssätt.\n \nVälkommen med din ansökan! Har du frågor om tjänsten är du välkommen att kontakta Mandus Frykman, vd för Prima Arbetsliv, på mandus@primaarbetsliv.se.",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 56900,
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
+   }
+  },
+  {
+   "id": "31894498",
+   "title": "Stödpedagog till gruppbostäder LSS Norra innerstaden",
+   "employer": "Stockholms kommun",
+   "employer_url": "http://www.stockholm.se/Arbete/Lediga-jobb-och-praktik/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T00:00:03",
+   "deadline": "2027-02-07",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast och rörlig lön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "BWwk_fYX_S5B",
+    "label": "Behandlingsassistenter och socialpedagoger m.fl.",
+    "legacy_ams_taxonomy_id": "3411"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Hamid Ataie, Kommunal, äldreomsorgsverksamhet",
+     "description": null,
+     "email": "hamid.ataie@stockholm.se",
+     "telephone": "076-1210505",
+     "contact_type": null
+    },
+    {
+     "name": "Rebecca Johansson",
+     "description": null,
+     "email": "rebecca.johansson@stockholm.se",
+     "telephone": null,
+     "contact_type": null
+    }
+   ],
+   "apply_url": "https://stockholmsstad.varbi.com/se/what:job/jobID:998632/type:job/where:125/apply:1",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31894498",
+   "keywords": [
+    "stödpedagog"
+   ],
+   "description": "Stockholm – vår huvudstad med miljoner drömmar, förväntningar och ambitioner. Vi jobbar för alla som lever här idag och i framtiden. Nu söker vi dig som vill tänka stort, nytt och annorlunda med oss – för stockholmarna.\nNorra innerstadens stadsdelsområde består av de centrala delarna av Stockholm, Norrmalm och Östermalm. Här arbetar vi för att ge våra 155 000 invånare den bästa verksamheten inom bland annat förskola, socialtjänst, äldreomsorg och stadsutveckling. Vi välkomnar dig som vill vara med och göra skillnad för invånarna i Norra innerstaden.\nVälkommen till oss\nNorra innerstadens område LSS utförare utför insatser enligt LSS. Vi utför insatser till vuxna personer med funktionsnedsättning. Vårt uppdrag är att erbjuda stöd och service utifrån den enskildes behov och önskemål och vi arbetar aktivt med att främja jämlikhet och full delaktighet i samhällslivet för brukarna. Vi utvecklar nu resursteamet i enhet 4 till nästa steg i vår pedagogiska resa och söker nu en stödpedagog till vår grupp!\nFör att trivas i Resursteamet behöver du uppskatta omväxling i arbetet då det krävs att du snabbt kan växla under arbetsdagen i planeringen. Då Resursteamets medarbetare även kommer täcka vid t.ex semester, behöver du vara bekväm med att schemat kan skilja sig mellan perioderna. Resursteamets medarbetare har i sitt grundschema tjänstgöring varannan helg, dag och kväll men förväntas vid exempelvis semesterperioder arbeta jourtjänstgöring vid behov.\nVi söker dig med hög arbetsmoral som vill vara med på vår resa mot att vara LSS-verksamheter i världsklass!\nVi erbjuder\nVi erbjuder dig ett meningsfullt och roligt arbete. Som medarbetare kommer du få en god introduktion till verksamheterna och en rolig resa i att bygga upp något nytt tillsammans med drivna kollegor. Vi erbjuder friskvårdsbidrag och andra förmåner. Läs mer om våra förmåner https://jobba.stockholm/formaner/\nDin roll\nI rollen som stödpedagog handleder och implementerar du pedagogiska arbetssätt och ansvarar för att det utvecklas i samarbete med ledningen. Du finns som bollplank för dina kollegor arbetsgruppen till att utveckla arbetssätt och handleda kollegor i att skriva genomförandeplaner. Kontinuerligt uppdaterar du dig kring pedagogisk och evidensbaserad kunskap och informerar arbetsgruppen kring detta. I arbetsuppgifterna ingår även att söka, sortera, inhämta och sprida fakta, information och nya rön av betydelse. Du ska även medverka i de dagliga arbetsuppgifterna på gruppbostaden. 25 % av arbetstiden är förlagd som stödpedagogstid och övriga 75 % arbetar du som stödassistent i resursteamet.\nArbetet i resursteamet innebär att stödja, motivera och tydliggöra vardagen för hyresgästerna samt ge omvårdnad och service utifrån hyresgästernas individuella behov. Arbetet innebär även samverkan med hyresgästens nätverk.\nI uppdraget förväntas att du är med i hyresgästens vardag och ger stöttning och aktiv handledning utifrån dennes behov. Det kan vara att delta i den enskildes fritidsaktiviteter såsom bada tillsammans med hyresgäst i badhus, besöka kyrkan/moskén, närvara på konsert, följa med på besök i djurpark eller träna på gym.\nDu förväntas också använda digitala verktyg i arbetet såsom framarbeta bildstöd, använda arbetsmejlen, hantera telefonkontakter samt läsa och skriva social dokumentation.\nDin kompetens och erfarenhet\nFör att vara aktuell för tjänst som stödpedagog i Resursteamet måste du uppfylla följande kompetenskrav:\nVi söker dig som har:\nStödpedagogsexamen från yrkeshögskolan 200 poäng\nHar arbetserfarenhet av grav och mycket grav IF samt i kombination med autism-spektrumet\nDu är simkunnig och är trygg i vatten\nDu kan uttrycka dig obehindrat på svenska i tal och skrift\nHar god erfarenhet av digitala verktyg, hjälpmedel och olika verksamhetssystem i dator\nDu kan cykla då du måste göra det flera gånger varje arbetspass\nDu har god fysik och gillar rörelse, kultur och fritidsaktiviteter\nDu har arbetat med bildstöd\n\nVi söker dig som är självgående och flexibel med god förmåga att hantera förändrade omständigheter. Du är noggrann och prestigelös i ditt arbetssätt och bjuder in till samarbete. Du är relationsskapande och arbetar utifrån att vi är varandras arbetsmiljö, bidrar aktivt till en lärande och trivsam arbetsmiljö.\nEn hälsning från din framtida chef\nRebecca Johansson heter jag och är kanske din blivande chef. Jag värdesätter ett gott samarbete, god kommunikation och förmåga att se till helheten. Mitt yrkesmål är att varje hyresgäst ska känna sig sedd. Hyresgästens drömmar, intressen och förmågor ska vara varje medarbetare ledstjärna i arbetet. Av mig kan du förvänta dig ett tillgängligt, tydligt och närvarande ledarskap. Min vision är att vi i enhet 4 alltid ska ha fokus på ständiga förbättringar och utveckling av våra verksamheter och vi ska alltid hålla en hög lägsta nivå. Målet är att enhet 4 ska vara LSS-verksamheter i världsklass och vi siktar alltid mot Mars! \nVarmt välkommen till enhet 4, en varm och glädjefylld arbetsplats!\nInför en eventuell anställning behöver du kunna uppvisa ett aktuellt utdrag från belastningsregister.\nStockholms stad arbetar med kompetensbaserad rekrytering som syftar till att se till varje persons kompetens och därmed motverka diskriminering.\nOm du går vidare i rekryteringsprocessen kommer du få lämna relevanta betyg och intyg samt, om aktuellt, ett registerutdrag från Polisen. Ladda inte upp detta i samband med att du ansöker.",
+   "scb_salary": {
+    "ssyk": "3411",
+    "occupation": "Behandlingsassistenter och socialpedagoger m.fl.",
+    "sector": "kommunal",
+    "sector_label": "kommunal sektor",
+    "year": "2025",
+    "median": 36600,
+    "source": "SCB TAB5932",
+    "p10": 32000,
+    "p25": 34100,
+    "p75": 39500,
+    "p90": 42200,
+    "mean": 37000
+   }
+  },
   {
    "id": "31893732",
    "title": "Praktikant/LIA inom rekrytering till Infuse Talent i Stockholm",
@@ -265,18 +1588,18 @@
    },
    "contacts": [
     {
-     "name": "Andreas Breidenskog",
-     "description": null,
-     "email": "andreas.breidenskog@vallentuna.se",
-     "telephone": "+46858785263",
-     "contact_type": "Systemförvaltare"
-    },
-    {
      "name": "Merete Salmeling",
      "description": null,
      "email": "merete.salmeling@vallentuna.se",
      "telephone": "+46858786147",
      "contact_type": "Chef Utvecklingsenheten"
+    },
+    {
+     "name": "Andreas Breidenskog",
+     "description": null,
+     "email": "andreas.breidenskog@vallentuna.se",
+     "telephone": "+46858785263",
+     "contact_type": "Systemförvaltare"
     }
    ],
    "apply_url": "https://web103.reachmee.com/ext/I017/662/main?site=2&validator=a8902bc2fa67733e80f0e7f45ffb7dcb&lang=SE&rmpage=job&rmjob=5282&utm_medium=talentech_publishing&utm_source=jobtip",
@@ -398,20 +1721,6 @@
    },
    "contacts": [
     {
-     "name": "Nicole Leiringer",
-     "description": null,
-     "email": "nicole.leiringer@stat-inst.se",
-     "telephone": "+46104536008",
-     "contact_type": "Facklig företrädare SEKO"
-    },
-    {
-     "name": "Atti Allerhed",
-     "description": null,
-     "email": "atti.allerhed@stat-inst.se",
-     "telephone": null,
-     "contact_type": "Kvalitetschef"
-    },
-    {
      "name": "Merja Aahtila",
      "description": null,
      "email": "merja.aahtila@stat-inst.se",
@@ -424,6 +1733,20 @@
      "email": "per.borgesson@stat-inst.se",
      "telephone": "+46104536092",
      "contact_type": "Facklig företrädare ST/OFR"
+    },
+    {
+     "name": "Nicole Leiringer",
+     "description": null,
+     "email": "nicole.leiringer@stat-inst.se",
+     "telephone": "+46104536008",
+     "contact_type": "Facklig företrädare SEKO"
+    },
+    {
+     "name": "Atti Allerhed",
+     "description": null,
+     "email": "atti.allerhed@stat-inst.se",
+     "telephone": null,
+     "contact_type": "Kvalitetschef"
     }
    ],
    "apply_url": "https://web103.reachmee.com/ext/I022/2035/main?site=7&validator=e8c8536dd1153698f91ebf7bfee20a29&lang=SE&rmpage=job&rmjob=6313&utm_medium=talentech_publishing&utm_source=jobtip",
@@ -1072,20 +2395,6 @@
    },
    "contacts": [
     {
-     "name": "Robert Modén",
-     "description": null,
-     "email": "robert.moden@skolverket.se",
-     "telephone": "08-52733328",
-     "contact_type": "Enhetschef"
-    },
-    {
-     "name": "Lee Gleichmann, Saco",
-     "description": null,
-     "email": null,
-     "telephone": "08-52733151",
-     "contact_type": null
-    },
-    {
      "name": "Cem Alpek",
      "description": null,
      "email": "cem.alpek@skolverket.se",
@@ -1100,10 +2409,24 @@
      "contact_type": null
     },
     {
+     "name": "Robert Modén",
+     "description": null,
+     "email": "robert.moden@skolverket.se",
+     "telephone": "08-52733328",
+     "contact_type": "Enhetschef"
+    },
+    {
      "name": "Camilla Douhan, Sveriges Lärare",
      "description": null,
      "email": null,
      "telephone": "08-52733680",
+     "contact_type": null
+    },
+    {
+     "name": "Lee Gleichmann, Saco",
+     "description": null,
+     "email": null,
+     "telephone": "08-52733151",
      "contact_type": null
     }
    ],
@@ -1163,18 +2486,18 @@
    },
    "contacts": [
     {
-     "name": "Charlotte   Sundquist",
-     "description": null,
-     "email": "charlotte.sundquist@sigtuna.se",
-     "telephone": null,
-     "contact_type": "Hr-partner inriktning rekrytering"
-    },
-    {
      "name": "Sebastian   Petersen",
      "description": null,
      "email": "sebastian.petersen@sigtuna.se",
      "telephone": null,
      "contact_type": "Områdeschef"
+    },
+    {
+     "name": "Charlotte   Sundquist",
+     "description": null,
+     "email": "charlotte.sundquist@sigtuna.se",
+     "telephone": null,
+     "contact_type": "Hr-partner inriktning rekrytering"
     },
     {
      "name": "Facklig   kontaktperson",
@@ -1184,7 +2507,7 @@
      "contact_type": "Se kommunens hemsida: www.sigtuna.se"
     }
    ],
-   "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=0ea20120-5199-4f56-8919-ffc6e32a77b7&publishCode=PB&TK=0c14d174-cdca-4e7c-be73-b8de42d22eee",
+   "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=0ea20120-5199-4f56-8919-ffc6e32a77b7&publishCode=PB&TK=aace6fc1-60dd-40a3-bd64-fe81ceda2182",
    "apply_email": null,
    "url": "https://arbetsformedlingen.se/platsbanken/annonser/31891676",
    "keywords": [
@@ -1841,13 +3164,6 @@
    },
    "contacts": [
     {
-     "name": "Victoria Greland, Seko",
-     "description": null,
-     "email": "victoria.greland@arbetsformedlingen.se",
-     "telephone": null,
-     "contact_type": null
-    },
-    {
      "name": "Ivan Cvitic",
      "description": null,
      "email": "ivan.cvitic@arbetsformedlingen.se",
@@ -1855,11 +3171,11 @@
      "contact_type": "Sektionschef"
     },
     {
-     "name": "Allexius Nikumaa Sundberg",
+     "name": "Helena Pettersson, Saco-S",
      "description": null,
-     "email": "allexius.nikumaa-sundberg@arbetsformedlingen.se",
+     "email": "helena.pettersson@arbetsformedlingen.se",
      "telephone": null,
-     "contact_type": "Rekryteringspartner"
+     "contact_type": null
     },
     {
      "name": "Mari Jehrlander",
@@ -1869,16 +3185,23 @@
      "contact_type": "Rekryteringskonsult"
     },
     {
-     "name": "Camilla Veide, ST",
+     "name": "Victoria Greland, Seko",
      "description": null,
-     "email": "camilla.veide@arbetsformedlingen.se",
+     "email": "victoria.greland@arbetsformedlingen.se",
      "telephone": null,
      "contact_type": null
     },
     {
-     "name": "Helena Pettersson, Saco-S",
+     "name": "Allexius Nikumaa Sundberg",
      "description": null,
-     "email": "helena.pettersson@arbetsformedlingen.se",
+     "email": "allexius.nikumaa-sundberg@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": "Rekryteringspartner"
+    },
+    {
+     "name": "Camilla Veide, ST",
+     "description": null,
+     "email": "camilla.veide@arbetsformedlingen.se",
      "telephone": null,
      "contact_type": null
     }
@@ -2007,11 +3330,11 @@
    },
    "contacts": [
     {
-     "name": "Ivan Cvitic",
+     "name": "Mari Jehrlander",
      "description": null,
-     "email": "ivan.cvitic@arbetsformedlingen.se",
+     "email": "mari.jehrlander@adecco.se",
      "telephone": null,
-     "contact_type": "Sektionschef"
+     "contact_type": "Rekryteringskonsult"
     },
     {
      "name": "Allexius Nikumaa Sundberg",
@@ -2021,11 +3344,18 @@
      "contact_type": "Rekryteringspartner"
     },
     {
-     "name": "Mari Jehrlander",
+     "name": "Victoria Greland, Seko",
      "description": null,
-     "email": "mari.jehrlander@adecco.se",
+     "email": "victoria.greland@arbetsformedlingen.se",
      "telephone": null,
-     "contact_type": "Rekryteringskonsult"
+     "contact_type": null
+    },
+    {
+     "name": "Ivan Cvitic",
+     "description": null,
+     "email": "ivan.cvitic@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": "Sektionschef"
     },
     {
      "name": "Camilla Veide, ST",
@@ -2038,13 +3368,6 @@
      "name": "Helena Pettersson, Saco-S",
      "description": null,
      "email": "helena.pettersson@arbetsformedlingen.se",
-     "telephone": null,
-     "contact_type": null
-    },
-    {
-     "name": "Victoria Greland, Seko",
-     "description": null,
-     "email": "victoria.greland@arbetsformedlingen.se",
      "telephone": null,
      "contact_type": null
     }
@@ -2105,20 +3428,6 @@
    },
    "contacts": [
     {
-     "name": "Helena Åman",
-     "description": null,
-     "email": "helena.aman@solna.se",
-     "telephone": "08-7461380",
-     "contact_type": null
-    },
-    {
-     "name": "Vision, Annika Engberg Lordin",
-     "description": null,
-     "email": null,
-     "telephone": "08-7461145",
-     "contact_type": null
-    },
-    {
      "name": "Kommunal, Jeanette Hjalmarsson",
      "description": null,
      "email": null,
@@ -2126,10 +3435,24 @@
      "contact_type": null
     },
     {
+     "name": "Helena Åman",
+     "description": null,
+     "email": "helena.aman@solna.se",
+     "telephone": "08-7461380",
+     "contact_type": null
+    },
+    {
      "name": "Akademikerförbundet SSR",
      "description": null,
      "email": "ssr@solna.se",
      "telephone": null,
+     "contact_type": null
+    },
+    {
+     "name": "Vision, Annika Engberg Lordin",
+     "description": null,
+     "email": null,
+     "telephone": "08-7461145",
      "contact_type": null
     }
    ],
@@ -2472,17 +3795,17 @@
    },
    "contacts": [
     {
-     "name": "Katarina Barter",
-     "description": null,
-     "email": "katarina.barter@haninge.se",
-     "telephone": null,
-     "contact_type": null
-    },
-    {
      "name": "Fackliga företrädare kontaktas via växeln",
      "description": null,
      "email": null,
      "telephone": "08-6067000",
+     "contact_type": null
+    },
+    {
+     "name": "Katarina Barter",
+     "description": null,
+     "email": "katarina.barter@haninge.se",
+     "telephone": null,
      "contact_type": null
     }
    ],
@@ -3026,17 +4349,17 @@
    },
    "contacts": [
     {
-     "name": "Fackliga representanter via kommunens växel",
-     "description": null,
-     "email": null,
-     "telephone": "0858169000",
-     "contact_type": null
-    },
-    {
      "name": "Walid Ahmed",
      "description": null,
      "email": null,
      "telephone": "0851832114",
+     "contact_type": null
+    },
+    {
+     "name": "Fackliga representanter via kommunens växel",
+     "description": null,
+     "email": null,
+     "telephone": "0858169000",
      "contact_type": null
     }
    ],
@@ -3621,18 +4944,18 @@
      "contact_type": null
     },
     {
-     "name": "Eva Björklind",
-     "description": null,
-     "email": "eva.bjorklind@stockholm.se",
-     "telephone": "08-50810360",
-     "contact_type": "Områdeschef"
-    },
-    {
      "name": "Michaela Martinez Ekman",
      "description": null,
      "email": "michaela.martinez.ekman@stockholm.se",
      "telephone": null,
      "contact_type": null
+    },
+    {
+     "name": "Eva Björklind",
+     "description": null,
+     "email": "eva.bjorklind@stockholm.se",
+     "telephone": "08-50810360",
+     "contact_type": "Områdeschef"
     },
     {
      "name": "Katarina Råhlin",
@@ -3934,17 +5257,10 @@
    },
    "contacts": [
     {
-     "name": "Karin Wrannvik, Ledarna",
+     "name": "Christian Juntunen, Vision",
      "description": null,
      "email": null,
-     "telephone": "076-1290750",
-     "contact_type": null
-    },
-    {
-     "name": "Charlotte Andersson, Kommunal",
-     "description": null,
-     "email": null,
-     "telephone": "08-50822833",
+     "telephone": "076-1222328",
      "contact_type": null
     },
     {
@@ -3955,18 +5271,18 @@
      "contact_type": null
     },
     {
-     "name": "Dick Morén, Saco",
-     "description": null,
-     "email": null,
-     "telephone": "08-50840622",
-     "contact_type": null
-    },
-    {
      "name": "AnneCharlotte Persson",
      "description": null,
      "email": "annecharlotte.persson@stockholm.se",
      "telephone": "08-50822565",
      "contact_type": "områdeschef och rekryterande chef"
+    },
+    {
+     "name": "Charlotte Andersson, Kommunal",
+     "description": null,
+     "email": null,
+     "telephone": "08-50822833",
+     "contact_type": null
     },
     {
      "name": "Daniel Gyllendahl",
@@ -3976,10 +5292,17 @@
      "contact_type": "rekryteringskonsult"
     },
     {
-     "name": "Christian Juntunen, Vision",
+     "name": "Karin Wrannvik, Ledarna",
      "description": null,
      "email": null,
-     "telephone": "076-1222328",
+     "telephone": "076-1290750",
+     "contact_type": null
+    },
+    {
+     "name": "Dick Morén, Saco",
+     "description": null,
+     "email": null,
+     "telephone": "08-50840622",
      "contact_type": null
     }
    ],
@@ -4936,20 +6259,6 @@
      "contact_type": "Biträdande kanslichef"
     },
     {
-     "name": "Karin   Hallström Norberg",
-     "description": null,
-     "email": null,
-     "telephone": "+46105629171",
-     "contact_type": "ST"
-    },
-    {
-     "name": "Anna   Segerstedt",
-     "description": null,
-     "email": null,
-     "telephone": "+46105629038",
-     "contact_type": "Sektionschef"
-    },
-    {
      "name": "Sofia   Ask",
      "description": null,
      "email": null,
@@ -4957,11 +6266,25 @@
      "contact_type": "Polisförbundet"
     },
     {
+     "name": "Karin   Hallström Norberg",
+     "description": null,
+     "email": null,
+     "telephone": "+46105629171",
+     "contact_type": "ST"
+    },
+    {
      "name": "Henrik   Lundin",
      "description": null,
      "email": null,
      "telephone": "+46105629172",
      "contact_type": "Saco-S"
+    },
+    {
+     "name": "Anna   Segerstedt",
+     "description": null,
+     "email": null,
+     "telephone": "+46105629038",
+     "contact_type": "Sektionschef"
     }
    ],
    "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=a6bf7e0b-dfeb-488a-9456-1ca35c9f7b85&publishCode=PB&TK=a1e993a8-775f-4a96-820d-b5d0d7eaf87f",
@@ -5110,13 +6433,6 @@
    },
    "contacts": [
     {
-     "name": "Marie Sterneborg, Kommunal",
-     "description": null,
-     "email": null,
-     "telephone": "08-50806016",
-     "contact_type": null
-    },
-    {
      "name": "Laila Bergmark, Kommunal",
      "description": null,
      "email": null,
@@ -5129,6 +6445,13 @@
      "email": null,
      "telephone": "08-50806026",
      "contact_type": "Enhetschef"
+    },
+    {
+     "name": "Marie Sterneborg, Kommunal",
+     "description": null,
+     "email": null,
+     "telephone": "08-50806016",
+     "contact_type": null
     }
    ],
    "apply_url": "https://stockholmsstad.varbi.com/se/what:job/jobID:1003943/type:job/where:125/apply:1",
@@ -5443,17 +6766,17 @@
    },
    "contacts": [
     {
-     "name": "Erik Klippmark, Vision",
-     "description": null,
-     "email": "vision@alvkarleby.se",
-     "telephone": null,
-     "contact_type": null
-    },
-    {
      "name": "Eva Gustavsson",
      "description": null,
      "email": "eva.gustavsson@alvkarleby.se",
      "telephone": "026-83209",
+     "contact_type": null
+    },
+    {
+     "name": "Erik Klippmark, Vision",
+     "description": null,
+     "email": "vision@alvkarleby.se",
+     "telephone": null,
      "contact_type": null
     }
    ],
@@ -5927,185 +7250,6 @@
     "ssyk": "1290",
     "error": "yrkeskoden finns inte i SCB-tabellen",
     "occupation": "Övriga administrations- och servicechefer"
-   }
-  },
-  {
-   "id": "31876587",
-   "title": "Senior Delprojektledare Transaktionsövervakning Bank Liv",
-   "employer": "Avaron AB",
-   "employer_url": "https://jobs.avaron.se",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-12-19T08:14:03",
-   "deadline": "2026-12-22",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "Qo7p_wjf_gtv",
-    "label": "Lednings- och organisationsutvecklare",
-    "legacy_ams_taxonomy_id": "2421"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [
-     {
-      "weight": 10,
-      "concept_id": "zSLA_vw2_FXN",
-      "label": "Svenska",
-      "legacy_ams_taxonomy_id": "502"
-     }
-    ],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://jobs.avaron.se/jobs/8914701-senior-delprojektledare-transaktionsovervakning-bank-liv/applications/new?promotion=2351827-arbetsformedlingen",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31876587",
-   "keywords": [
-    "verksamhetsutvecklare"
-   ],
-   "description": "Om företaget\nHos Avaron får du tryggheten i en fast anställning kombinerat med variationen av att arbeta ute hos olika kunder. Vi tillsätter specialister inom allt från teknik, IT och industri till projektledning och affärsstöd – och oavsett uppdrag har du en konsultchef som finns där för dig och din utveckling.\nOm rollen\nNya AMLR-krav ska omsättas till genomförbara processer, verksamhetskrav och prioriterade leveranser inom bank och liv. Här möts regelefterlevnad och praktisk genomförbarhet, och ditt arbete påverkar hur prioriteringarna görs.\nArbetet är tvärfunktionellt och sker tillsammans med verksamhet, IT, juridik, informationshantering och berörda bolag. Det bedrivs metodiskt och riskbaserat, med tydligt fokus på att säkra regelefterlevnad inom projektets scope.\nArbetsuppgifterDu leder arbetsströmmen och prioriterar epics, aktiviteter och beslut.\nDu samordnar krav- och lösningsarbetet inom transaktionsövervakning och rapportering.\nDu ser till att verksamhet, IT, juridik och berörda bolag samarbetar.\nDu identifierar gap i processer, data, kontroller och systemstöd.\nDu hanterar beroenden till KYC, screening, informationshantering och FIU-rapportering.\nDu följer upp leveranser, risker, beslut och eskaleringar.\nKravErfarenhet av att leda större förändringsleveranser inom bank eller finansiell verksamhet.\nGod kunskap om AML/CFT-processer och transaktionsövervakning.\nErfarenhet av att samordna verksamhetskrav, data- och systemfrågor och processförändringar.\nFörmåga att prioritera och driva arbete inom fastställd tidsram.\nStark kommunikativ förmåga och vana att samarbeta med seniora intressenter.\nErfarenhet från bank, försäkring eller annan reglerad finansiell verksamhet.\nGod förståelse för AML-risker och den allmänna riskbedömningens roll i utformningen av kontroller.\nGod förmåga att samarbeta med verksamhet, IT och juridik.\nVana att arbeta i komplexa förändringsinitiativ med flera intressenter och beroenden.\nFörmåga att dokumentera beslut, krav, risker och öppna frågor på ett tydligt och strukturerat sätt.\nFörmåga att snabbt sätta sig in i regelkrav och omsätta dem till praktiskt genomförbara lösningar.\nMycket god svenska i tal och skrift.\nMeriterandeErfarenhet av FIU-rapportering eller utredning av misstänkta transaktioner.\nErfarenhet av scenariobaserad övervakning, riskindikatorer eller alert-hantering.\nErfarenhet av AMLR eller motsvarande regelverksimplementering.\nErfarenhet från både bank och liv.\nVi erbjuderFast anställning hos Avaron AB\nTjänstepension\nFriskvårdsbidrag på 5 000 kr per år\nAnsökan\nVi tillsätter löpande – sök gärna så snart du kan.",
-   "scb_salary": {
-    "ssyk": "2421",
-    "occupation": "Lednings- och organisationsutvecklare",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 56900,
-    "source": "SCB TAB5932",
-    "p10": 39300,
-    "p25": 47100,
-    "p75": 70600,
-    "p90": 88500,
-    "mean": 62000
-   }
-  },
-  {
-   "id": "31876583",
-   "title": "Senior Delprojektledare KYC/Kundrisk",
-   "employer": "Avaron AB",
-   "employer_url": "https://jobs.avaron.se",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-12-19T08:06:07",
-   "deadline": "2026-12-22",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "Qo7p_wjf_gtv",
-    "label": "Lednings- och organisationsutvecklare",
-    "legacy_ams_taxonomy_id": "2421"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://jobs.avaron.se/jobs/8914705-senior-delprojektledare-kyc-kundrisk/applications/new?promotion=2351824-arbetsformedlingen",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31876583",
-   "keywords": [
-    "verksamhetsutvecklare"
-   ],
-   "description": "Om företaget\nHos Avaron får du tryggheten i en fast anställning kombinerat med variationen av att arbeta ute hos olika kunder. Vi tillsätter specialister inom allt från teknik, IT och industri till projektledning och affärsstöd – och oavsett uppdrag har du en konsultchef som finns där för dig och din utveckling.\nOm rollen\nNu ska AMLR-kraven inom kundkännedom, informationsdelning och riskklassificering omsättas i konkreta leveranser i bank och liv. Du är förändringsledare i projektet och tar arbetet från analys av kraven till prioriterade epics, beslutade lösningsförslag och en plan för genomförande i de berörda verksamheterna.\nDet här är en roll där du får forma hur krav och lösningar samordnas mellan verksamhet, IT och juridik, och där ditt arbete får synliga effekter på kundkännedomen i bank och liv.\nArbetsuppgifterDu leder arbetsströmmen och skapar en gemensam plan med prioriteringar och tydliga leveranser.\nDu omsätter AMLR-krav inom kundkännedom, informationsdelning och riskklassificering till aktiviteter och epics.\nDu samordnar verksamhet, IT, juridik och berörda bolag inom bank och liv.\nDu identifierar skillnader mellan nuläge och krav och föreslår riskbaserade åtgärder.\nDu driver beroenden, beslut, risker och eskaleringar.\nDu säkerställer att krav och lösningar samordnas med projektets övriga arbetsströmmar.\nKravErfarenhet av att leda en arbetsström, ett epic eller en större verksamhetsleverans.\nGod kunskap om KYC/kundkännedom och kundriskklassificering inom finansiell verksamhet.\nErfarenhet av regelverksdriven förändring.\nFörmåga att samordna flera intressenter och driva arbetet framåt även när alla svar inte finns från start.\nVana att prioritera leveranser utifrån risk, regelkrav och tidsplan.\nMeriterandeErfarenhet från både bank- och liv- och försäkringsverksamhet.\nErfarenhet av AML/CFT, gärna AMLR eller annan omfattande AML-regelverksimplementering.\nErfarenhet av informationsdelning, företagskundskännedom eller riskbedömning på kundnivå.\nErfarenhet av agilt arbetssätt, backloghantering och epic- och featurestyrning.\nVi erbjuderFast anställning hos Avaron AB\nTjänstepension\nFriskvårdsbidrag på 5 000 kr per år\nAnsökan\nVi tillsätter löpande – sök gärna så snart du kan.",
-   "scb_salary": {
-    "ssyk": "2421",
-    "occupation": "Lednings- och organisationsutvecklare",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 56900,
-    "source": "SCB TAB5932",
-    "p10": 39300,
-    "p25": 47100,
-    "p75": 70600,
-    "p90": 88500,
-    "mean": 62000
-   }
-  },
-  {
-   "id": "31875932",
-   "title": "Senior Processägare Transaktionsövervakning Bank",
-   "employer": "Avaron AB",
-   "employer_url": "https://jobs.avaron.se",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-12-18T17:03:41",
-   "deadline": "2026-12-22",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "Qo7p_wjf_gtv",
-    "label": "Lednings- och organisationsutvecklare",
-    "legacy_ams_taxonomy_id": "2421"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [
-     {
-      "weight": 10,
-      "concept_id": "zSLA_vw2_FXN",
-      "label": "Svenska",
-      "legacy_ams_taxonomy_id": "502"
-     }
-    ],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://jobs.avaron.se/jobs/8913938-senior-processagare-transaktionsovervakning-bank/applications/new?promotion=2351600-arbetsformedlingen",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31875932",
-   "keywords": [
-    "verksamhetsutvecklare"
-   ],
-   "description": "Om företaget\nHos Avaron får du tryggheten i en fast anställning kombinerat med variationen av att arbeta ute hos olika kunder. Vi tillsätter specialister inom allt från teknik, IT och industri till projektledning och affärsstöd – och oavsett uppdrag har du en konsultchef som finns där för dig och din utveckling.\nOm rollen\nNya AMLR-krav ska omsättas till processer som fungerar i praktiken. Du hjälper en bank att göra det för transaktionsövervakning, där regelefterlevnad, risk och kundpåverkan behöver vägas samman. Arbetet sker tvärfunktionellt med verksamhet, IT, juridik och informationshantering, med målet att leverera prioriterade delar i tid.\nRollen ger dig stort inflytande över hur ett komplext regelarbete blir till fungerande verksamhet.\nArbetsuppgifter\nDu beskriver och förankrar målbilden, processflöden, roller och ansvar inom transaktionsövervakning. Det gör du tillsammans med verksamheten, kravanalytiker, strömledare, IT och juridik.\nDu säkerställer att processförslagen stödjer relevanta AMLR-krav och bankens riskaptit.\nDu definierar kontrollpunkter, beslutsvägar, eskaleringar och uppföljning.\nDu bidrar till utformningen av processmått, uppföljning och operativ styrning.\nDu ser till att processförslagen fungerar i den löpande verksamheten och att förändringar kan förankras.\nKravErfarenhet av processansvar, processutveckling eller verksamhetsstyrning inom bank eller finansiell verksamhet.\nGod kunskap om AML/CFT och transaktionsövervakning.\nFörmåga att balansera regelkrav, risk, kundpåverkan och operativ genomförbarhet.\nErfarenhet av att skapa samsyn mellan verksamhet, kontrollfunktioner och IT.\nStark förmåga att fatta och förankra processrelaterade beslut.\nErfarenhet från bank, försäkring eller annan reglerad finansiell verksamhet.\nGod förståelse för AML-risker och den allmänna riskbedömningens roll i utformningen av kontroller.\nGod förmåga att samarbeta med verksamhet, IT och juridik.\nVana att arbeta i komplexa förändringsinitiativ med flera intressenter och beroenden.\nFörmåga att dokumentera beslut, krav, risker och öppna frågor på ett tydligt och strukturerat sätt.\nFörmåga att snabbt sätta sig in i regelkrav och omsätta dem till praktiskt genomförbara lösningar.\nMycket god svenska i tal och skrift.\nMeriterandeErfarenhet av operativ transaktionsövervakning och utredningsarbete.\nErfarenhet av FIU-rapportering, kontrollramverk eller intern uppföljning.\nErfarenhet av att etablera eller förändra processägarskap och processgovernance.\nKunskap om data- och systemberoenden inom AML-området.\nVi erbjuderFast anställning hos Avaron AB\nTjänstepension\nFriskvårdsbidrag på 5 000 kr per år\nAnsökan\nVi tillsätter löpande – sök gärna så snart du kan.",
-   "scb_salary": {
-    "ssyk": "2421",
-    "occupation": "Lednings- och organisationsutvecklare",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 56900,
-    "source": "SCB TAB5932",
-    "p10": 39300,
-    "p25": 47100,
-    "p75": 70600,
-    "p90": 88500,
-    "mean": 62000
    }
   },
   {
@@ -15079,138 +16223,6 @@
     "p75": 44700,
     "p90": 48000,
     "mean": 41600
-   }
-  },
-  {
-   "id": "31845020",
-   "title": "Teknisk produktföreträdare (TPF) inom Teknisk bevakning",
-   "employer": "Försvarsmakten",
-   "employer_url": "https://www.forsvarsmakten.se/",
-   "municipality": "Enköping",
-   "region": "Uppsala län",
-   "published": "2026-12-12T05:59:29",
-   "deadline": "2027-01-03",
-   "driving_license_required": true,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "cBBa_ngH_fCx",
-    "label": "Systemförvaltare m.fl.",
-    "legacy_ams_taxonomy_id": "2515"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://web103.reachmee.com/ext/I005/333/main?site=2&validator=a75fbd88f1b2a3a49de2af9c8b7bc228&lang=SE&rmpage=job&rmjob=51420&utm_medium=talentech_publishing&utm_source=jobtip",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31845020",
-   "keywords": [
-    "systemförvaltare"
-   ],
-   "description": "Som TPF i Försvarsmakten utgör du en viktig del till uppbyggnaden i ett framgångsrikt team, i en myndighet som är i stark tillväxt. Tillsammans med kompetenta och engagerade kollegor får du ansvar, utveckling och utmaning. Allt detta hos en arbetsgivare som uppmuntrar till balans i livet och god hälsa.\nOm enheten och verksamheten \nTeknik- och vidmakthållandekontor Ledningssystem (TVK Ledsyst) i Enköping och Stockholm består av ca 175 medarbetare på 7 avdelningar. Enhetens huvudsakliga uppgift är anskaffning och förvaltning av Försvarsmaktens lednings- och informationssystem under hela livscykeln, från utveckling till avveckling, under såväl krig som kris och fred. Försvarsmakten och enheten är under stark tillväxt, vilket leder till att vi ställs inför nya utmaningar och uppdrag.\nHuvudsakliga arbetsuppgifter\nTeknisk bevakning är ett komplement till det människan kan göra inom bevakning samt fysisk säkerhet, med stöd av IT-system/ -teknik och är stöd för insats. I rollen som TPF kommer du ha ansvar inom ramen för materielområdet Teknisk bevakning avseende Försvarsmaktens materielförsörjning.\nEn teknisk produktföreträdare i Försvarsmakten har ett utvecklings- och designansvar för tekniska ledningssystem under hela livscykeln, från utveckling till avveckling. Utöva designansvar för tilldelade tekniska system, genom att:\n     · Under systemets utvecklingsskede leda framtagandet av tekniska kravspecifikationer som grund för upphandling och utveckling, i nära samarbete med användare\n     · Säkerställer att utvecklade system möter användarnas behov över tid\n     · Leder mottagning av utvecklade system samt överlämnar dessa för användning i Försvarsmakten.\n     · Säkerställer att erforderliga resurser för drift och underhåll finns över tid\n     · Säkerställer att systemens dokumentation är aktuell över tid.\n     · Leder framtagning av utvecklingsplaner och ekonomiska underlag för att systemen ska möta användarbehoven över tid\n     · Leder avveckling eller ersättning av system\n     · Aktivt arbetar med ständiga förbättringar av verksamheten\n \nDu rapporterar och arbetsleds av sektionschef.\n \nKvalifikationer\n     · Akademisk utbildning inom teknik/it/systemvetenskap alternativt jämförbar kombination av utbildning och erfarenhet som arbetsgivaren bedömer likvärdig\n     · Goda kunskaper om kravställning kravuppfyllnad, kvalitetssäkra och följa upp tekniska leveranser mot leverantörer\n     · Erfarenhet av att ha arbetat med ISO 15288 (System and software engineering)\n     · God förmåga att uttrycka sig i tal och skrift på svenska och engelska\n     · B körkort (manuell)\n \nMeriterande\n     · Erfarenhet av försvarsindustrin, FM, FMV eller annan statlig myndighet samt internationella samarbeten\n     · Erfarenhet av system- och materiel överlämningar mellan FMV/FM\n     · Erfarenhet av förvaltning av IT-system och IT-säkerhet i stora organisationer\n     · Erfarenhet av att leda system införande, sammanställa lokala system beslut och ackrediteringar\n     - Erfarenhet av Teknisk Bevakning i Försvarsmakten\n     · Erfarenhet av arbete i ledande position, t.ex. projektledning\n     · Erfarenhet av budgetering och ekonomisk uppföljning\n     · Erfarenhet av ILS (Integrated logistic system)\n \nPersonliga egenskaper\nFör att trivas och lyckas i rollen ser vi att du är prestigelös och lösnings orienterad. Du är strukturerad och har ett stort säkerhetsmedvetande. Du är flexibel och öppen för snabba förändringar. Stor vikt kommer att läggas vid personlig lämplighet.\n \nÖvrigt\nAnställningsform: Tillsvidare. Försvarsmakten tillämpar sex månaders provanställning för dig som inte är anställd i myndigheten.\nSysselsättningsgrad: Heltid\nArbetsort: Enköping. Resor i tjänsten förekommer\nCivil befattning\nTillträdesdatum: Enligt överenskommelse\n \nUpplysningar om befattningen\nSektionschef Andreas Zetterlind.\n \nInformation om rekryteringsprocessen\nPersonal administratör Lina Kapuscinski Nilsson\n \nFackliga företrädare\nSaco-S – Agnetha Landquist\nSEKO – Matz Felix\nOFR/S – Martin Sparr\nOFR/O – Heikki Videll\n\nSamtliga nås via växeln 010-825 10 00\nVälkommen med din ansökan senast 2027-01-03. Din ansökan ska innehålla CV samt ansökningsbrev där du motiverar varför du är lämpad för denna befattning.\nAnsökningar till denna befattning kommer endast tas emot via Försvarsmaktens webbplats.\n \n Ansökningar till denna befattning kommer endast tas emot via Försvarsmaktens webbplats. --------------------------------------------------------Information om Försvarsmakten och det rekryterande förbandet:Försvarsmaktens telekommunikations- och informationssystemförband, FMTIS, säkerställer Försvarsmaktens förmåga att kommunicera och leda - dygnet runt, året om. Förbandet har ett samlat ansvar för Försvarsmaktens tekniska ledningssystem som stödjer militära insatser till sjöss, på land och i luften – i Sverige och utomlands. Förbandet har närmare 2000 medarbetare på mer än 32 orter runt om i landet. Läs mer på https://jobb.forsvarsmakten.se/fmtisEn anställning hos oss innebär placering i säkerhetsklass. Vanligtvis krävs svenskt medborgarskap.  Säkerhetsprövning med registerkontroll kommer att genomföras före anställning enligt 3 kap i säkerhetsskyddslagen. Med anställning följer en skyldighet att krigsplaceras samt att tjänstgöra utomlands. Innebörden av detta varierar beroende på typ av befattning.Till ansökan om anställning ska CV och personligt brev bifogas. Om du går vidare i anställningsprocessen ska alltid vidimerade kopior av betyg och intyg uppvisas.Samtal från externa rekryteringsföretag och säljare undanbedes.",
-   "scb_salary": {
-    "ssyk": "2515",
-    "occupation": "Systemförvaltare m.fl.",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 53600,
-    "source": "SCB TAB5932",
-    "p10": 39500,
-    "p25": 44400,
-    "p75": 63300,
-    "p90": 71100,
-    "mean": 54900
-   }
-  },
-  {
-   "id": "31844983",
-   "title": "Team Leader i STHLM CITY-Fokus Välgörenhet ",
-   "employer": "K-Trading AB",
-   "employer_url": null,
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-12-12T01:38:00",
-   "deadline": "2027-01-11",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
-   "salary": "Rörlig ackords- eller provisionslön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "NCeZ_rSk_B4D",
-    "label": "Eventsäljare och butiksdemonstratörer m.fl.",
-    "legacy_ams_taxonomy_id": "5241"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [
-     {
-      "weight": 10,
-      "concept_id": "zSLA_vw2_FXN",
-      "label": "Svenska",
-      "legacy_ams_taxonomy_id": "502"
-     }
-    ],
-    "work_experiences": [
-     {
-      "weight": 10,
-      "concept_id": "efeN_hRi_hHL",
-      "label": "Eventförsäljare",
-      "legacy_ams_taxonomy_id": null
-     }
-    ],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "José Eriksson",
-     "description": null,
-     "email": "staff.ktradingab@outlook.com",
-     "telephone": null,
-     "contact_type": "Insamlings & Affärsutvecklings Chef"
-    }
-   ],
-   "apply_url": null,
-   "apply_email": "staff.ktradingab@outlook.com",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31844983",
-   "keywords": [
-    "teamledare daglig verksamhet"
-   ],
-   "description": "Vi söker en Teamleader som vill bygga en karriär och representera Svergies främsta hjälporganisationer. \nVill du vara med och göra skillnad i världen mot en riktigt bra ersättning? Vi söker dig som är utåtriktad, engagerad och som vill representera en välkända hjälporganisationer på gator, torg, gallerior, butiker och tågstationer lokalt där du bor. Detta är din chans att arbeta för en bättre värld - med fokus på barns rättigheter, humanitär hjälp, framgångsrik forskning, miljö och djurskydd - samtidigt som du själv utvecklas och har roligt på vägen! \nHar du höga ambitioner, ett starkt driv och en vilja att leda andra mot framgång? Då vill vi komma i kontakt med dig!\nVi söker framtidens ledare – personer som inte nöjer sig med att stå stilla, utan vill utvecklas, ta ansvar och bygga en långsiktig karriär inom försäljning och ledarskap.\nVem är du?\nDu är ambitiös, målinriktad och resultatorienterad.\nDu har naturliga ledaregenskaper och gillar att inspirera andra.\nDu vågar ta ansvar och gillar nya utmaningar.\nDu har en stark vilja att utvecklas både personligt och professionellt.\nDu drivs av att se både dig själv och ditt team lyckas.\nGoda kommunikationsfärdigheter, talar flytande svenska. Meriterande om du kan fler språk. \nStrukturerad och gillar att ligga steget före.\nDu är en tävlingsmänniska. \n\n\n\nVad erbjuder vi?\nFlexibla arbetstider \nEn av marknadens bästa provisioner \nMöjligheten att växa in i en ledarroll.\nUtveckling inom försäljning, ledarskap och affärsutveckling.\nMöjlighet att bygga och utveckla dina egna team.\nEn prestationsinriktad miljö med höga ambitioner.\nMöjligheter att avancera och skapa en långsiktig karriär. \nDaglig coaching och verktyg för att lyckas. \nFrihet under ansvar.\nVara med på en spännande expansiv resa där din roll gör skillnad redan från start. \nTeam Bonus/kick back.\n\n\n\nOm oss\nK-Trading AB är en etablerad säljorganisation med över 15 års erfarenhet av fundraising i Sverige. \nSedan 2010 har vi haft förmånen att samarbeta med välkända varumärken som Bris, Unicef, Hjärnfonden, NRC, Amnesty International och Rädda Barnen.\nVi söker inte bara medarbetare – vi söker framtida ledare och morgondagens toppnamn!\nKänner du igen dig? Då vill vi höra från dig!\nRedo att utmana dig själv och förändra världen med oss?\nSkicka då in din ansökan redan idag eller ta kontakt med oss. Rekrytering sker löpande. \n\n\nÖppen för alla\nVi fokuserar på din kompetens, inte dina övriga förutsättningar. Vi är öppna för att anpassa rollen eller arbetsplatsen efter dina behov.",
-   "scb_salary": {
-    "ssyk": "5241",
-    "occupation": "Eventsäljare och butiksdemonstratörer m.fl.",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 30700,
-    "source": "SCB TAB5932",
-    "p10": 26400,
-    "p25": 28600,
-    "p75": 39500,
-    "p90": 43700,
-    "mean": 33900
    }
   }
  ],

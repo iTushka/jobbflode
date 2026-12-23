@@ -1,7 +1,449 @@
 {
- "updated": "2026-12-23T11:31:24+00:00",
- "count": 262,
+ "updated": "2026-12-23T20:42:11+00:00",
+ "count": 269,
  "ads": [
+  {
+   "id": "31899319",
+   "title": "Teknisk förvaltningsledare för diarie-, CRM- och ärendesystem (Stockholm)",
+   "employer": "Soros Consulting AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T17:35:05",
+   "deadline": "2027-01-07",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tidsbegränsad anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://sorosconsulting.se/2026/12/23/teknisk-forvaltningsledare-diarie-crm-arende-stockholm/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31899319",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Här räcker det inte att samordna, du behöver förstå tekniken också. Vi söker en förvaltningsledare med teknisk tyngd.\nOm uppdraget\nEn statlig myndighet behöver få ordning och framförhållning i förvaltningen av sina system för diarieföring, kundrelationer och ärenden. Miljön består av Platina, Lime och Sugar CRM.\nDu äger den IT-nära förvaltningen och är länken mellan verksamhet, utvecklare, drift och leverantörer.\nArbetsuppgifter\nPlanera och följa upp förvaltningen, inklusive kostnader, avtal och risker\n Samordna uppgraderingar, releaser, incidenter och förbättringar\n Bedöma lösningsförslag och tekniska konsekvenser\n Beställa och följa upp leverantörernas arbete\n Hålla dokumentation, rutiner och integrationsberoenden aktuella\n Bevaka informationssäkerhet, behörigheter och kontinuitet\n Ta emot nya lösningar från utvecklingsprojekt\n\nObligatoriska krav\nSamtliga krav behöver kunna styrkas tydligt med beskrivningar och hänvisningar till uppdrag i CV.\nMotsvarar konsultnivå 3, normalt 4–8 års erfarenhet inom området\n Minst 5 års erfarenhet av teknisk systemförvaltning, varav minst 3 år i ledande eller samordnande roll\n Dokumenterad erfarenhet som teknisk förvaltningsledare, systemförvaltningsledare eller motsvarande\n Erfarenhet av förvaltning av verksamhetskritiska system\n Erfarenhet av att leda arbete mellan verksamhet, IT och externa leverantörer\n Erfarenhet av leverantörsstyrning, avtalsuppföljning och beställning av tekniska tjänster\n Dokumenterad praktisk erfarenhet av integrationer, API:er, konfiguration, felsökning och vidareutveckling av verksamhetssystem\n Erfarenhet av förändrings- och incidenthantering samt releaseplanering\n Förmåga att självständigt planera och följa upp förvaltningsarbete\n Mycket god svenska i tal och skrift\n Ett referensuppdrag från de senaste 36 månaderna som avser teknisk förvaltningsledning av ett verksamhetskritiskt system\n Tillgänglig för digital intervju 11–13 januari 2027\n\nMeriterande\nFörvaltning och vidareutveckling av t.ex. Platina, Lime CRM eller Sugar CRM\n Diarieföring, dokument- eller ärendehantering i offentlig sektor\n Kunskap om offentlighet och sekretess, arkivering och dataskydd\n Arbete enligt etablerade förvaltningsmodeller\n\nPersonliga egenskaper\nSjälvständig och drivande\n Strukturerad med flera aktiviteter igång samtidigt\n Samarbetsinriktad och lösningsorienterad\n Kan förklara teknik för olika målgrupper\n\nUppdragsinformation\nRoll: Teknisk förvaltningsledare för diarie-, CRM- och ärendesystem\n Ort: Stockholm, hybrid med tre dagar per vecka på plats\n Omfattning: 100 %\n Start: mitten av januari 2027\n Period: till omkring mitten av augusti 2027, med möjlighet till förlängning\n Sista ansökningsdag: 7 januari 2027\n\nHar du frågor om uppdraget? Kontakta oss på jobb@sorosconsulting.se\nOm Soros Consulting\nSoros Consulting arbetar med kvalificerad konsultförmedling inom IT, teknik och verksamhetsutveckling. Vi matchar erfarna specialister med uppdrag där deras kompetens skapar tydliga resultat. Vårt fokus är kvalitet, långsiktighet och att skapa goda förutsättningar både för konsulter och uppdragsgivare genom tydlighet, professionalism och hållbara relationer.\nTveka inte på att skicka in din ansökan redan idag!\nHemsida – https://sorosconsulting.se\nInstagram – https://www.instagram.com/sorosconsulting\nLinkedIn – https://www.linkedin.com/company/soros-consulting-ab\nAnsök",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31899305",
+   "title": "Kubernetes & AI/MLOps Engineer – Model Deployment & Monitoring",
+   "employer": "Veritaz AB",
+   "employer_url": "https://veritaz.se",
+   "municipality": "Uppsala",
+   "region": "Uppsala län",
+   "published": "2026-12-23T17:28:15",
+   "deadline": "2027-02-17",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [
+     {
+      "weight": 10,
+      "concept_id": "NVxJ_hLg_TYS",
+      "label": "Engelska",
+      "legacy_ams_taxonomy_id": "283"
+     },
+     {
+      "weight": 10,
+      "concept_id": "zSLA_vw2_FXN",
+      "label": "Svenska",
+      "legacy_ams_taxonomy_id": "502"
+     }
+    ],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Veritaz Rekrytering",
+     "description": null,
+     "email": "cv@veritaz.se",
+     "telephone": null,
+     "contact_type": "Rekryterare"
+    }
+   ],
+   "apply_url": "https://veritaz.se/jobs/kubernetes-aimlops-engineer-model-deployment-monitoring-2016?utm_source=arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31899305",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Job Description\nWe are looking for an experienced Kubernetes and AI/MLOps specialist to evaluate, deploy and monitor AI models in an organisation's own Kubernetes environment. The role is based in Uppsala.\nYou will also work with model routing and centralised API management, and drive the technical rollout of an internal AI assistant for the organisation's employees. The focus is on infrastructure-near work, with deployment and monitoring of AI models at the centre.\nThe environment is built around Kubernetes with GPU support, model serving frameworks such as KServe, and Git-based management of manifests, Kustomize and Helm.\nWhat You Will Work On\nEvaluate AI models for use in the organisation's Kubernetes environment.\nDeploy AI models in Kubernetes clusters with GPU support using KServe or a similar framework.\nMonitor deployed AI models and follow up on their performance and availability.\nSet up and maintain model routing between different AI models.\nBuild and run centralised API management for access to AI models.\nDrive the technical rollout of an internal AI assistant for the organisation's employees.\nInstall and configure applications using Kubernetes manifests, Kustomize and Helm.\nManage Kubernetes manifests, Kustomize configurations and Helm charts under version control in Git.\nDocument solutions and share knowledge with the company's technical teams.\n\nWhat You Bring\nFluent Swedish required.\nCompetence level 4 or higher, as defined by the company's competence scale.\nAt least two projects installing and configuring applications through Kubernetes manifests, Kustomize or Helm.\nAt least two projects deploying AI models in Kubernetes clusters with GPU support, using KServe or a similar framework.\nAt least two projects managing Kubernetes manifests, Kustomize or Helm charts in Git.\nEach of the projects above must have lasted at least three months.\nStrong hands-on experience of infrastructure-near work with AI model operations.\nAbility to work on site in Uppsala in a hybrid setup, as agreed with the company.\nGood communication skills in English.\n\nMeritorious\nExperience of vLLM Semantic Router or a similar model routing solution (valued most highly).\nExperience of ArgoCD.\nExperience of Grafana.\nExperience of Forgejo.\nExperience of Helm beyond the basic requirements.\n\nEligibility: We are currently considering applications from candidates who are eligible to work in Sweden. Thank you for your understanding.",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31899141",
+   "title": "Team Leader Customer Fulfilment (Logistik), IKEA Stockholm Barkarby",
+   "employer": "IKEA Svenska Försäljnings Aktiebolag",
+   "employer_url": null,
+   "municipality": "Järfälla",
+   "region": "Stockholms län",
+   "published": "2026-12-23T16:24:40",
+   "deadline": "2027-01-10",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "WhBn_FAp_ZNW",
+    "label": "Arbetsledare inom lager och terminal",
+    "legacy_ams_taxonomy_id": "4321"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://ikea.avature.net/sv_SE/External/JobDetail?jobId=382946&source=Talent+Brew+Career+Page",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31899141",
+   "keywords": [
+    "teamledare daglig verksamhet"
+   ],
+   "description": "Nu söker vi en Team Leader till vår logistikfunktion Customer Fulfilment på IKEA Stockholm Barkarby. Är du en person som motiveras av att leda människor, utveckla verksamheten och skapa resultat tillsammans med andra? Trivs du i en föränderlig miljö där tempot är högt och ingen dag är den andra lik? Då kan detta vara något för dig!\nFör att trivas i rollen ser vi att:\n• Du har god självinsikt och kan leda dig själv samt är trygg i att leda, inspirera och coacha andra personer i din omgivning\n• Du är strukturerad och har en god analytisk förmåga\n• Du är kostnadsmedveten och har en förmåga att prioritera och fatta beslut med verksamhetens bästa i fokus\n• Du är lösningsorienterad, kommer gärna med nya idéer och utmanar befintliga arbetssätt\n• Du känner dig trygg i att fatta beslut även när förutsättningar förändras\n• Du är flexibel och trivs med att arbeta i ett högt tempo samtidigt som du kan bevara lugnet i stressiga situationer\n• Du är samarbetsvillig och ser att nyckeln till resultat är att jobba tillsammans\n• Du är positiv, entusiastisk och föregår alltid med ett gott exempel\n• Du har en förmåga att kommunicera på ett enkelt, ärligt och förtroendefullt sätt\nFör denna tjänst ser vi att du har tidigare ledarerfarenhet, gärna med personalansvar. Vi ser det även som meriterande om du har erfarenhet av att arbeta inom retail eller logistik. Vi har krav på att du kan kommunicera på antingen svenska eller engelska.\nTillsammans som ett team\nIKEA Barkarby står inför en unik tillväxtresa med ambitionen att utvecklas till en av världens största fulfilment-enheter. Tillväxten sker i ett högt tempo och i en verksamhet som ständigt utvecklas, vilket ställer krav på flexibilitet, nytänkande och ett starkt kundfokus.\nInom Customer Fulfilment arbetar cirka 180 medarbetare med att säkerställa ett effektivt varuflöde och ett kommersiellt välfyllt varuhus. Vi ansvarar för inleveranser, truckkörning, varupåfyllnad och hantering av kundernas beställningar, både online och offline. Genom plock och utlämning av ordrar samt ett nära samarbete med vår servicepartner skapar vi en smidig köpupplevelse för våra kunder. Säkerhet är alltid vår högsta prioritet och kunden står i centrum för allt vi gör.\nSom Team Leader inom Customer Fulfilment har du direkt personalansvar för cirka 15 medarbetare. Du leder, coachar och utvecklar ditt team i linje med IKEAs värderingar och personalidé. Rollen innebär ansvar för bland annat utvecklingssamtal, kompetensutveckling, arbetsmiljö och rehabiliteringsärenden. Du är en närvarande ledare som tillbringar en stor del av din tid ute i verksamheten tillsammans med medarbetare, driftledare och chefer för att stötta den dagliga driften och skapa förutsättningar för framgång. Rollen passar dig som trivs i en föränderlig miljö och drivs av att utveckla både människor och verksamhet.\nDu kommer också att:\n• Arbeta för att avdelningen når sina försäljnings-, logistik- och kundservicemål tillsammans med dina medarbetare\n• Sträva efter att förbättra och förenkla arbetssätt och rutiner\n• Leda, planera och prioritera den dagliga driften på avdelningen\n• Vara delaktig i avdelningens långsiktiga strategiska planering\n• Bidra till att IKEA är en fantastisk arbetsplats\nOm detta arbetsområde\nTjänsten som Team Leader är en tillsvidareanställning (med 6 månaders provanställning) på heltid (38,25 timmar/veckan) med startdatum i början av 2027, enligt överenskommelse. Arbetspassen är schemalagda vardagar samt var tredje helg, med start tidigast kl 06.15 och slut senast kl 21.00. Viss flextid ingår.\nVi erbjuder en fast månadslön och villkor enligt Handels kollektivavtal. På IKEA har vi också förmåner i form av personalrabatt, friskvårdsbidrag samt bonusprogram för alla våra anställda. Men erbjudandet som IKEA framför allt erbjuder dig är en arbetsplats där det finns en stark tro på dig som medarbetare. Vi är en arbetsplats där det finns olika sätt att växa på. När du växer, växer också IKEA!\nAnsök nu!\nAnsök med CV och personligt brev där du beskriver varför du söker just denna tjänst och vad du kommer att bidra med. I denna rekrytering kommer en riskbedömning som inkluderar ett utdrag ur belastningsregistret att genomföras för kandidater som når slutsteget i processen.\nHar du frågor om tjänsten, vänligen kontakta rekryterande chef Therese Malmström, therese.malmstrom2@ingka.ikea.com och har du frågor kring rekryteringsprocessen, vänligen kontakta rekryterare Sophia Rosander, sophia.rosander@ingka.ikea.com\nVälkommen med din ansökan! Sista ansökningsdag är söndag 10 januari 2027.",
+   "scb_salary": {
+    "ssyk": "4321",
+    "occupation": "Arbetsledare inom lager och terminal",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 40700,
+    "source": "SCB TAB5932",
+    "p10": 33200,
+    "p25": 36400,
+    "p75": 45500,
+    "p90": 52300,
+    "mean": 42000
+   }
+  },
+  {
+   "id": "31898785",
+   "title": "Verksamhetsutvecklare",
+   "employer": "Arbetsförmedlingen",
+   "employer_url": "https://arbetsformedlingen.se/om-oss/jobba-hos-oss",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T15:11:36",
+   "deadline": "2027-01-22",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Mari Jehrlander",
+     "description": null,
+     "email": "mari.jehrlander@adecco.se",
+     "telephone": null,
+     "contact_type": "Rekryteringskondult"
+    },
+    {
+     "name": "Hanna Edoff",
+     "description": null,
+     "email": "hanna.edoff@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": "Sektionschef"
+    },
+    {
+     "name": "Camilla Veide, ST",
+     "description": null,
+     "email": "camilla.veide@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": null
+    },
+    {
+     "name": "Victoria Greland, Seko",
+     "description": null,
+     "email": "victoria.greland@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": null
+    },
+    {
+     "name": "Nora Salem, Saco-S",
+     "description": null,
+     "email": "nora.salem@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": null
+    }
+   ],
+   "apply_url": "https://arbetsformedlingen.varbi.com/se/what:job/jobID:1005178/type:job/where:125/apply:1",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31898785",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Vill du bidra till framtidens arbetsförmedling genom verksamhetsutveckling och digitalisering? Vi söker verksamhetsutvecklare som vill förbättra processer och skapa resultat för arbetssökande och arbetsgivare. Hos oss får du påverka utvecklingen i en samhällsviktig verksamhet. Tillsammans får vi Sverige i arbete. Vill du bli en av oss?\nEnhetens uppdrag\nEnheten Samla in och Kartlägga utvecklar och förvaltar processer som ger arbetssökande och arbetsgivare rätt stöd vid kontakt med Arbetsförmedlingen. Vårt ansvar att säkerställa en sammanhållen process som säkerställer att den som är i kontakt med oss får rätt stöd.\nTeam Kontakt förvaltar och utvecklar kontaktprocessen utifrån verksamhetens behov, Arbetsförmedlingens uppdrag och digitaliseringens möjligheter.\nHos oss utvecklar du arbetssätt, processer och stöd som gör skillnad för arbetssökande och arbetsgivare. Här får du bidra till verksamhetens utveckling och skapa nytta i vardagen.\n \nBeskrivning av tjänsten\nDu ingår i team Kontakt inom Enheten Samla in och Kartlägga. Teamet utvecklar tillgänglighet via inkommande kanaler, processer för avslut av kontakt och verksamhetens arbetssätt utifrån regelverk och behov.\nSom verksamhetsutvecklare kommer du bland annat att\nAnalysera befintliga processer och identifiera utvecklingsbehov.\nTa fram förslag på förbättrade arbetssätt, processer och digitala stöd.\nUtreda hur förändringar påverkar verksamhetens processer, ansvar och arbetssätt.\nFörbereda och presentera analyser och beslutsunderlag för arbets- och ledningsgrupper.\nSamverka med verksamheten, IT och andra berörda funktioner för att förankra och följa upp utvecklingsinitiativ.\n\nVi ansvarar för kontaktprocessens utveckling, från behovsanalys till förankring och uppföljning. Vi arbetar med både löpande förbättringar och större förändringar av hur vi möter och stödjer dem som kontaktar Arbetsförmedlingen.\n \nVårt erbjudande\nTjänsten är en tillsvidareanställning på heltid som kan komma att inledas med sex månaders provanställning. Du kan vara placerad på olika orter i Sverige, förutsatt att du har närhet till något av Arbetsförmedlingens kontor. Regelbundna tjänsteresor till Stockholm ingår i tjänsten.\nVi erbjuder dig möjligheten att arbeta på en arbetsplats där vi värdesätter balans mellan arbete och privatliv. Du får tillgång till ett generöst semesteravtal, flexibla arbetstider samt möjlighet att arbeta på distans upp till 49 procent på årsbasis. Hos oss ingår även friskvård under arbetstid och ett förmånligt friskvårdsbidrag.\nSom anställd på Arbetsförmedlingen har du också tillgång till kompetensutveckling och karriärmöjligheter inom myndigheten. Genom vårt arbete bidrar vi till ett inkluderande och hållbart samhälle, där du får möjlighet att göra en verklig skillnad för individer och för samhället i stort. \nI denna rekrytering samarbetar vi med Adecco. För frågor om tjänsten är du välkommen att kontakta: Mari Jehrlander, mari.jehrlander@adecco.se.\n \nGrundläggande krav för tjänsten\nAkademisk utbildning om minst 180 högskolepoäng inom systemvetenskap, informatik, samhällsvetenskap, ekonomi eller annat relevant område\nMinst tre års erfarenhet av kvalificerat utvecklingsarbete, där du självständigt har analyserat utvecklingsbehov som berör flera delar av en organisation och tagit fram förslag på förbättrade arbetssätt eller verksamhetsprocesser\nMinst två års erfarenhet av att omsätta verksamhetsbehov i övergripande verksamhetskrav samt av att arbeta i nära samverkan med IT, utvecklingsteam eller produktorganisationer\nMinst två års erfarenhet av processbaserad verksamhetsutveckling med fokus på digitalisering, där du har utvecklat och förvaltat processer samt analyserat behov av förändrade arbetssätt, ansvar och styrning\nMinst två års erfarenhet av att självständigt leda komplexa utvecklingsuppdrag som involverar flera verksamheter eller kompetensområden, från behovsanalys till framtagande och förankring av utvecklingsförslag\nErfarenhet av strategisk beredning, framtagande av beslutsunderlag och föredragning av komplexa verksamhetsfrågor för beslutsnivå\nErfarenhet av utveckling och styrning av verksamhetens kontaktvägar och ärendehantering, inklusive samspelet mellan olika kanaler, arbetssätt och digitala stöd\nDu har även mycket god förmåga att uttrycka dig på svenska i tal och skrift\n\n \nÖvriga meriter för tjänsten\nErfarenhet av att formulera mål, förväntade effekter och prioriteringar inom verksamhetsutveckling\nErfarenhet av förändringsledning och införanden\nErfarenhet av utveckling i en regelstyrd offentlig verksamhet\nErfarenhet av att arbeta med regelverk som rör identitetshantering eller informationshantering\n\n \nDen statliga värdegrunden guidar oss i vårt dagliga arbete. Som anställd hos oss förväntas du arbeta rättvist, opartiskt och med hög integritet, samt bidra till att upprätthålla och stärka förtroendet för vår myndighet. Utöver detta har du personlig förmåga och fallenhet att arbeta i enlighet med Arbetsförmedlingens medarbetarkriterier.\nSom medarbetare på Arbetsförmedlingen förväntas du vara:\nAnsvarstagande – ta ansvar för ditt arbete, samarbeta och bidra till en god arbetsmiljö.\nHandlingskraftig – ta initiativ, bidra till förbättringar och hantera förändringar.\nResultatfokuserad – planera, följa upp och bidra till verksamhetsnytta och resultat.\n \nAnsökan\nVälkommen med din ansökan senast 2027 - 01 - 22.\nBifoga ditt CV där du specificerar årtal, månad och arbetsuppgifter för varje anställning. Det är viktigt att du besvarar urvalsfrågorna detaljerat och sanningsenligt. Om efterfrågad information inte framgår riskerar du bli bortsållad i urvalet. Du behöver inte skicka in ett personligt brev.\nUnder rekryteringsprocessen kan urvalstester förekomma.\nHar du skyddade personuppgifter kontaktar du den rekryteringspartner som finns namngiven i annonsen så får du hjälp med att skicka in din ansökan.",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "statlig",
+    "sector_label": "statlig sektor",
+    "year": "2025",
+    "median": 55700,
+    "source": "SCB TAB5932",
+    "p10": 45700,
+    "p25": 50000,
+    "p75": 62000,
+    "p90": 69000,
+    "mean": 56800
+   }
+  },
+  {
+   "id": "31898446",
+   "title": "Produktägare till spännande kunskapsmyndighet!",
+   "employer": "FORSKNINGSRÅDET F MILJÖ, AREELLA NÄRINGAR OCH SA",
+   "employer_url": "https://formas.se/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T14:16:08",
+   "deadline": "2027-01-13",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "http://web103.reachmee.com/ext/I006/1244/main?site=6&validator=414734e8cf0352b84851fce6bc7a12ec&lang=SE&rmpage=job&rmjob=210&utm_medium=talentech_publishing&utm_source=jobtip",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31898446",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Om Formas\nVälkommen till Formas, ett forskningsråd för hållbar utveckling! På Formas får du möjlighet att arbeta i en kunskapsintensiv organisation som genomsyras av uppdraget att bidra till en hållbar utveckling.\n  \nNu söker vi en tekniskt kunnig produktägare som vill utveckla vår plattform för dataanalys och beslutsstöd och samtidigt bidra till att göra vår verksamhet mer effektiv, datadriven och ändamålsenlig.\n \nAvdelningen\nTjänsten är placerad på den nyinrättade avdelningen för styrning och stöd som bland annat ansvarar för ledningsstöd, ekonomi, HR, juridik, processer, data och IT. \n \nRollen\nDitt huvudsakliga uppdrag blir att ansvara för den fortsatta utvecklingen av Formas plattform för dataanalys och beslutsstöd i Microsoft Power BI, denna plattform utvecklas och förvaltas helt av Formas med hjälp av konsultstöd. I rollen ingår även ledning och samordning av Formas behov av utveckling och förvaltning av vårt ansöknings- och ärendehanteringssystem Prisma i samarbete med Formas verksamhetsspecialister. Du blir också en viktig del av den gemensamma förvaltningsorganisationen inom Prisma, som samägs av Vetenskapsrådet, Forte och Formas.\nDu arbetar både med plattformens långsiktiga utveckling och med konkreta frågor om databaser, informationsflöden, datakvalitet och rapportering. Som produktägare samlar du in och prioriterar verksamhetens behov, utvecklar produktens backlogg och driver plattformen framåt tillsammans med utvecklarna. Ni arbetar agilt och använder Azure DevOps för att planera, prioritera och följa upp utvecklingsarbetet.\nI en liten organisation som vår arbetar du brett med många olika arbetsuppgifter. Vi ser framför oss att du framför allt kommer arbeta med följande:\nHelhetsansvar för utvecklingen kring datalager och Power BI samt utveckla användningen av Power BI i Microsoft Fabric, ansvara för budgetuppföljningen och konsulternas arbete.\nBidra till att fler delar av verksamheten kan använda data för analys, uppföljning och beslut.\nLedning och samordning av Formas behov av utveckling samt förvaltning av Prisma i samarbete med Formas verksamhetsspecialister.\nAnsvara för incidenthantering, delta i konsekvensbedömningar och åtgärdsplaner för våra IT-system.\nAnsvara för en effektiv förvaltningsorganisation och systemförvaltning kopplad till våra system och leverantörer, underhålla Formas tillgångsregister.\nKontakt med leverantörer och avtalsuppföljning samt vara ett stöd vid upphandlingar och avrop. \n \n\n\nVem är du\nVi söker dig som tidigare har arbetet i en liknande roll som produktägare med fokus på utveckling och förvaltning av verksamhetssystem. Du har erfarenhet av att utveckla digitala lösningar nära verksamheten och ett stort intresse för hur data kan användas för analys och beslut. Du ser hur verksamhetsprocesser, informationshantering och IT-system hänger ihop, omsätter behov till utvecklingsinsatser och hittar manuella processer där digitala arbetssätt kan förenkla arbetet.\nSom person är du bra på att själv driva ditt arbete framåt och kan planera samt ta egna initiativ. Du arbetar självständigt, tar ansvar för dina arbetsuppgifter och har förmåga att prioritera ditt arbete på ett strukturerat sätt. Du är en nyfiken problemlösare som ser möjligheter och tar ansvar för helheten.\nFör att lyckas i rollen behöver du vara prestigelös, självgående och ha lätt för att bygga goda samarbeten med både kollegor och externa kontakter. Du har god pedagogisk förmåga och kan uttrycka dig väl i tal och skrift. \n \nKrav för tjänsten\nRelevant högskoleutbildning inom IT, systemvetenskap, informatik eller motsvarande kompetens.\nMinst tre års erfarenhet av arbete med utveckling av digitala system, BI-lösningar, informationshantering eller motsvarande.\nErfarenhet av att arbeta med förvaltning, krav, behovsanalys och verksamhetsutveckling.\nErfarenhet av produktägarskap eller teknisk produktledning.\nErfarenhet av databaser och SQL samt BI-verktyg, exempelvis Microsoft Power BI.\nHar kunskap och förståelse för komplexa IT-system samt erfarenhet av att driva både små och stora IT-projekt.\nGod förståelse för informationsflöden, datamodellering och integrationer mellan system.\nGod förmåga att uttrycka sig på svenska och engelska.\n\n \nMeriterande \nErfarenhet av datalager, ETL/ELT och databasutveckling.\nErfarenhet av Microsofts molnbaserade dataplattformar, exempelvis Microsoft Fabric.\nErfarenhet av att använda Azure DevOps för att hantera backlogg samt planera, prioritera och följa upp utvecklingsarbete\nErfarenhet av informationsarkitektur och datakvalitet.\nErfarenhet av att arbeta i dokument- och ärendehanteringssystemet Platina eller motsvarande.\nErfarenhet av att arbeta i mindre IT-organisationer med externa drift- och utvecklingsleverantörer.\nErfarenhet av arbete inom statlig myndighet och/eller forskningsfinansiär\n\n \nAtt jobba på Formas\n \nFormas är en statlig myndighet med cirka 110 medarbetare. Våra verksamhetsområden omfattar miljö, areella näringar och samhällsbyggande. Det innebär att vi finansierar forskning och innovation som rör klimat, cirkulär ekonomi, livsmedel, skogs- och jordbruk, hav och vatten och stadsplanering. Därutöver utvecklar vi strategier, gör analyser, sammanställer kunskapsunderlag och kommunicerar om forskning och forskningsresultat. Vi arbetar aktivt för att ligga i framkant när det kommer till digitala lösningar och processer. Läs mer på: https://formas.se/om-formas/jobba-pa-formas/sa-ar-det-att-jobba-pa-formas.html\n  \nOm anställningen\n \nDu kommer att anställas som produktägare och tillhöra avdelningen för styrning och stöd. Anställningen är en tillsvidareanställning på 100% som inleds med en provanställning.\n \nVi erbjuder en attraktiv arbetsplats som utmärks av strävan att vara fri från diskriminering och ge lika möjligheter till alla. Vi tror på jämlikhet, inkludering, mångfald och värderar olika erfarenheter. Därför ser vi positivt på sökanden med olika bakgrunder. \n \nAnsökan\n \nVälkommen med din ansökan senast den 2027-01-13\n \nHar du frågor om tjänsten är du varm",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31897792",
+   "title": "Allakando läxhjälp Järfälla, privatlärare, Generellt studiestöd ",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Järfälla",
+   "region": "Stockholms län",
+   "published": "2026-12-23T12:55:20",
+   "deadline": "2027-01-06",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31897792",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31897790",
+   "title": "Handledare sökes till Fabriksvägens sysselsättning",
+   "employer": "Vallentuna kommun",
+   "employer_url": "https://www.vallentuna.se/",
+   "municipality": "Vallentuna",
+   "region": "Stockholms län",
+   "published": "2026-12-23T12:53:16",
+   "deadline": "2027-01-17",
+   "driving_license_required": true,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "BWwk_fYX_S5B",
+    "label": "Behandlingsassistenter och socialpedagoger m.fl.",
+    "legacy_ams_taxonomy_id": "3411"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://web103.reachmee.com/ext/I017/662/main?site=2&validator=a8902bc2fa67733e80f0e7f45ffb7dcb&lang=SE&rmpage=job&rmjob=5331&utm_medium=talentech_publishing&utm_source=jobtip",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31897790",
+   "keywords": [
+    "stödpedagog"
+   ],
+   "description": "Har du mod att gå före och skapa ett Vallentuna där människor och idéer växer? Vill du inspirera andra och skapa en meningsfull vardag? Är du kreativ, engagerad och brinner för att göra skillnad i människors liv? Då kan du vara den vi söker till Fabriksvägens sysselsättning i Vallentuna kommun.\nVallentuna kommun har mod att gå före. Vår ambition är att ligga i framkant när det gäller innovativa lösningar, smarta arbetssätt och en effektiv organisation. Som medarbetare har du en viktig roll i utvecklingsarbetet. Kommunen som arbetsplats präglas av ett samförstånd mellan politik och verksamhet, där det gemensamma intresset och ansvaret för Vallentunas bästa lyser igenom. Bemötande, tillgänglighet och kundens fokus är viktigt i vårt arbete för goda resultat och ökad kvalitet.\nEngagemang, samarbete och allas lika värde ska genomsyra vår organisation. Du som söker bör självklart dela våra gemensamma värderingar.\n \nOm verksamheten\nFabriksvägens sysselsättning vänder sig till vuxna med psykisk funktionsnedsättning. Här skapar vi möjligheter till gemenskap, utveckling och återhämtning genom meningsfulla aktiviteter. Vi håller till i lokaler på Fabriksvägen i Vallentuna och arbetstiderna är dagtid måndag- fredag. \nVi erbjuder bland annat kreativt skapande, friskvård, matlagning och sociala aktiviteter. I verksamheten arbetar 5 handledare med olika kompetenser, Vi söker nu en handledare som kan ta vid när en av handledarna går i pension. \n \nArbetsuppgifter\nSom handledare får du möjlighet att använda din kreativitet, dina kunskaper och dina egna intressen för att inspirera andra. Du planerar och leder aktiviteter, motiverar deltagarna att prova nya saker och anpassar stödet efter deras individuella behov. Tillsammans med kollegor utvecklar du en verksamhet där deltagarnas idéer och möjligheter står i centrum.\nVi söker dig som är initiativrik, lyhörd och pedagogisk, med ett genuint engagemang för människor. Vi ser gärna att du har ett intresse för konst, hantverk, musik, snickeri, matlagning, friskvård eller liknande.  Vi välkomnar dina idéer och din kreativitet.\n \nKvalifikationer\nRelevant eftergymnasial utbildning inom exempelvis socialt arbete, pedagogik eller psykiatri\nErfarenhet av arbete med psykisk funktionsnedsättning och/eller neuropsykiatriska funktionsnedsättningar.\nGod datorvana.\nDu har goda kunskaper i svenska i både tal och skrift.\nB-körkort.\n\nErfarenhet av gruppaktiviteter, socialpsykiatri och återhämtningsinriktat arbete är meriterande.\n \nPersonliga egenskaper\nDu arbetar mot resultat, visar pålitlighet och tar ansvar för planering och uppföljning av ditt arbete.\nDu stärker relationer genom att du hjälper andra, samarbetar, följer regler och processer och delar information.\nDu utvecklar, förbättrar, söker lösningar, lärande och kunskap på eget initiativ.\nDu är länken, ger service, visar lojalitet utåt och inåt och omvärldsbevakar.\nGemensamma värderingar syns i ditt bemötande.\n\nVi lägger stor vikt vid personlig lämplighet.\n \nInformation\nSom arbetsgivare vill vi tillvarata de kvaliteter som en jämn könsfördelning och kulturell mångfald tillför. Vallentuna kommun satsar på kompetensutveckling och ett hållbart arbetsliv. För att ha så goda förutsättningar som möjligt i din medarbetarroll har Vallentuna kommun en medarbetarakademi där du kommer att få utbildning och verktyg.\nAnställningen är en tillsvidare på heltid 100%  med start 1 april, eller enligt överenskommelse. Vi tillämpar individuell lönesättning.\nInför all nyanställning utför Vallentuna kommun bakgrundskontroll.\nFör att kvalitetssäkra rekryteringsprocessen använder vi verktyget ReachMee. Vi ber dig att skicka in din ansökan genom att klicka på ansökningslänken i annonsen. Vi tar inte emot ansökningar/intresseanmälningar via e-post. Har du några frågor är du välkommen att kontakta oss enligt nedan.\nDu är varmt välkommen att skicka din ansökan med ett personligt brev och CV senast 17 januari 2027.\n \nFör mer information kontakta\nSara Löf, Enhetschef, 08-587 848 88, sara.lof@vallentuna.se\nMer information och fackliga representanter hittar du på vallentuna.se: \nhttps://www.vallentuna.se/naringsliv-och-arbete/arbeta-hos-oss/lokala-fackliga-foretradare/",
+   "scb_salary": {
+    "ssyk": "3411",
+    "occupation": "Behandlingsassistenter och socialpedagoger m.fl.",
+    "sector": "kommunal",
+    "sector_label": "kommunal sektor",
+    "year": "2025",
+    "median": 36600,
+    "source": "SCB TAB5932",
+    "p10": 32000,
+    "p25": 34100,
+    "p75": 39500,
+    "p90": 42200,
+    "mean": 37000
+   }
+  },
   {
    "id": "31897556",
    "title": "Allakando läxhjälp Stockholm, privatlärare, Naturvetenskap",
@@ -16227,28 +16669,6 @@
   }
  ],
  "scb_table": {
-  "contents": {
-   "median": "Medianlön",
-   "p10": "10:e percentilen",
-   "p25": "25:e percentilen",
-   "p75": "75:e percentilen",
-   "p90": "90:e percentilen",
-   "mean": "Månadslön"
-  },
-  "all_contents": [
-   "Månadslön",
-   "Medianlön",
-   "10:e percentilen",
-   "25:e percentilen",
-   "75:e percentilen",
-   "90:e percentilen",
-   "Månadslön, 95 procent konfidensintervall",
-   "Medianlön, 95 procent konfidensintervall",
-   "Månadslön, 10:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 25:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 75:e percentilen, 95 procent konfidensintervall",
-   "Månadslön, 90:e percentilen, 95 procent konfidensintervall"
-  ],
   "table": "TAB5932",
   "api": "v2"
  },

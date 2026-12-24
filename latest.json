@@ -1,7 +1,61 @@
 {
- "updated": "2026-12-23T20:42:11+00:00",
- "count": 269,
+ "updated": "2026-12-24T11:31:57+00:00",
+ "count": 268,
  "ads": [
+  {
+   "id": "31899524",
+   "title": "Senior Resurskoordinator / Team Lead inom AI och IT",
+   "employer": "Maxitech AB",
+   "employer_url": "https://maxitech.nu",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-23T22:19:59",
+   "deadline": "2027-01-22",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Pz9M_srJ_Lc9",
+    "label": "Försäljnings- och marknadschefer",
+    "legacy_ams_taxonomy_id": "1250"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Ydalia Mendoza",
+     "description": null,
+     "email": "ydalia.mendoza@maxitech.nu",
+     "telephone": "+46 76 176 00 94",
+     "contact_type": null
+    }
+   ],
+   "apply_url": "https://maxitech-se.intelliplan.net/jobb/1245/ansokningssida",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31899524",
+   "keywords": [
+    "teamledare daglig verksamhet"
+   ],
+   "description": "Om tjänsten\n\r\nMaxitech söker en Senior Resurskoordinator / Team Lead till en större teknikintensiv verksamhet inom försvars- och säkerhetsområdet i Stockholm. Här får du en unik möjlighet att bidra till etableringen av en helt ny AI-plattform och skapa verklig samhällsnytta.\n\nRollen innebär ett centralt ansvar för planering, samordning och uppföljning av resurser, aktiviteter och leveranser inom utveckling, drift och vidareutveckling av AI-plattformen.\n\nDu arbetar nära chefer, arkitekter, utvecklare och andra tekniska specialister för att skapa struktur, tydlighet och effektiva samarbeten i en verksamhet under uppbyggnad.\r\n\r\nDu erbjuds\n\r\n•\tEn central och verksamhetsnära roll i en strategisk AI-satsning\n•\tMöjlighet att påverka processer, metoder och arbetssätt från grunden\n•\tArbete i en avancerad och teknikintensiv miljö\n•\tNära samarbete med chefer och tekniska specialister\n•\tFlera attraktiva ersättningsmodeller utifrån dina individuella behov och önskemål\r\n\r\nArbetsuppgifter\n\r\nI rollen kommer du att:\n\n•\tPlanera och samordna resurser, kapacitet och aktiviteter\n•\tKoordinera leveranser mellan olika team och tekniska funktioner\n•\tFölja upp aktiviteter, leveranser, risker och beroenden\n•\tSamordna utvecklings-, drift- och förändringsaktiviteter\n•\tSäkerställa tydlig kommunikation och informationsdelning\n•\tTa fram statusrapporter, dokumentation och uppföljningsunderlag\n•\tBidra till utveckling av effektiva processer, metoder och arbetssätt\n•\tStötta chefer och tekniska team i den operativa planeringen\n\nRollen innebär operativ samordning och teamledning utan formellt personalansvar.\n\r\n\r\nDin profil\n\r\nFör att vara aktuell för rollen krävs:\n\n•\tGedigen erfarenhet av resursplanering, leveranskoordinering, projektkoordinering eller tjänstesamordning inom IT, gärna minst fem år\n•\tErfarenhet av resurs- och kapacitetsplanering\n•\tErfarenhet av leveranskoordinering\n•\tGod kommunikativ förmåga och erfarenhet av samordning mellan olika intressenter\n•\tGod administrativ förmåga och ett strukturerat arbetssätt\n•\tErfarenhet av uppföljning och rapportering\n\nSärskilt meriterande är:\n\n•\tErfarenhet av IT Service Management (ITSM)\n•\tErfarenhet av release- och förändringshantering\n•\tErfarenhet av agila arbetssätt\n•\tErfarenhet av AI-initiativ eller AI-plattformar\n•\tErfarenhet av PMO och tjänstestyrning\n•\tErfarenhet av Azure DevOps, Jira, Microsoft Planner, ServiceNow, Project for the Web eller Power BI\n•\tCertifieringar inom ITIL, Scrum eller PRINCE2\n\nRelevant eftergymnasial utbildning är meriterande, men praktisk arbetslivserfarenhet värderas högt. Tidigare erfarenhet av AI är inget krav.\n\nSom person är du kommunikativ, strukturerad, proaktiv och självgående. Du har god samarbetsförmåga, skapar tydlighet och har lätt för att koordinera flera parallella aktiviteter. Du trivs i föränderliga miljöer och motiveras av att skapa struktur och driva arbetet framåt.\n\nBefattningen förutsätter svenskt medborgarskap och godkänd säkerhetsprövning.\n\r\n\r\nÖvrigt\n\r\nPlats: Stockholm\nArbetsmodell: Huvudsakligen på plats\nOmfattning: Heltid\nAnställningsform: Möjlighet till tillsvidareanställning från dag ett, enligt överenskommelse\nStart: Enligt överenskommelse\nBefattningen förutsätter svenskt medborgarskap och godkänd säkerhetsprövning.\nUrval och intervjuer genomförs löpande.\r\n\r\nOm oss\n\r\nMaxitech är ett IT- och techkonsultbolag som arbetar med några av branschens skarpaste konsulter. Maxitech strävar efter långsiktiga samarbeten där både konsulter och kunder får rätt förutsättningar att utvecklas.",
+   "scb_salary": {
+    "ssyk": "1250",
+    "error": "yrkeskoden finns inte i SCB-tabellen",
+    "occupation": "Försäljnings- och marknadschefer"
+   }
+  },
   {
    "id": "31899319",
    "title": "Teknisk förvaltningsledare för diarie-, CRM- och ärendesystem (Stockholm)",
@@ -222,13 +276,6 @@
    },
    "contacts": [
     {
-     "name": "Mari Jehrlander",
-     "description": null,
-     "email": "mari.jehrlander@adecco.se",
-     "telephone": null,
-     "contact_type": "Rekryteringskondult"
-    },
-    {
      "name": "Hanna Edoff",
      "description": null,
      "email": "hanna.edoff@arbetsformedlingen.se",
@@ -236,9 +283,9 @@
      "contact_type": "Sektionschef"
     },
     {
-     "name": "Camilla Veide, ST",
+     "name": "Nora Salem, Saco-S",
      "description": null,
-     "email": "camilla.veide@arbetsformedlingen.se",
+     "email": "nora.salem@arbetsformedlingen.se",
      "telephone": null,
      "contact_type": null
     },
@@ -250,9 +297,16 @@
      "contact_type": null
     },
     {
-     "name": "Nora Salem, Saco-S",
+     "name": "Mari Jehrlander",
      "description": null,
-     "email": "nora.salem@arbetsformedlingen.se",
+     "email": "mari.jehrlander@adecco.se",
+     "telephone": null,
+     "contact_type": "Rekryteringskondult"
+    },
+    {
+     "name": "Camilla Veide, ST",
+     "description": null,
+     "email": "camilla.veide@arbetsformedlingen.se",
      "telephone": null,
      "contact_type": null
     }
@@ -1122,11 +1176,11 @@
      "contact_type": null
     },
     {
-     "name": "Anette Eriksson",
+     "name": "Elin Yilmaz",
      "description": null,
-     "email": "Anette.Eriksson@adecco.se",
-     "telephone": "0736847116",
-     "contact_type": "Senior Rekryteringskonsult"
+     "email": "elin.yilmaz@arbetsformedlingen.se",
+     "telephone": "0104864682",
+     "contact_type": "Sektionschef"
     },
     {
      "name": "Nora Salem, Saco-S",
@@ -1136,11 +1190,11 @@
      "contact_type": null
     },
     {
-     "name": "Victoria Greland, Seko",
+     "name": "Anette Eriksson",
      "description": null,
-     "email": "victoria.greland@arbetsformedlingen.se",
-     "telephone": null,
-     "contact_type": null
+     "email": "Anette.Eriksson@adecco.se",
+     "telephone": "0736847116",
+     "contact_type": "Senior Rekryteringskonsult"
     },
     {
      "name": "Emma Atleström",
@@ -1150,11 +1204,11 @@
      "contact_type": "Rekryteringspartner"
     },
     {
-     "name": "Elin Yilmaz",
+     "name": "Victoria Greland, Seko",
      "description": null,
-     "email": "elin.yilmaz@arbetsformedlingen.se",
-     "telephone": "0104864682",
-     "contact_type": "Sektionschef"
+     "email": "victoria.greland@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": null
     }
    ],
    "apply_url": "https://arbetsformedlingen.varbi.com/se/what:job/jobID:1002758/type:job/where:125/apply:1",
@@ -2030,18 +2084,18 @@
    },
    "contacts": [
     {
-     "name": "Merete Salmeling",
-     "description": null,
-     "email": "merete.salmeling@vallentuna.se",
-     "telephone": "+46858786147",
-     "contact_type": "Chef Utvecklingsenheten"
-    },
-    {
      "name": "Andreas Breidenskog",
      "description": null,
      "email": "andreas.breidenskog@vallentuna.se",
      "telephone": "+46858785263",
      "contact_type": "Systemförvaltare"
+    },
+    {
+     "name": "Merete Salmeling",
+     "description": null,
+     "email": "merete.salmeling@vallentuna.se",
+     "telephone": "+46858786147",
+     "contact_type": "Chef Utvecklingsenheten"
     }
    ],
    "apply_url": "https://web103.reachmee.com/ext/I017/662/main?site=2&validator=a8902bc2fa67733e80f0e7f45ffb7dcb&lang=SE&rmpage=job&rmjob=5282&utm_medium=talentech_publishing&utm_source=jobtip",
@@ -2163,6 +2217,13 @@
    },
    "contacts": [
     {
+     "name": "Nicole Leiringer",
+     "description": null,
+     "email": "nicole.leiringer@stat-inst.se",
+     "telephone": "+46104536008",
+     "contact_type": "Facklig företrädare SEKO"
+    },
+    {
      "name": "Merja Aahtila",
      "description": null,
      "email": "merja.aahtila@stat-inst.se",
@@ -2175,13 +2236,6 @@
      "email": "per.borgesson@stat-inst.se",
      "telephone": "+46104536092",
      "contact_type": "Facklig företrädare ST/OFR"
-    },
-    {
-     "name": "Nicole Leiringer",
-     "description": null,
-     "email": "nicole.leiringer@stat-inst.se",
-     "telephone": "+46104536008",
-     "contact_type": "Facklig företrädare SEKO"
     },
     {
      "name": "Atti Allerhed",
@@ -2837,6 +2891,13 @@
    },
    "contacts": [
     {
+     "name": "Camilla Douhan, Sveriges Lärare",
+     "description": null,
+     "email": null,
+     "telephone": "08-52733680",
+     "contact_type": null
+    },
+    {
      "name": "Cem Alpek",
      "description": null,
      "email": "cem.alpek@skolverket.se",
@@ -2856,13 +2917,6 @@
      "email": "robert.moden@skolverket.se",
      "telephone": "08-52733328",
      "contact_type": "Enhetschef"
-    },
-    {
-     "name": "Camilla Douhan, Sveriges Lärare",
-     "description": null,
-     "email": null,
-     "telephone": "08-52733680",
-     "contact_type": null
     },
     {
      "name": "Lee Gleichmann, Saco",
@@ -2928,6 +2982,13 @@
    },
    "contacts": [
     {
+     "name": "Facklig   kontaktperson",
+     "description": null,
+     "email": null,
+     "telephone": "+46859126000",
+     "contact_type": "Se kommunens hemsida: www.sigtuna.se"
+    },
+    {
      "name": "Sebastian   Petersen",
      "description": null,
      "email": "sebastian.petersen@sigtuna.se",
@@ -2940,13 +3001,6 @@
      "email": "charlotte.sundquist@sigtuna.se",
      "telephone": null,
      "contact_type": "Hr-partner inriktning rekrytering"
-    },
-    {
-     "name": "Facklig   kontaktperson",
-     "description": null,
-     "email": null,
-     "telephone": "+46859126000",
-     "contact_type": "Se kommunens hemsida: www.sigtuna.se"
     }
    ],
    "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=0ea20120-5199-4f56-8919-ffc6e32a77b7&publishCode=PB&TK=aace6fc1-60dd-40a3-bd64-fe81ceda2182",
@@ -3606,18 +3660,11 @@
    },
    "contacts": [
     {
-     "name": "Ivan Cvitic",
+     "name": "Allexius Nikumaa Sundberg",
      "description": null,
-     "email": "ivan.cvitic@arbetsformedlingen.se",
+     "email": "allexius.nikumaa-sundberg@arbetsformedlingen.se",
      "telephone": null,
-     "contact_type": "Sektionschef"
-    },
-    {
-     "name": "Helena Pettersson, Saco-S",
-     "description": null,
-     "email": "helena.pettersson@arbetsformedlingen.se",
-     "telephone": null,
-     "contact_type": null
+     "contact_type": "Rekryteringspartner"
     },
     {
      "name": "Mari Jehrlander",
@@ -3627,6 +3674,13 @@
      "contact_type": "Rekryteringskonsult"
     },
     {
+     "name": "Ivan Cvitic",
+     "description": null,
+     "email": "ivan.cvitic@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": "Sektionschef"
+    },
+    {
      "name": "Victoria Greland, Seko",
      "description": null,
      "email": "victoria.greland@arbetsformedlingen.se",
@@ -3634,16 +3688,16 @@
      "contact_type": null
     },
     {
-     "name": "Allexius Nikumaa Sundberg",
-     "description": null,
-     "email": "allexius.nikumaa-sundberg@arbetsformedlingen.se",
-     "telephone": null,
-     "contact_type": "Rekryteringspartner"
-    },
-    {
      "name": "Camilla Veide, ST",
      "description": null,
      "email": "camilla.veide@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": null
+    },
+    {
+     "name": "Helena Pettersson, Saco-S",
+     "description": null,
+     "email": "helena.pettersson@arbetsformedlingen.se",
      "telephone": null,
      "contact_type": null
     }
@@ -3772,13 +3826,6 @@
    },
    "contacts": [
     {
-     "name": "Mari Jehrlander",
-     "description": null,
-     "email": "mari.jehrlander@adecco.se",
-     "telephone": null,
-     "contact_type": "Rekryteringskonsult"
-    },
-    {
      "name": "Allexius Nikumaa Sundberg",
      "description": null,
      "email": "allexius.nikumaa-sundberg@arbetsformedlingen.se",
@@ -3786,9 +3833,9 @@
      "contact_type": "Rekryteringspartner"
     },
     {
-     "name": "Victoria Greland, Seko",
+     "name": "Camilla Veide, ST",
      "description": null,
-     "email": "victoria.greland@arbetsformedlingen.se",
+     "email": "camilla.veide@arbetsformedlingen.se",
      "telephone": null,
      "contact_type": null
     },
@@ -3800,18 +3847,25 @@
      "contact_type": "Sektionschef"
     },
     {
-     "name": "Camilla Veide, ST",
-     "description": null,
-     "email": "camilla.veide@arbetsformedlingen.se",
-     "telephone": null,
-     "contact_type": null
-    },
-    {
      "name": "Helena Pettersson, Saco-S",
      "description": null,
      "email": "helena.pettersson@arbetsformedlingen.se",
      "telephone": null,
      "contact_type": null
+    },
+    {
+     "name": "Victoria Greland, Seko",
+     "description": null,
+     "email": "victoria.greland@arbetsformedlingen.se",
+     "telephone": null,
+     "contact_type": null
+    },
+    {
+     "name": "Mari Jehrlander",
+     "description": null,
+     "email": "mari.jehrlander@adecco.se",
+     "telephone": null,
+     "contact_type": "Rekryteringskonsult"
     }
    ],
    "apply_url": "https://arbetsformedlingen.varbi.com/se/what:job/jobID:1005728/type:job/where:125/apply:1",
@@ -3870,10 +3924,10 @@
    },
    "contacts": [
     {
-     "name": "Kommunal, Jeanette Hjalmarsson",
+     "name": "Vision, Annika Engberg Lordin",
      "description": null,
      "email": null,
-     "telephone": "08-7461783",
+     "telephone": "08-7461145",
      "contact_type": null
     },
     {
@@ -3884,17 +3938,17 @@
      "contact_type": null
     },
     {
+     "name": "Kommunal, Jeanette Hjalmarsson",
+     "description": null,
+     "email": null,
+     "telephone": "08-7461783",
+     "contact_type": null
+    },
+    {
      "name": "Akademikerförbundet SSR",
      "description": null,
      "email": "ssr@solna.se",
      "telephone": null,
-     "contact_type": null
-    },
-    {
-     "name": "Vision, Annika Engberg Lordin",
-     "description": null,
-     "email": null,
-     "telephone": "08-7461145",
      "contact_type": null
     }
    ],
@@ -4791,17 +4845,17 @@
    },
    "contacts": [
     {
-     "name": "Walid Ahmed",
-     "description": null,
-     "email": null,
-     "telephone": "0851832114",
-     "contact_type": null
-    },
-    {
      "name": "Fackliga representanter via kommunens växel",
      "description": null,
      "email": null,
      "telephone": "0858169000",
+     "contact_type": null
+    },
+    {
+     "name": "Walid Ahmed",
+     "description": null,
+     "email": null,
+     "telephone": "0851832114",
      "contact_type": null
     }
    ],
@@ -5379,11 +5433,11 @@
    },
    "contacts": [
     {
-     "name": "Aida Sharareh Golzar, Kommunal, förskoleverksamhet",
+     "name": "Katarina Råhlin",
      "description": null,
-     "email": "aida.golzar@stockholm.se",
-     "telephone": "076-1210506",
-     "contact_type": null
+     "email": "katarina.rahlin@stockholm.se",
+     "telephone": "08-50810379",
+     "contact_type": "Enhetschef"
     },
     {
      "name": "Michaela Martinez Ekman",
@@ -5400,11 +5454,11 @@
      "contact_type": "Områdeschef"
     },
     {
-     "name": "Katarina Råhlin",
+     "name": "Aida Sharareh Golzar, Kommunal, förskoleverksamhet",
      "description": null,
-     "email": "katarina.rahlin@stockholm.se",
-     "telephone": "08-50810379",
-     "contact_type": "Enhetschef"
+     "email": "aida.golzar@stockholm.se",
+     "telephone": "076-1210506",
+     "contact_type": null
     }
    ],
    "apply_url": "https://stockholmsstad.varbi.com/se/what:job/jobID:1003195/type:job/where:125/apply:1",
@@ -5699,18 +5753,32 @@
    },
    "contacts": [
     {
-     "name": "Christian Juntunen, Vision",
-     "description": null,
-     "email": null,
-     "telephone": "076-1222328",
-     "contact_type": null
-    },
-    {
      "name": "Per Böhlin, SSR",
      "description": null,
      "email": "per.bohlin@stockholm.se",
      "telephone": "08-50821430",
      "contact_type": null
+    },
+    {
+     "name": "Karin Wrannvik, Ledarna",
+     "description": null,
+     "email": null,
+     "telephone": "076-1290750",
+     "contact_type": null
+    },
+    {
+     "name": "Dick Morén, Saco",
+     "description": null,
+     "email": null,
+     "telephone": "08-50840622",
+     "contact_type": null
+    },
+    {
+     "name": "Daniel Gyllendahl",
+     "description": null,
+     "email": "daniel.gyllendahl@stockholm.se",
+     "telephone": "08-50811744",
+     "contact_type": "rekryteringskonsult"
     },
     {
      "name": "AnneCharlotte Persson",
@@ -5727,24 +5795,10 @@
      "contact_type": null
     },
     {
-     "name": "Daniel Gyllendahl",
-     "description": null,
-     "email": "daniel.gyllendahl@stockholm.se",
-     "telephone": "08-50811744",
-     "contact_type": "rekryteringskonsult"
-    },
-    {
-     "name": "Karin Wrannvik, Ledarna",
+     "name": "Christian Juntunen, Vision",
      "description": null,
      "email": null,
-     "telephone": "076-1290750",
-     "contact_type": null
-    },
-    {
-     "name": "Dick Morén, Saco",
-     "description": null,
-     "email": null,
-     "telephone": "08-50840622",
+     "telephone": "076-1222328",
      "contact_type": null
     }
    ],
@@ -6694,25 +6748,18 @@
    },
    "contacts": [
     {
+     "name": "Anna   Segerstedt",
+     "description": null,
+     "email": null,
+     "telephone": "+46105629038",
+     "contact_type": "Sektionschef"
+    },
+    {
      "name": "Frida   Nohlås",
      "description": null,
      "email": null,
      "telephone": "+46105629468",
      "contact_type": "Biträdande kanslichef"
-    },
-    {
-     "name": "Sofia   Ask",
-     "description": null,
-     "email": null,
-     "telephone": "+46105638710",
-     "contact_type": "Polisförbundet"
-    },
-    {
-     "name": "Karin   Hallström Norberg",
-     "description": null,
-     "email": null,
-     "telephone": "+46105629171",
-     "contact_type": "ST"
     },
     {
      "name": "Henrik   Lundin",
@@ -6722,11 +6769,18 @@
      "contact_type": "Saco-S"
     },
     {
-     "name": "Anna   Segerstedt",
+     "name": "Karin   Hallström Norberg",
      "description": null,
      "email": null,
-     "telephone": "+46105629038",
-     "contact_type": "Sektionschef"
+     "telephone": "+46105629171",
+     "contact_type": "ST"
+    },
+    {
+     "name": "Sofia   Ask",
+     "description": null,
+     "email": null,
+     "telephone": "+46105638710",
+     "contact_type": "Polisförbundet"
     }
    ],
    "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=a6bf7e0b-dfeb-488a-9456-1ca35c9f7b85&publishCode=PB&TK=a1e993a8-775f-4a96-820d-b5d0d7eaf87f",
@@ -6875,18 +6929,18 @@
    },
    "contacts": [
     {
-     "name": "Laila Bergmark, Kommunal",
-     "description": null,
-     "email": null,
-     "telephone": "08-50806017",
-     "contact_type": null
-    },
-    {
      "name": "Lill Persson",
      "description": null,
      "email": null,
      "telephone": "08-50806026",
      "contact_type": "Enhetschef"
+    },
+    {
+     "name": "Laila Bergmark, Kommunal",
+     "description": null,
+     "email": null,
+     "telephone": "08-50806017",
+     "contact_type": null
     },
     {
      "name": "Marie Sterneborg, Kommunal",
@@ -7117,17 +7171,17 @@
    },
    "contacts": [
     {
-     "name": "Eva Gustavsson",
-     "description": null,
-     "email": "eva.gustavsson@alvkarleby.se",
-     "telephone": "026-83209",
-     "contact_type": null
-    },
-    {
      "name": "Erik Klippmark, Vision",
      "description": null,
      "email": "vision@alvkarleby.se",
      "telephone": null,
+     "contact_type": null
+    },
+    {
+     "name": "Eva Gustavsson",
+     "description": null,
+     "email": "eva.gustavsson@alvkarleby.se",
+     "telephone": "026-83209",
      "contact_type": null
     }
    ],
@@ -7333,13 +7387,6 @@
    },
    "contacts": [
     {
-     "name": "Farah   Magami",
-     "description": null,
-     "email": "farah.magami@jarfalla.se",
-     "telephone": null,
-     "contact_type": "Digitaliseringschef"
-    },
-    {
      "name": "Daniel   Rosenberg",
      "description": null,
      "email": null,
@@ -7359,6 +7406,13 @@
      "email": "rekrytering.soc@jarfalla.se",
      "telephone": null,
      "contact_type": "Rekryteringssamordnare"
+    },
+    {
+     "name": "Farah   Magami",
+     "description": null,
+     "email": "farah.magami@jarfalla.se",
+     "telephone": null,
+     "contact_type": "Digitaliseringschef"
     }
    ],
    "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=d97531e9-7412-4521-9ba7-52fcf9eb5f3e&publishCode=PB&TK=5d939b04-b2a6-40ff-908e-c645d29b1492",
@@ -7418,11 +7472,11 @@
    },
    "contacts": [
     {
-     "name": "Hanna   Grönvik",
+     "name": "Therese   Nilsson",
      "description": null,
-     "email": "hanna.gronvik@jarfalla.se",
+     "email": "therese.nilsson@jarfalla.se",
      "telephone": null,
-     "contact_type": "Kommunal"
+     "contact_type": "Enhetschef"
     },
     {
      "name": "Elisabeth   Erhardt",
@@ -7432,11 +7486,11 @@
      "contact_type": "Rekryteringssamordnare"
     },
     {
-     "name": "Therese   Nilsson",
+     "name": "Hanna   Grönvik",
      "description": null,
-     "email": "therese.nilsson@jarfalla.se",
+     "email": "hanna.gronvik@jarfalla.se",
      "telephone": null,
-     "contact_type": "Enhetschef"
+     "contact_type": "Kommunal"
     }
    ],
    "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=b613abff-a79c-4119-a5ad-e8d98a2b6456&publishCode=PB&TK=766988ef-7cfe-45a8-b4e8-cfa0e7554c0b",
@@ -13128,69 +13182,6 @@
    }
   },
   {
-   "id": "31858510",
-   "title": "Rekryterare till Vattenfall",
-   "employer": "Adecco Sweden Aktiebolag",
-   "employer_url": "https://www.adecco.com/sv-se",
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-12-16T10:43:08",
-   "deadline": "2026-12-23",
-   "driving_license_required": false,
-   "scope": "Heltid",
-   "employment_type": "Vanlig anställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "bjqk_F3A_5Hk",
-    "label": "Personal- och HR-specialister",
-    "legacy_ams_taxonomy_id": "2423"
-   },
-   "scope_of_work": {
-    "min": 100,
-    "max": 100
-   },
-   "experience_required": true,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [
-    {
-     "name": "Anki Arnquist",
-     "description": null,
-     "email": "Anki.Arnquist@adecco.se",
-     "telephone": null,
-     "contact_type": "National Recruiter"
-    }
-   ],
-   "apply_url": "https://www.adecco.com/sv-se/ansok?zlid=c4deda14-b160-40dd-b14a-08f17883325b&src=ams_direct",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31858510",
-   "keywords": [
-    "rekryterare"
-   ],
-   "description": "Om tjänsten\nVi söker en Rekryterare till Vattenfall i Solna! I rollen ansvarar du självständigt för hela rekryteringsprocessen, från kravprofil och search till intervjuer, referenstagning och tillsättning. Du driver flera parallella rekryteringar inom teknik, engineering och specialistområden och har ett nära samarbete med rekryterande chefer. Du arbetar med aktiv kandidatsökning, kompetensbaserade intervjuer och strukturerat urval för att säkerställa en professionell rekryteringsprocess och en god kandidatupplevelse. Du bidrar även till utvecklingen av digitala arbetssätt och AI-stöd inom rekrytering.\n\nUppdragsperiod och omfattning:\nTjänsten som Rekryterare är ett konsultuppdrag på heltid med start 2027-01-18 och beräknas pågå till och med 2027-08-31.\n\nKrav för tjänsten:\n• Minst 3 års dokumenterad erfarenhet av att självständigt driva hela rekryteringsprocessen från uppstart till tillsättning.\n• Dokumenterad erfarenhet av rekrytering inom engineering, teknik eller tekniska specialistområden.\n• Erfarenhet av att rekrytera kompetenser på en konkurrensutsatt kandidatmarknad.\n• Praktisk erfarenhet av att självständigt söka upp, kontakta och attrahera kandidater.\n• Erfarenhet av LinkedIn Recruiter, Boolean search eller motsvarande sourcingverktyg.\n• Erfarenhet av att självständigt leda uppstartsmöten och ta fram kravprofiler.\n• Erfarenhet av att ge rekryterande chefer råd kring urval, kandidatmarknad och rekryteringsprocess.\n• Dokumenterad erfarenhet av att hantera flera parallella rekryteringsprocesser.\n• Förmåga att självständigt planera, prioritera och säkerställa framdrift i rekryteringarna.\n• Flytande svenska och engelska i tal och skrift.\n• Relevant akademisk examen, exempelvis PA-programmet, eller motsvarande arbetslivserfarenhet.\n• Erfarenhet av ATS-system.\n• Erfarenhet av kompetensbaserad intervjuteknik och strukturerat urval.\n• God digital kompetens och vana att snabbt sätta sig in i nya verktyg och arbetssätt.\n\nFör att vi ska ha möjlighet att ta dig vidare i processen behöver du tydligt redogjort i ditt CV att samtliga ovan krav är uppfyllda. Ange vilket/vilka uppdrag som påvisar efterfrågad erfarenhet. Tidsperiod ska anges i år och månad ÅÅ-MM.\n\nMeriterande för tjänsten:\n- Erfarenhet av teknisk rekrytering inom energi eller industri.\n- Erfarenhet av rekrytering i större organisationer.\n- Erfarenhet av SmartRecruiters, Alva Labs och Refapp.\n- Erfarenhet av AI-verktyg inom Talent Acquisition.\n- Erfarenhet av större volym- och projektrekryteringar.\n- Erfarenhet av processutveckling och förändringsarbete.\n\nOm dig\nVi söker dig som är självgående, ansvarstagande och van vid att självständigt driva rekryteringsprocesser. Du har lätt för att sätta dig in i nya arbetsuppgifter och kan snabbt bidra till teamets arbete.\n\nFör att säkerställa en kompetensbaserad rekrytering använder vi oss i denna process av arbetspsykologiska tester. Vi kommer att lägga stor vikt vid personlig lämplighet. Urval sker löpande och sista ansökningsdag är 2027-12-23.\n\nKontaktuppgifter\nHar du frågor om tjänsten eller rekryteringsprocessen är du varmt välkommen att kontakta ansvarig rekryterare: Anki Arnquist via Adecco´s växel 010 – 173 73 00 eller e-post: Anki.Arnquist@adecco.se\nHar du frågor angående registrering, var god kontakta supporten via info@adecco.se \nVälkommen med din ansökan!",
-   "scb_salary": {
-    "ssyk": "2423",
-    "occupation": "Personal- och HR-specialister",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 50400,
-    "source": "SCB TAB5932",
-    "p10": 36200,
-    "p25": 42400,
-    "p75": 60700,
-    "p90": 74900,
-    "mean": 53700
-   }
-  },
-  {
    "id": "31858368",
    "title": "Senior objektledare inom pm3 och systemförvaltning",
    "employer": "Letsgig AB",
@@ -15225,61 +15216,6 @@
     "p75": 70600,
     "p90": 88500,
     "mean": 62000
-   }
-  },
-  {
-   "id": "31851432",
-   "title": "Personlig assistent till kvinna i Gröndal – nära heltid",
-   "employer": "Kurera Assistans AB",
-   "employer_url": null,
-   "municipality": "Stockholm",
-   "region": "Stockholms län",
-   "published": "2026-12-14T18:46:23",
-   "deadline": "2026-12-23",
-   "driving_license_required": false,
-   "scope": null,
-   "employment_type": "Behovsanställning",
-   "salary": "Fast månads- vecko- eller timlön",
-   "salary_description": null,
-   "occupation_group": {
-    "concept_id": "sq3e_WVv_Fjd",
-    "label": "Personliga assistenter",
-    "legacy_ams_taxonomy_id": "5343"
-   },
-   "scope_of_work": {
-    "min": null,
-    "max": null
-   },
-   "experience_required": false,
-   "access_to_own_car": false,
-   "must_have": {
-    "skills": [],
-    "languages": [],
-    "work_experiences": [],
-    "education": [],
-    "education_level": []
-   },
-   "contacts": [],
-   "apply_url": "https://kurera.assistansstod.se/recruitment/apply/37/?source=2",
-   "apply_email": null,
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31851432",
-   "keywords": [
-    "\"Rusta och Matcha\""
-   ],
-   "description": "Om Kurera Assistans\nKurera Assistans är ett ungt och modernt assistansbolag. Företaget är del av Kurera Omsorg som även innefattar Individ- och familj samt Rusta och Matcha. Kurera Assistans har kontor i Malmö, Västervik och Stockholm!\n \nFör oss är våra medarbetare allt. Utan engagerade, kreativa och hjärtliga kollegor är vi ingenting. Därför tar vi varje rekrytering på största allvar och vill finnas där för vår personal under hela anställningen – med ärliga samtal, närvaro och ett genuint intresse för att alla ska trivas och utvecklas. När våra medarbetare mår bra, mår också våra kunder bra.\n \nVi strävar alltid efter att arbeta med engagemang, ansvar, nytänkande och glädje. Vi vill göra skillnad på riktigt. Hos oss finns kollektivavtal, friskvård och närvarande chefer. \n \nVi hoppas att du vill bli en del av vårt team!\r\n\r\nÄr du en trygg och omtänksam person som trivs med att arbeta nära andra människor? Vi söker nu en kvinnlig personlig assistent som vill bidra till en fungerande, aktiv och trygg vardag för en kvinna i 50-årsåldern som bor i Gröndal. Det här är en tjänst där din personlighet, ditt engagemang och din förmåga att samarbeta är minst lika viktiga som tidigare arbetslivserfarenhet.\n\nVi tror att du passar hos oss om du har ett varmt och respektfullt bemötande och känner dig trygg i mötet med andra människor. Du är en person som kan behålla lugnet, även när situationer förändras, och som förstår värdet av tydlighet, tålamod och struktur. Vi ser gärna att du är social och positiv, men också lyhörd för när det behövs lugn och ro. Du tar ansvar, kan arbeta självständigt när det behövs och tycker om att samarbeta med kollegor.\n\nFör tjänsten behöver du även:\n•\tVara rökfri och inte vara allergisk mot häst eller hund.\n•\tVara simkunnig.\n•\tHa mycket goda kunskaper i svenska, både muntligt och skriftligt.\n•\tGärna vara i åldern 35–55 år.\n•\tSe detta som din huvudsakliga sysselsättning.\n\nHar du arbetat som personlig assistent tidigare är det ett plus, men det är inget krav. Vi lägger stor vikt vid personlig lämplighet och söker framför allt någon som har ett genuint intresse för att hjälpa andra. Vi erbjuder en arbetsplats där du får möjlighet att bygga en nära och förtroendefull relation och vara delaktig i att skapa en bra vardag.\n\nSom anställd hos oss får du:\n•\tEtt varierande och meningsfullt arbete.\n•\tKollektivavtal och trygga anställningsvillkor.\n•\tMarknadsmässig lön, tjänstepension och försäkringar samt friskvårdsbidrag.\n•\tEn arbetsgivare som värdesätter kvalitet, omtanke och engagemang.\n\nI kundens lägenhet finns även ett separat jourrum som används vid nattarbete.\n\nOmfattning: Nära heltid, med möjlighet till extrapass.\nArbetstider: Varierande arbetstider under dag, kväll och natt, inklusive både aktiv natt och jour. Arbete förekommer på vardagar och helger.\nArbetsplats: Gröndal, Stockholm.\nTillträde: Snarast möjligt.\n\nVi söker dig som vill ha ett arbete där du får använda både din omtanke och din förmåga att skapa struktur och trygghet. Hos oss blir du en viktig del av en annan människas vardag och av ett arbetslag där samarbete har stor betydelse. Varmt välkommen med din ansökan - vi ser fram emot att höra mer om dig!",
-   "scb_salary": {
-    "ssyk": "5343",
-    "occupation": "Personliga assistenter",
-    "sector": "privat",
-    "sector_label": "privat sektor",
-    "year": "2025",
-    "median": 31500,
-    "source": "SCB TAB5932",
-    "p10": 25900,
-    "p25": 28300,
-    "p75": 34400,
-    "p90": 36700,
-    "mean": 31400
    }
   },
   {

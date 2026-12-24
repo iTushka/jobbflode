@@ -1,7 +1,117 @@
 {
- "updated": "2026-12-24T11:31:57+00:00",
- "count": 268,
+ "updated": "2026-12-24T20:39:43+00:00",
+ "count": 270,
  "ads": [
+  {
+   "id": "31899931",
+   "title": "Systemingenjör inom kritisk infrastruktur till LFV",
+   "employer": "Poolia AB",
+   "employer_url": "https://karriar.poolia.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-24T12:55:37",
+   "deadline": "2027-01-10",
+   "driving_license_required": true,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://karriar.poolia.se/jobs/8532456-systemingenjor-inom-kritisk-infrastruktur-till-lfv/applications/new?promotion=2365854-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31899931",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Vi leder flyget – i takt med tiden, i alla lägen. LFV är Sveriges ledande aktör inom flygtrafikledning för civil och militär luftfart med tillhörande tjänster. Vi erbjuder flygtrafikledning och relaterade tjänster både nationellt och internationellt. Våra flygledare leder dagligen cirka 2 000 flygplan i svenskt luftrum. LFV var först i världen med flygtrafikledning på distans och vi driver digitaliseringen inom flera områden. Genom olika samarbeten är vi med och effektiviserar det europeiska luftrummet. Läs mer om LFV, www.lfv.se.\nVill du arbeta med tekniska lösningar inom flygtrafik och samtidigt bidra till samhällskritisk kommunikation? LFV söker nu en Systemingenjör inom CNS till vårt team på Arlanda flygplats. Hos oss får du en unik möjlighet att arbeta med flygtrafikens kommunikationssystem - vill du vara med och bli en del av vår framtidsresa?\nOm rollen  I rollen som Systemingenjör erbjuds du ett utmanande och stimulerande arbete i en spännande miljö inom vår luftfartsenhet med inriktning på flygledningssystem, kommunikations-, navigations- och radarsystem (CNS). Du kommer att vara en viktig länk i kedjan att upprätthålla den tekniska säkerheten kring luftfarten och flygtrafiken.\nArbetet omfattar både förebyggande och felavhjälpande underhåll av komplexa och unika system. Du kommer också att bli involverad i olika projekt kopplat till de olika systemgrupperna. Vidare är du delaktig i tekniska utredningar samt skapar teknisk dokumentation och rapporter. Nedan är exempel på våra olika områden:\n• Radiosystem\n• Navigationssystem\n• Radarsystem\n• Flygledningssystem\n• Meteorologiska system\n• IP Nätverk och PC-applikationer\nFlertalet av systemen på flygplatsen är av unik karaktär. Därför kommer du som Systemingenjör att genomgå en grundutbildning och ett antal specifika påbyggnadskurser. Du får arbeta hos en aktör som är ledande inom sin bransch och du blir en del av ett team som består av ambitiösa och engagerade kollegor.\nDu kommer även att resa till närliggande tekniska anläggningar för att hantera utrustning utanför Arlanda. Arbetet sker både självständigt och i nära samarbete med andra systemingenjörer och följer gällande kvalitets- och säkerhetskrav. Beredskap ingår i rollen.  Vem är du?  Vi söker dig som har en teknisk bakgrund både i praktik och teori, med minst en treårig gymnasieutbildning inom teknik eller en högskoleingenjörsexamen. Vidare är du bekant med olika typer av mätinstrument och verktyg. Du har gärna erfarenhet av radioteknik, analog och digital elektronik samt mekanik och känner dig trygg med att arbeta med teletekniska system.\nVi ser gärna att du har erfarenhet av:\n• Radioteknik och telekommunikation.\n• Antennsystem, radiolänk eller transmissionslösningar.\n• Drift och underhåll av tekniska system.\n• Erfarenhet av flygplats- eller luftfartssystem samt elkompetens är meriterande.\nDu har goda kunskaper i både svenska och engelska, i tal och skrift. För rollen krävs giltigt manuellt B-körkort, och du kommer att behöva bli godkänd för mastklättring. Som person har du ett starkt teknikintresse och trivs i en roll där du får ta ansvar och bidra till samhällsviktig verksamhet. Du är initiativtagande, strukturerad och har god samarbetsförmåga. Ditt arbete präglas av kvalitet, säkerhet och hög servicegrad. \nTjänsten är en tillsvidareanställning med placeringsort Arlanda.\nÖvrig information  Innan anställning genomför LFV en säkerhetsprövning som bland annat innefattar registerkontroll, säkerhetsintervju och drogtest. Denna tjänst kräver svenskt medborgarskap. Som anställd hos oss kommer du arbeta i en spännande bransch som ständigt utvecklas genom teknik, forskning och internationella samarbeten. Vidare får du en trygg och marknadsmässig anställning med bra förmåner som t ex utökad semester, företagshälsovård och förmånliga pensionsvillkor.\nKontakt\nI den här rekryteringen samarbetar LFV med Poolia. Vid frågor är du välkommen att kontakta ansvarig rekryteringskonsult Sofie Cardegren, 073 344 71 76, sofie.cardegren@poolia.se.\nFacklig kontakt SACO\nRoman Stridh\n011-19 20 00\nFacklig kontakt ST\nJohan Mälman\n011-19 20 00\nVarmt välkommen med din ansökan!",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31899887",
+   "title": "Drifttekniker - Inom Rakel till LFV / Bromma",
+   "employer": "Poolia AB",
+   "employer_url": "https://karriar.poolia.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-24T12:54:19",
+   "deadline": "2027-01-10",
+   "driving_license_required": true,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://karriar.poolia.se/jobs/8578768-drifttekniker-inom-rakel-till-lfv-bromma/applications/new?promotion=2365853-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31899887",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Vill du ha en viktig roll där du bidrar till att säkerställa stabil och tillförlitlig kommunikation i en samhällsviktig tjänst?\nLFV söker nu en serviceinriktade drifttekniker som vill arbeta med drift, underhåll och installation av TETRA-relaterad utrustning i en miljö där kvalitet och säkerhet står i fokus. Du kommer arbeta med ett uppdrag inom kritisk kommunikation som omfattar felsökning, förebyggande och avhjälpande underhåll av det nationella radiokommunikationssystemet Rakel.\nPå LFV kommer du och dina kollegor att säkerställa pålitlig och säker kommunikation för samhällsviktiga funktioner inom områden som allmän ordning, säkerhet, hälsa och totalförsvar.\nOm tjänsten Som drifttekniker hos LFV arbetar du med drift, underhåll och vidareutveckling av utrustning kopplad till TETRA-nät. Det är en varierande roll med både praktiska och tekniska moment där din insats är avgörande för att kommunikationen fungerar dygnet runt. Rollen erbjuder bred kompetensutveckling och goda möjligheter att växa inom både teknik och ansvar.\nArbetet omfattar fältinsatser där du snabbt kan behöva åka ut till site vid driftstörningar eller planerade uppdrag. Du arbetar både självständigt och i nära samarbete med kollegor, och har tät kontakt med kunder och tekniska team.\nDina arbetsuppgifter i huvudsak • Felsöka, underhålla och installera teknisk utrustning, både självständigt och i team. • Komplex felanalys samt lösa olika nivåer av nätverksproblem för att säkerställa hög tillgänglighet av system. • Säkerställa funktion och tillgänglighet i Radio-, Transmissions- och IT-utrustning. • Prestandaförbättringar och uppgraderingar av system såväl hårdvara som mjukvara. • Skapa dokumentation och tekniska rapporter.\nVem är du? Du är ansvarstagande och engagerad i ditt arbete, med förmåga att ta egna initiativ och samarbeta väl med andra, både internt och externt. Ditt arbete präglas av affärsmässighet, kvalitet och hög servicegrad.\nVi söker dig som är tekniskt intresserad och vill utvecklas inom flera teknikområden. Du arbetar strukturerat och kommunikativt, med fokus på dokumentation, noggrannhet och ett högt säkerhetsmedvetande. Rollen passar dig som trivs med varierande arbetsuppgifter och som bidrar till helheten i teamet genom engagemang och ansvar.\nVi ser att du har: • Erfarenhet av teletekniska system, inriktning radio-/mobilnät samt kraftförsörjning. • Erfarenhet av radioteknik, transmission och IT-infrastruktur eller motsvarande. • Möjlighet att arbeta på hög höjd, mastarbete för Radiolänk. • Erfarenhet av tekniska installationsarbeten. • Erfarenhet av serverdrift och IP-nätverk. • Självständigt arbete i fält med krav på kvalitet och dokumentation. • Manuellt B-körkort. • Goda kunskaper i svenska och engelska, både i tal och skrift. • Treårig gymnasieutbildning inom teknik eller motsvarande.\nMeriterande för denna tjänst är: • Erfarenhet av arbete i TETRA-miljö. • Erfarenhet av radiotekniska mätningar på antennsystem och radiolänk. • Erfarenhet av arbete med samhällskritisk infrastruktur. • Erfarenhet av brandväggar och routing eller motsvarande. • Erfarenhet av arbete i projektform eller tekniska förbättringsteam. • Kunskap om virtualisering (t.ex. VMware), server- och lagringslösningar.\nÖvrig information Tjänsten är en tillsvidareanställning med placeringsort Bromma. Beredskapstjänstgöring ingår och övernattningar kan förekomma i tjänsten.\nInnan anställning genomför LFV en säkerhetsprövning som bland annat innefattar registerkontroll, säkerhetsintervju och drogtest. Denna tjänst kräver svenskt medborgarskap.\nOm LFV Vi leder flyget - i takt med tiden, i alla lägen. LFV är Sveriges ledande aktör inom flygtrafikledning för civil och militär luftfart med tillhörande tjänster. Vi erbjuder flygtrafikledning och relaterade tjänster både nationellt och internationellt. Våra flygledare leder dagligen cirka 2 000 flygplan i svenskt luftrum. LFV var först i världen med flygtrafikledning på distans och vi driver digitaliseringen inom flera områden. Genom olika samarbeten är vi med och effektiviserar det europeiska luftrummet. Läs mer om LFV här - https://www.lfv.se/.\nVarmt välkommen med din ansökan!\nKontakt Sofie Cardegren Ansvarig rekryterare Poolia Sofie.cardegren@poolia.se\nFacklig kontakt SACO Roman Stridh 011-19 20 00\nFacklig kontakt ST Johan Mälman 011-19 20 00",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
   {
    "id": "31899524",
    "title": "Senior Resurskoordinator / Team Lead inom AI och IT",

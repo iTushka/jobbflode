@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:00:10+00:00",
+ "updated": "2026-12-26T19:25:31+00:00",
  "count": 220,
  "ads": [
   {
@@ -13745,8 +13745,8 @@
   }
  ],
  "scb_table": {
-  "table": "TAB5932",
-  "api": "v2"
+  "table": "https://api.scb.se/OV0104/v1/doris/sv/ssd/AM/AM0110/AM0110A/LoneSpridSektYrk4AN",
+  "api": "v1"
  },
  "scb_salary_note": "Jämförelselön från SCB:s lönestrukturstatistik per yrke (SSYK 2012) och sektor, månadslön heltid. Sektor gissad från arbetsgivarens namn."
 }

@@ -1,7 +1,180 @@
 {
- "updated": "2026-12-29T12:37:26+00:00",
- "count": 161,
+ "updated": "2026-12-29T21:50:23+00:00",
+ "count": 164,
  "ads": [
+  {
+   "id": "31909928",
+   "title": "Project Manager, Digital Transformation & Adoption | Early Career Program",
+   "employer": "Ericsson AB",
+   "employer_url": "www.ericsson.com",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T22:25:05",
+   "deadline": "2026-12-30",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://ericsson-ab.contactrh.com/jobs/9669/44656478",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31909928",
+   "keywords": [
+    "kvalitetssamordnare"
+   ],
+   "description": "Company description:\nEricsson AB\nJob description:   About this opportunity   Ericsson’s Early Career Program is an 18-month journey for you who are recently graduated or have up to five years of relevant experience. Through three rotations, including one international and market exposure, you will tackle challenges that matter, work alongside people who expect you to contribute, question, and move things forward.\n  \n The Excellerate track is designed to develop future leaders who are motivated by performance, pace, and commercial impact. You’ll rotate across Sales, Commercial Management, Strategy, Supply, Finance and more. Working on priorities that directly influence results and learning how different parts of the business connect to create value.\n  \n This isn’t a programme where you sit on the sidelines. From day one, you’re hired into a role, trusted to contribute, supported to grow, and expected to make an impact. Find out more about the Early Career program here.\n  \n Your journey within the Early Career Program will start as a Project Manager at Digital Tranformation & Adoption team.\n     What you will do   You will help turn Service Area Networks' digital solutions into real business change. The unit drives cross-functional digital programs and transformation initiatives. It also drives structured adoption across Market Areas, moving from reactive rollout support to predictable business outcomes. Our ambition is to make end-to-end service delivery more efficient and competitive through digitalization. You are hired into a real role from day one and trusted to contribute.\n  \n  Understand the needs of users in Market Areas and Customer Units, and work with adoption CoEs in offshore hubs (India and Mexico) on adoption and delivery alignment. Help drive adoption and change management of digital solutions across Market Areas.\n Support the definition and tracking of adoption KPIs: usage, satisfaction, value realization and change readiness.\n Contribute to competence building, internal communication and change management through user materials, training, AI-driven ways of working, value propositions, user impact and beta feedback.\n Take ownership of a defined scope, such as an adoption workstream, a program in the register or an E2E test-bed, while supporting the rollout of standardized solutions and reuse across domains.\n Help prepare the consolidated program and portfolio view for management.\n Contribute to addressing market-specific challenges and support digital program coordination, including tracking progress, readiness, ownership and risks in Confluence.\n      You will bring    A university degree in Business, Engineering, IT, Information Systems or a related field, with relevant experience being an advantage.\n Strong analytical and structuring skills, and the ability to turn complex problems into clear stories.\n Good communication and stakeholder management skills, and comfort working across teams and cultures.\n Interest in digital transformation, change management and AI.\n Take ownership, show initiative and demonstrate a strong drive to deliver results.\n Stay curious, collaborate with others and challenge existing ways of working.\n  \n \n What you get\n  A role with real responsibility from day one.\n A mentor and a network across the business.\n Skill building and a global placement.\n Exposure to senior leaders through the program and the unit.\n  \n \n Please note that as we approach the holiday season, we expect to start to review applications in early January. We look forward to receiving your application!",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 56900,
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
+   }
+  },
+  {
+   "id": "31909589",
+   "title": "Senior plattformsingenjör för en intern utvecklarplattform",
+   "employer": "Agile Resources AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T16:59:01",
+   "deadline": "2027-01-10",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Neethi Gopinadh",
+     "description": null,
+     "email": "neethi.gopinadh@agile.nu",
+     "telephone": "0760203611",
+     "contact_type": "Rekryterare"
+    }
+   ],
+   "apply_url": "https://recruit.agile.nu/apply/jp-482f7b8a8b93af5d?source=platsbanken",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31909589",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Du bygger och driver en plattform där utvecklingsteam själva kan skapa miljöer, testa kod och driftsätta tjänster. Du tar fram återanvändbara mallar, automatiserar leveranser och följer upp plattformens tillförlitlighet.\nRoller och kompetens\n\nDu har byggt och förvaltat utvecklarplattformar i molnet och arbetat med Kubernetes, GitOps, infrastruktur som kod och CI/CD. Du skriver och granskar kod och använder AI-stöd i det dagliga arbetet. Azure och GitHub Actions är meriterande. Flytande svenska och engelska krävs.\nUppdragets period och omfattning\n\n2027-01-11 – 2027-06-30. Heltid i Stockholm, 40 timmar per vecka med 40 procent distansarbete.\nAnsök senast 2027-01-10.",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
+  {
+   "id": "31908740",
+   "title": "Senior objektledare till vår kund i Södertälje",
+   "employer": "Uniflex AB",
+   "employer_url": "https://karriar.uniflex.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T14:55:12",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://karriar.uniflex.se/jobs/8913425-senior-objektledare-till-var-kund-i-sodertalje/applications/new?promotion=2368303-arbetsformedlingen",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31908740",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "Om tjänsten\nVi söker nu en erfaren och driven förvaltningsledare till vår kund i Södertälje. Här får du en central roll i att skapa struktur, driva förbättringar och säkerställa att verksamhetens behov omsätts till konkreta resultat.\nSom senior förvaltningsledare kommer du att ansvara för att leda och vidareutveckla förvaltningsobjektet Verksamhetsstöd. Rollen innebär ett nära samarbete med verksamheten, IT och andra berörda funktioner, där du bidrar till att skapa en långsiktigt hållbar och verksamhetsanpassad förvaltning.\nDu kommer att arbeta både strategiskt och operativt med att utveckla gemensamma arbetssätt, prioritera verksamhetsbehov och säkerställa att organisationens IT-stöd och processer förvaltas och utvecklas på ett effektivt sätt.\nArbetsuppgifter\nDina huvudsakliga arbetsuppgifter innefattar bland annat:\n\nLeda och utveckla det löpande förvaltningsarbetet inom Verksamhetsstöd.\n\n\nTa fram och vidareutveckla objektplaner, prioriteringar och beslutsunderlag.\n\n\nIdentifiera och strukturera verksamhetsbehov samt omsätta dessa till konkreta förbättringsaktiviteter.\n\n\nAnsvara för planering, budgetunderlag, ekonomisk uppföljning och resursbehov.\n\n\nSamordna arbetet mellan verksamhet, IT och externa leverantörer.\n\n\nKartlägga och följa upp system, applikationer och deras livscykler.\n\n\nUtveckla gemensamma processer, rutiner och arbetssätt inom förvaltningsorganisationen.\n\n\nTjänsten är ett konsultuppdrag på heltid med planerad start i februari 2027. Arbetet utförs huvudsakligen på plats hos kunden i Södertälje.\nVem är du?\nVi söker dig som har gedigen erfarenhet av förvaltningsledning eller systemförvaltning och som trivs i en roll där du får kombinera strategiskt arbete med operativt genomförande.\nFör att vara aktuell för tjänsten ser vi att du har:\n\nMångårig dokumenterad erfarenhet som senior objektledare, förvaltningsledare eller motsvarande.\n\n\nErfarenhet av att självständigt leda större eller verksamhetskritiska förvaltningsobjekt eller projekt.\n\n\nMycket god kunskap om pm3 eller motsvarande förvaltningsmodell.\n\n\nErfarenhet av objektplanering, prioritering och ekonomisk uppföljning.\n\n\nErfarenhet av kravställning, leverantörsstyrning och systemförvaltning.\n\n\nKunskap om system- och applikationsportföljer samt livscykelhantering.\n\n\nVana att ta fram beslutsunderlag för styrgrupper eller ledning.\n\n\nMycket goda kunskaper i svenska, både i tal och skrift.\n\n\nDet är meriterande om du har erfarenhet från energibranschen, offentlig verksamhet eller andra samhällsviktiga verksamheter. Även erfarenhet av förändringsledning, portföljstyrning, informationssäkerhet eller PPS är meriterande.\nSom person är du strukturerad, analytisk och kommunikativ. Du har en naturlig förmåga att skapa förtroende och samarbete mellan olika funktioner och trivs med att driva arbetet framåt. Du är lösningsorienterad, pedagogisk och trygg i att fatta beslut och hantera komplexa frågor.\nOm verksamheten\nVår kund är en etablerad aktör inom energisektorn med fokus på samhällsnytta, hållbarhet och ständig utveckling. Verksamheten arbetar kontinuerligt med att förbättra sina processer och digitala stöd för att skapa en effektiv och långsiktigt hållbar organisation.\nAnsökan\nLåter detta som en tjänst för dig? Varmt välkommen med din ansökan!\nUrval och intervjuer sker löpande. Observera att uppdraget kan komma att omfattas av säkerhetsprövning.\nOm företaget Uniflex är ett av Sveriges ledande bemannings- och rekryteringsföretag med över 20 års erfarenhet av att matcha rätt kompetens med rätt arbetsplats.\nSedan 2002 har vi hjälpt företag att hitta rätt kompetens inom industri, teknik, produktion, lager och logistik – från operativa roller till produktionsnära ledare och specialister. Genom bemanning, rekrytering och samarbeten med underkonsulter matchar vi varje dag medarbetare med företag över hela landet.\nLet’s get to work!",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 53600,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44400,
+    "p75": 63300,
+    "p90": 71100,
+    "mean": 54900
+   }
+  },
   {
    "id": "31908263",
    "title": "Jobboach för unga sökes till arbetsmarknadsenheten i Upplands-Bro",
@@ -9969,6 +10142,28 @@
   }
  ],
  "scb_table": {
+  "contents": {
+   "median": "Medianlön",
+   "p10": "10:e percentilen",
+   "p25": "25:e percentilen",
+   "p75": "75:e percentilen",
+   "p90": "90:e percentilen",
+   "mean": "Månadslön"
+  },
+  "all_contents": [
+   "Månadslön",
+   "Medianlön",
+   "10:e percentilen",
+   "25:e percentilen",
+   "75:e percentilen",
+   "90:e percentilen",
+   "Månadslön, 95 procent konfidensintervall",
+   "Medianlön, 95 procent konfidensintervall",
+   "Månadslön, 10:e percentilen, 95 procent konfidensintervall",
+   "Månadslön, 25:e percentilen, 95 procent konfidensintervall",
+   "Månadslön, 75:e percentilen, 95 procent konfidensintervall",
+   "Månadslön, 90:e percentilen, 95 procent konfidensintervall"
+  ],
   "table": "TAB5932",
   "api": "v2"
  },

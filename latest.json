@@ -1,7 +1,1152 @@
 {
- "updated": "2026-12-29T00:12:09+00:00",
- "count": 142,
+ "updated": "2026-12-29T12:37:26+00:00",
+ "count": 161,
  "ads": [
+  {
+   "id": "31908263",
+   "title": "Jobboach för unga sökes till arbetsmarknadsenheten i Upplands-Bro",
+   "employer": "Upplands-Bro kommun",
+   "employer_url": "https://upplands-bro.varbi.com",
+   "municipality": "Upplands-Bro",
+   "region": "Stockholms län",
+   "published": "2026-12-29T13:36:18",
+   "deadline": "2027-01-06",
+   "driving_license_required": true,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [
+     {
+      "weight": 10,
+      "concept_id": "gPCx_T6e_6P8",
+      "label": "Jobbcoach/Utbildningscoach",
+      "legacy_ams_taxonomy_id": "7429"
+     }
+    ],
+    "education": [
+     {
+      "weight": 10,
+      "concept_id": "4Yyd_cXY_81C",
+      "label": "Socialt arbete och omsorg",
+      "legacy_ams_taxonomy_id": "21"
+     }
+    ],
+    "education_level": [
+     {
+      "weight": 10,
+      "concept_id": "asZm_TEQ_Srk",
+      "label": "Eftergymnasial utbildning två år eller längre",
+      "legacy_ams_taxonomy_id": "6"
+     }
+    ]
+   },
+   "contacts": [
+    {
+     "name": "Anna Eriksson",
+     "description": null,
+     "email": "anna.eriksson2@upplands-bro.se",
+     "telephone": "08-58169000",
+     "contact_type": null
+    },
+    {
+     "name": "Fackliga representanter via kommunens växel",
+     "description": null,
+     "email": null,
+     "telephone": "08-58169000",
+     "contact_type": null
+    }
+   ],
+   "apply_url": "https://upplands-bro.varbi.com/se/what:job/jobID:1005620/type:job/where:125/apply:1",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31908263",
+   "keywords": [
+    "arbetsgivarkontakter",
+    "jobbcoach"
+   ],
+   "description": "I Upplands-Bro kommun är vi cirka 2000 medarbetare som arbetar med att ge våra invånare och besökare bästa möjliga service och upplevelse av kommunen. Hos oss är du med och bygger en kommun där helhetssyn, engagemang och professionalitet genomsyrar organisationen och tillsammans arbetar vi med att utföra det gemensamma samhällsuppdraget. \nPå arbetsmarknadsenheten, AME jobbar ett team på 13 personer för att stötta medborgare mellan 16-66 år att komma i sysselsättning och egen försörjning. Inom enheten finns flera olika verksamheter: Jobbcenter, Framtidslabbet, Kommunalt Aktivitetsansvar, KAA samt kommunens ferieverksamhet. Nu söker vårt kunniga och engagerade team en nya kollega till rollen som jobbcoach för unga, som tillsammans med kollegiet ska fortsätta att stötta våra deltagare på olika sätt. \nFör gruppen ungdomar och unga vuxna har AME två särskilda uppdrag; dels det Kommunala Aktivitetsansvaret, KAA som är ett uppdrag inom Skollagen för målgruppen ungdomar 16-19 år som inte går i gymnasieskolan och saknar gymnasieexamen. Dels finns också Framtidslabbet, som är ett särskilt stöd kommunen erbjuder unga vuxna upp till 29 år. Inom båda dessa uppdrag stöttar och arbetar vi motiverande med målgruppen, för att hjälpa dem att återgå till studier eller vidare till annan sysselsättning. Inom både KAA och Framtidslabbet finns behov av att kunna erbjuda deltagarna praktikplats, vilket brukar vara ett bra första steg in på arbetsmarknaden.\nArbetsbeskrivning\nI rollen som jobbcoach för unga ingår du främst i KAA-teamet som består av studie- och yrkesvägledare och KAA-samordnare. Tillsammans med kollegorna i teamet arbetar du med att ta emot deltagare, kartlägga deras bakgrund, behov och intressen för att sedan göra individuella planeringar som ni sedan också systematiskt följer upp. Du samarbetar även med enhetens arbetsgivarkoordinator i kontakten med aktuella arbetsgivare för att matcha ut deltagare i praktik eller arbete. \nEn central del av ditt arbete är att motivera, stärka och vägleda de unga deltagarna så att de får möjlighet att utveckla sina förmågor, med en grundläggande tilltro att varje människa kan växa med rätt stöd. \n I uppdraget ingår bland annat att:\nTräffa deltagare, kartlägga och analysera deras behov för att sedan stötta dem i att göra stegförflyttning mot egen försörjning.\nHjälpa deltagare att skriva CV, intervjuträna och söka arbeten.\nHålla i gruppaktiviteter, exempelvis workshops som syftar till att stärka deltagarnas möjligheter på arbetsmarknaden.\nI samråd med kollegorna inom KAA och arbetsgivarkoordinator stötta i matchning, så både den arbetssökande och arbetsgivarens behov och förutsättningar tillgodoses.\nFortsätta att utveckla verksamheten genom att hitta nya vägar för att hjälpa vår målgrupp vidare ut i sysselsättning.\n\nVi söker dig som:\nhar eftergymnasial utbildning inom exempelvis beteendevetenskap eller studie- och yrkesvägledning alternativt annan erfarenhet som arbetsgivaren bedömer som likvärdig.\nHar erfarenhet av arbete inom offentlig verksamhet samt erfarenhet av arbete med målgruppen unga arbetslösa.\nHar erfarenhet av att arbeta med personer med särskilda behov, exempelvis olika diagnoser som NPF eller psykisk ohälsa.\nHar erfarenhet av arbete med arbetsgivarkontakter för praktikplatsanskaffning, matchning och stöd i anställningsprocesser.\nBehärskar svenska väl, både i tal och skrift samt har god administrativ förmåga och kan dokumentera enligt gällande rutiner.\nHar god digital kompetens och vana att arbeta i olika system.\nGärna har B-körkort då resor i tjänsten kan förekomma.\n\nVi lägger stor vikt på dina personliga egenskaper. Du är en person som har lätt för att skapa förtroendefulla relationer och möter människor med respekt och lyhördhet. Du har ett genuint engagemang för målgruppen och drivs av att göra skillnad. Du arbetar strukturerat och självständigt, samtidigt som du är en lagspelare som gärna delar med dig av din kompetens och bidrar till gruppens utveckling. Din samarbetsförmåga är god och du trivs i en verksamhet där flexibilitet och initiativförmåga värderas högt.\nVi erbjuder\nUpplands-Bro kommun har den lilla kommunens fördelar med bland annat korta beslutsvägar och stor möjlighet att vara delaktig i arbetets utveckling. Utgångspunkten för våra uppdrag är den gemensamma arbetsplatsen, där vi tillsammans utvecklar verksamheten och skapar förutsättningar för samarbete. Vi har system som möjliggör arbete på distans i överenskommelse med chef och när verksamheten tillåter. Kommunen arbetar aktivt för att öka jämställdhet och mångfald på arbetsplatserna, varför vi gärna ser sökande som bidrar till detta. Läs mer om kommunen som arbetsgivare här.\nOm tjänsten\nTjänsten är tillsvidare. Provanställning kan komma att tillämpas. Tillträde enligt överenskommelse.\nOm rekryteringsprocessen\nVi ser fram emot att ta emot din ansökan senast 6 januari 2027. Du ansöker enkelt genom att bifoga ditt CV, men utan personligt brev. Svara i stället på våra urvalsfrågor. Bakgrundskontroll samt referenstagning genomförs på slutkandidat. \nUrval och intervjuer sker löpande under annonseringsperioden, så vänta inte med att skicka in din ansökan.\nAlla erbjudanden om annonsering och hjälp i rekryteringsprocessen undanbedes.\nVarmt välkommen med din ansökan!\n \nUpplands-Bro kommun är en av Sveriges mest expansiva kommuner där utveckling står i centrum. Vi välkomnar dig till en arbetsplats där ledorden i vårt arbete och förhållningssätt är Helhetssyn, Engagemang och Professionalitet.",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "alla",
+    "sector_label": "samtliga sektorer",
+    "year": "2025",
+    "median": 36200,
+    "source": "SCB TAB5932",
+    "p10": 33000,
+    "p25": 34600,
+    "p75": 38600,
+    "p90": 41200,
+    "mean": 36900
+   }
+  },
+  {
+   "id": "31908151",
+   "title": "Allakando läxhjälp Uppsala, privatlärare, Allmän läxhjälp",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Uppsala",
+   "region": "Uppsala län",
+   "published": "2026-12-29T13:11:25",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31908151",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar. hv\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31907908",
+   "title": "Head of AI & Technology",
+   "employer": "HelloLilly AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T11:55:00",
+   "deadline": "2027-01-18",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tillsvidareanställning (inkl. eventuell provanställning)",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "UXKZ_3zZ_ipB",
+    "label": "Systemanalytiker och IT-arkitekter m.fl.",
+    "legacy_ams_taxonomy_id": "2511"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [
+     {
+      "weight": 10,
+      "concept_id": "zSLA_vw2_FXN",
+      "label": "Svenska",
+      "legacy_ams_taxonomy_id": "502"
+     },
+     {
+      "weight": 10,
+      "concept_id": "NVxJ_hLg_TYS",
+      "label": "Engelska",
+      "legacy_ams_taxonomy_id": "283"
+     }
+    ],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://hellolilly.careers.haileyhr.app/sv-SE/job/cb887d11-42d1-446f-bb79-a8f9043f7133/f1c31ab1-1a12-49c3-8953-da9877f9a8e0/487aae1d-842f-40ae-bd3b-922da6840a51",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907908",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "HelloLilly grundades 2021 och har på fem år gått från noll till en av Sveriges mest snabbväxande och nytänkande aktörer inom matchning, omställning, karriärvägledning och kompetensförsörjning. I mars 2026 tog vi över Lernias matchningsverksamhet, och i dag finns våra coacher i över 50 kommuner. Sociala medier har varit vår superkraft sedan starten. Det som började som en marknadsföringsstyrka blev en kärnkompetens, och sedan ett eget affärsområde: Reach. HelloLilly vill att AI, data och automation ska vara lika naturligt i verksamheten som sociala medier redan är. Det ska prägla både hur bolaget leds och arbetar internt och hur det möter deltagare, kunder och arbetsgivare. Vi jobbar redan aktivt med AI och digitalisering. Nu söker vi dig som tar oss till nästa steg. \nDin roll \nDu äger vår AI- och teknikutveckling, sitter i ledningsgruppen och rapporterar till vd. Rollen är både strategisk och operativ: du sätter riktningen och bygger också själv. Informationssäkerhet, GDPR och våra uppdragsgivares krav är en självklar grund i allt du gör. Traditionell IT-support och drift av vår IT-arbetsplatsmiljö ligger utanför rollen. \nDu ansvarar för: \nStrategi och ramar: Du sätter riktningen för hur vi använder AI och teknik och prioriterar det som ger störst effekt. \nSäkerhet och regelefterlevnad: Du leder och samordnar arbetet med informations- och cybersäkerhet och ser till att vi följer GDPR, AI-förordningen och uppdragsgivarnas krav. \nUtveckling av våra lösningar: Du bygger och förvaltar säkra, stabila lösningar och utvecklar vårt datastöd för verksamhetsstyrning, analys och beslutsstöd. \nKompetens i organisationen: Du sprider AI-kunskap, tar vara på kollegors idéer och rekryterar på sikt fler utvecklare. \n\nVi söker dig som \nÄr van att kombinera strategiskt arbete med praktisk teknikutveckling \nHar byggt och driftsatt AI-lösningar som används \nFörstår datasäkerhet och säkerhetsrisker kopplade till AI \nKan leda och förklara teknik för icke-tekniker \nVi söker dig som har jobbat med GDPR och känsliga personuppgifter \nVi söker dig som talar flytande svenska och engelska \n\nVi erbjuder \nEn plats vid ledningsbordet, mandat att förändra hur vi arbetar och ett jobb där tekniken gör skillnad för människor. \nUrval och kontakt \nVi ser gärna exempel på vad du har byggt, och ett praktiskt betalt case ingår i processen. \nFrågor? Kontakta ansvarig rekryterare Paolo Carlstedt-Borg på paolo.carlstedt-borg@hellolilly.se.",
+   "scb_salary": {
+    "ssyk": "2511",
+    "occupation": "Systemanalytiker och IT-arkitekter m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 60000,
+    "source": "SCB TAB5932",
+    "p10": 43800,
+    "p25": 52500,
+    "p75": 70900,
+    "p90": 81300,
+    "mean": 62300
+   }
+  },
+  {
+   "id": "31907910",
+   "title": "Allakando läxhjälp Stockholm, privatlärare, Svenska",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T11:54:15",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907910",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31907914",
+   "title": "Allakando läxhjälp Stockholm, privatlärare, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T11:54:10",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907914",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31907722",
+   "title": "Allakando läxhjälp Nynäshamn, privatlärare, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/",
+   "municipality": "Nynäshamn",
+   "region": "Stockholms län",
+   "published": "2026-12-29T11:15:25",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907722",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar. hv\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\n⠀\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31907673",
+   "title": "Utvecklingsledare inom digitalisering och verksamhetsutveckling ",
+   "employer": "Kommunalförbundet Sjukvård och Omsorg i Norrtälj",
+   "employer_url": null,
+   "municipality": "Norrtälje",
+   "region": "Stockholms län",
+   "published": "2026-12-29T11:00:08",
+   "deadline": "2027-01-31",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Maria   Klockare",
+     "description": null,
+     "email": "maria.klockare@norrtalje.se",
+     "telephone": null,
+     "contact_type": "Avdelningschef"
+    }
+   ],
+   "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=df162bf2-116d-4ad7-a6a6-62ff23c0ece7&publishCode=PB&TK=63dd6ead-b473-43ba-8c62-baa5c918efe0",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907673",
+   "keywords": [
+    "utvecklingsledare",
+    "verksamhetsutvecklare",
+    "välfärdsteknik"
+   ],
+   "description": "1 plats(er). \r\n\r\n\nVill du vara med och utveckla framtidens vård och omsorg genom digitalisering? \nKommunalförbundet Sjukvård och omsorg i Norrtälje (KSON) söker en utvecklingsledare som vill driva verksamhetsutveckling med stöd av digitalisering och ny teknik. \nHos oss får du en central roll i att omsätta verksamhetens behov till hållbara digitala lösningar. Du arbetar både taktiskt och operativt och blir en del av ett team som driver digitaliseringsprojekt i nära samarbete med våra systemförvaltare. \n\nUppdraget\nSom utvecklingsledare leder och samordnar du utvecklingsprojekt, från behovsanalys och kravställning till upphandling, införande och uppföljning. Du bidrar till att digitala lösningar skapar konkret verksamhetsnytta och kan förvaltas och utvecklas långsiktigt. \nI dina arbetsuppgifter ingår att: \n\nLeda och samordna projekt inom digitalisering och verksamhetsutveckling. \n\n\nGenomföra behovsanalyser, processkartläggningar och kravställning. \n\n\nTa fram kravspecifikationer, utredningar och beslutsunderlag inför upphandling av IT-system och digitala tjänster. \n\n\nLeda och samordna verksamhetens arbete vid upphandling, införande och vidareutveckling av digitala lösningar. \n\n\nBidra till systemförvaltning, avtalsutveckling och leverantörsuppföljning. \n\n\nGenomföra riskanalyser och säkerställa att krav på informationssäkerhet, dataskydd och säker personuppgiftshantering beaktas. \n\n\nStödja förändringsarbete och införande av nya arbetssätt. \n\n\nBevaka utvecklingen inom digitalisering, välfärdsteknik och AI. \n\n\nDu arbetar nära verksamheter, IT, upphandlingsfunktioner och leverantörer. Rollen innebär att vara en kvalificerad beställare och driva utvecklingsinsatser i samverkan med flera aktörer. \nDet här behöver du ha med dig\nVi söker dig som har erfarenhet av att leda utvecklingsarbete och förmåga att omsätta verksamhetens behov till konkreta lösningar. \nVi vill att du har: \n\nRelevant akademisk utbildning eller motsvarande kompetens. \n\n\nErfarenhet av verksamhetsutveckling, digitalisering och projektledning. \n\n\nFörståelse för förändringsledning vid införande av nya system och arbetssätt. \n\n\nKunskap om administrativa verksamhetssystem, systemförvaltning och integrationer. \n\n\nErfarenhet av behovsanalys, kravställning, upphandling och införande av IT-system eller digitala tjänster. \n\n\nFörståelse för informationssäkerhet, dataskydd och riskhantering. \n\n\nGod analytisk och kommunikativ förmåga. \n\n\nDet är meriterande om du har: \n\nErfarenhet av offentlig verksamhet, gärna inom vård och omsorg. \n\n\nErfarenhet av välfärdsteknik eller e-hälsa och dess tillämpning inom vård och omsorg. \n\n\nErfarenhet av att leda projekt inom offentlig upphandling av IT-system och digitala tjänster. \n\n\nErfarenhet av att självständigt företräda verksamheten som beställare gentemot IT-leverantörer. \n\n\nErfarenhet av att utforma och följa upp avtal för IT-system och digitala tjänster. \n\n\nPraktisk erfarenhet av riskanalyser, informationsklassning och kravställning inom informationssäkerhet och dataskydd. \n\n\nErfarenhet av att utveckla eller införa lösningar inom automatisering, AI eller datadriven verksamhetsutveckling. \n\n\nPersonliga egenskaper \nDu är strukturerad, analytisk och lösningsorienterad med förmåga att se helheten. Du tar initiativ, driver arbetet framåt och skapar goda samarbeten. Du trivs med att arbeta självständigt och har förmåga att leda komplexa utvecklingsinsatser där flera verksamheter och organisationer behöver samverka. \nVi lägger stor vikt vid personlig lämplighet. \nVi  söker dig som har kompetens att bidra till våra verksamheter oavsett kön, könsidentitet eller könsuttryck, ålder, etnisk tillhörighet, religion eller annan trosuppfattning, sexuell läggning eller funktionsnedsättning.\nNorrtälje kommun ingår i finskt förvaltningsområde och vi ser positivt på om du är finsktalande eller om du kan något av minoritetsspråken alternativt annat språk.\nAnställningsform, omfattning och start\n\nAnställningsform: Tillsvidare\n\n\nOmfattning: Heltid\n\n\nTillträde: Enligt överenskommelse\n\n\nVid tillsvidareanställning kan provanställning komma att tillämpas.\nFör denna roll ligger ingångslönen normalt mellan 48000-56000 kr, beroende på erfarenhet och kompetens.\nVi intervjuar löpande – så vänta inte med din ansökan!\nOm oss\nSjukvård och omsorg i Norrtälje (KSON) är en unik samverkan mellan Norrtälje kommun och Region Stockholm. Uppdraget är att tillgodose kommuninvånarnas behov av hälso- och sjukvård samt omsorg. KSON har därmed unika förutsättningar att sömlöst tillgodose invånarnas behov av effektiva helhetslösningar och styrs av en direktion med förtroendevalda från Region Stockholm och Norrtälje kommun. En del av Norrtäljemodellen.\nKSON har avtal med många utförare och driver även vård och omsorg i egen regi i det helägda bolaget Tiohundra AB. Budgetomslutningen uppgår till cirka 4,8 miljarder kronor och vi har idag cirka 120 medarbetare med huvudsakligen beställar-, ägar- och myndighetsuppdrag på förvaltningen.\nMer om KSON som arbetsgivare kan du läsa här: Jobba hos oss (https://www.sjukvardomsorg.se/jobba-hos-oss/) här hittar du även information om lönesättning, kollektivavtal mm.  Lär känna några av våra medarbetare: Möt våra medarbetare (https://www.sjukvardomsorg.se/jobba-hos-oss/mot-vara-medarbetare/)\nNorrtälje kommun ingår i finskt förvaltningsområde och vi ser positivt på om du är finsktalande eller om du kan något av minoritetsspråken alternativt annat språk.\nAnställningsform: Tillsvidareanställning.\r\nVaraktighet: Tillsvidare.",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "kommunal",
+    "sector_label": "kommunal sektor",
+    "year": "2025",
+    "median": 49000,
+    "source": "SCB TAB5932",
+    "p10": 40000,
+    "p25": 44400,
+    "p75": 53800,
+    "p90": 59000,
+    "mean": 49500
+   }
+  },
+  {
+   "id": "31907628",
+   "title": "Allakando läxhjälp Uppsala, privatlärare, 1 lektioner/vecka, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Uppsala",
+   "region": "Uppsala län",
+   "published": "2026-12-29T10:57:55",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907628",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar. hv\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31907633",
+   "title": "Allakando läxhjälp Uppsala, privatlärare, 1 lektioner/vecka, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Uppsala",
+   "region": "Uppsala län",
+   "published": "2026-12-29T10:57:35",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907633",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar. hv\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31907626",
+   "title": "Allakando läxhjälp Älvsjö, privatlärare, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T10:56:15",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907626",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31907312",
+   "title": "Administrativ Assistent - HR och rekrytering",
+   "employer": "Dryckeskonsult Sverige AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T10:15:19",
+   "deadline": "2027-03-31",
+   "driving_license_required": true,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "bjqk_F3A_5Hk",
+    "label": "Personal- och HR-specialister",
+    "legacy_ams_taxonomy_id": "2423"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Isabelle   Perbro",
+     "description": null,
+     "email": "iperbro@dryckeskonsult.se",
+     "telephone": "+46705786003",
+     "contact_type": "Hr-chef"
+    }
+   ],
+   "apply_url": "https://hire.vismatalent.com/spa/public/apply?guidAssignment=f263f35a-6510-427f-bac9-76e94e801605&publishCode=PB&TK=bb439dbf-35a3-49a4-8071-425b3d022801",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907312",
+   "keywords": [
+    "rekryterare"
+   ],
+   "description": "Vill du arbeta brett inom administration, HR och rekrytering på ett växande företag där du får möjlighet att ta eget ansvar, utvecklas och påverka? Vi på Dryckeskonsult söker nu en engagerad och strukturerad kollega som vill förstärka vårt kontorsteam!\n\n\nDryckeskonsult grundades 2005 och är idag ett rikstäckande företag med över 400 medarbetare. Vi är ett tjänsteföretag som riktar sig till leverantörer och butiker inom dagligvaruhandeln och erbjuder tjänster inom bland annat merchandising, butiksutveckling och demo. \n\nMajoriteten av våra medarbetare arbetar ute i butiker runt om i Sverige, medan vi på kontoret arbetar nära den operativa verksamheten för att skapa så bra förutsättningar som möjligt för våra kunder och medarbetare.\n\nHos oss blir du en del av ett engagerat och sammansvetsat kontorsteam där vi arbetar nära varandra, delar med oss av våra kunskaper och hjälps åt. Vi är ett företag som växer och ständigt utvecklas, vilket gör att vi kontinuerligt arbetar med nya projekt, system och arbetssätt.\n\nVår företagskultur präglas av engagemang, framåtanda och korta beslutsvägar. Vi värdesätter initiativtagande och uppmuntrar våra medarbetare att bidra med egna idéer och perspektiv. Vi har höga ambitioner och en stark vilja att utvecklas, samtidigt som vi värnar om en positiv arbetsmiljö där vi trivs, stöttar varandra och har roligt tillsammans.\r\n\r\n1 plats(er). \r\n\r\nARBETSUPPGIFTER\r\nSom administrativ assistent med inriktning mot HR och rekrytering får du en bred och varierande roll med fokus på rekrytering, personaladministration och löpande stöd till organisationen. Du kommer att arbeta nära vår HR- och kommunikationschef och ha kontinuerlig kontakt med våra regionchefer, driftledare och medarbetare runt om i Sverige.\n\n\n\nRollens huvudsakliga arbetsuppgifter innefattar:\n\n\t• Utforma och publicera arbetsannonser, granska ansökningar, genomföra intervjuer och ta referenser.\n\t• Upprätta anställningsavtal, intyg och övriga personalrelaterade dokument.\n\t• Administrera och följa upp anställningar och förändringar av anställningsvillkor.\n\t• Säkerställa att personaluppgifter och personaldokumentation är korrekta och uppdaterade i våra system.\n\t• Stötta organisationen i löpande administrativa och personalrelaterade frågor.\n\t• Ta fram, uppdatera och utveckla introduktions- och utbildningsmaterial för våra medarbetare.\n\t• Arbeta med den löpande interna kommunikationen och säkerställa att relevant information når medarbetarna.\n\t• Samordna och driva interna projekt.\n\t• Bidra till utveckling och effektivisering av våra interna rutiner, processer och digitala arbetssätt.\n\n\nHos oss är samarbete och flexibilitet en naturlig del av vardagen. Vi hjälps åt över våra olika ansvarsområden och tar tillvara på varandras kompetenser.Du behöver därför trivas i en flexibel roll där även arbetsuppgifter utanför dina huvudsakliga ansvarsområden kan förekomma.\r\n\r\nKVALIFIKATIONER\r\nVi söker dig som har en gymnasieexamen samt en eftergymnasial utbildning inom HR eller liknande. Eftersom att vi jobbar inom dagligvaruhandeln är erfarenhet av dagligvarubranschen ett plus. \n\n\n\nFör att trivas och lyckas i rollen ser vi att du:\n\n\t• Tycker om ordning och reda, har ett öga för detaljer och tar ansvar för att dina arbetsuppgifter blir genomförda och följs upp.\n\t• Du har förmågan att arbeta självständigt, strukturera din arbetsdag och prioritera mellan olika arbetsuppgifter.\n\t• Du är nyfiken, vågar ta egna initiativ och kommer med förslag på hur vi tillsammans kan utveckla och förbättra vårt arbete.\n\t• Du är flexibel och kan ställa om när förutsättningarna ändras och verksamhetens behov förändras. \n\t• Är lösningsorienterad\n\n\n\n Vi ser gärna att du har:\n\n\t• Eftergymnasial utbildning inom HR, personalvetenskap, administration eller annat relevant område.\n\t• Tidigare erfarenhet av administrativt arbete.\n\t• Erfarenhet av eller ett stort intresse för HR, rekrytering och personaladministration.\n\t• Grundläggande kunskaper inom arbetsrätt.\n\t• God system- och datorvana, inklusive kunskaper i Microsoft Office-paketen.\n\t• Mycket goda kunskaper i svenska, både i tal och skrift.\n\t• Tidigare erfarenhet av rekrytering, HR-arbete eller arbete inom dagligvaruhandeln är meriterande.\r\n\r\nLöneform: Månadslön.\r\nAnställningsform: Tillsvidareanställning.\r\nVaraktighet: 6 månader eller längre, tillträde: 2027-01-31  .\r\n\r\nPå vårt kontor vid Stadion på Östermalm är vi idag sju kollegor som arbetar nära varandra. Vi arbetar huvudsakligen på plats, med möjlighet till distansarbete två dagar i månaden. På kontoret har vi även sällskap av våra två kontorshundar.\n\nOmfattning: Heltid, 100 %\nPlacering: Kontoret i Stockholm, Östermalm. \nAnställningsform: Tillsvidare\nTillträde: Omgående\nProvanställning: 6 månader\nKollektivavtal: Unionen\n\nUrval och intervjuer sker löpande och tjänsten kommer att tillsättas omgående när vi har hittat rätt person. Vänta därför inte med att skicka in din ansökan!\n\nVid frågor om tjänsten är du varmt välkommen att kontakta Isabelle Perbro, HR- och kommunikationschef.\n\nVi ser fram emot din ansökan",
+   "scb_salary": {
+    "ssyk": "2423",
+    "occupation": "Personal- och HR-specialister",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 50400,
+    "source": "SCB TAB5932",
+    "p10": 36200,
+    "p25": 42400,
+    "p75": 60700,
+    "p90": 74900,
+    "mean": 53700
+   }
+  },
+  {
+   "id": "31907181",
+   "title": "Allakando läxhjälp Enhörna, privatlärare 1 gång/vecka, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Södertälje",
+   "region": "Stockholms län",
+   "published": "2026-12-29T09:59:15",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907181",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31907156",
+   "title": "Allakando läxhjälp Vendelsö, privatlärare 1 lektion/vecka, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T09:55:40",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31907156",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31906999",
+   "title": "Allakando läxhjälp Uppsala, privatlärare, 1 lektioner/vecka, Svenska",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Uppsala",
+   "region": "Uppsala län",
+   "published": "2026-12-29T09:22:40",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31906999",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar. hv\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31906992",
+   "title": "Allakando läxhjälp Saltsjö-Boo, privatlärare, Franska",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/",
+   "municipality": "Nacka",
+   "region": "Stockholms län",
+   "published": "2026-12-29T09:18:35",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31906992",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31906980",
+   "title": "Allakando läxhjälp Nacka, privatlärare, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Nacka",
+   "region": "Stockholms län",
+   "published": "2026-12-29T09:14:30",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31906980",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31906970",
+   "title": "Allakando läxhjälp, Bromma, Matematik",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T09:13:40",
+   "deadline": "2027-01-12",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31906970",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31906825",
+   "title": "Jobbcoach till Jobbtorg Stockholm",
+   "employer": "Stockholms kommun",
+   "employer_url": "http://www.stockholm.se/Arbete/Lediga-jobb-och-praktik/",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-29T08:39:56",
+   "deadline": "2027-01-13",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Carl Korch, SACO",
+     "description": null,
+     "email": "carl.korch@stockholm.se",
+     "telephone": "08-50847960",
+     "contact_type": null
+    },
+    {
+     "name": "Johan Idegård",
+     "description": null,
+     "email": "johan.idegard@stockholm.se",
+     "telephone": null,
+     "contact_type": "Enhetschef"
+    },
+    {
+     "name": "Rafael Szoppe, Vision",
+     "description": null,
+     "email": "rafael.szoppe@stockholm.se",
+     "telephone": "08-50849152",
+     "contact_type": null
+    }
+   ],
+   "apply_url": "https://stockholmsstad.varbi.com/se/what:job/jobID:1006252/type:job/where:125/apply:1",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31906825",
+   "keywords": [
+    "arbetsgivarkontakter",
+    "jobbcoach"
+   ],
+   "description": "Stockholm – vår huvudstad med miljoner drömmar, förväntningar och ambitioner. Vi jobbar för alla som lever här idag och i framtiden. Nu söker vi dig som vill tänka stort, nytt och annorlunda med oss – för stockholmarna.\nStockholm blomstrar som landets främsta tillväxtregion. Vi arbetar för en arbetsmarknad där alla kan hitta sin plats – där arbetsgivare hittar rätt kompetens och där människor får en möjlighet att komma in eller återvända till arbetslivet. Vi stödjer stockholmarnas resa mot arbete eller studier genom arbetsmarknadsinsatser och vuxenutbildningen.\nDet här är Jobbtorg Stockholm\nJobbtorg Stockholm är en avdelning inom arbetsmarknadsförvaltningen i Stockholms stad som arbetar med arbetsmarknadsinsatser. Vi ger stöd till unga och vuxna som står utanför arbetsmarknaden – genom samtal, coachning, samverkan och utbildningsvägar. Hos oss arbetar cirka 500 medarbetare på 24 enheter över hela staden.\nVi som arbetar inom Jobbtorg Stockholm:\nArbetar mot mål och ändrar inriktning när förutsättningar förändras Ser helheter och tar hänsyn till det större perspektivet Delar med sig av kunskap och samverkar med kollegor\nSom medarbetare innebär det att uppvisa ett högt självledarskap och som chef innebär det att uppvisa ett tillitsbaserat ledarskap. Läs mer om vad detta betyder längst ned i annonsen.\nFilm\nSe filmen om hur vi gör skillnad för stockholmarna. Filmen är 2 minuter.\nFilmen om Jobbtorg Stockholm\nVälkommen till enheten Jobbtorg Vuxna Nordväst – en del av Jobbtorg Stockholm\nHos oss blir du en del av ett av fyra mentorsteam i en arbetsgrupp som präglas av driv, lösningsfokus, framtidstro och uppfinningsrikedom. Vi samarbetar för att göra skillnad för stockholmarna och du har samtidigt stort utrymme att forma ditt eget arbete.\nVårt uppdrag\nVi arbetar med vuxna stockholmare som uppbär försörjningsstöd och behöver extra stöd för att komma ut på arbetsmarknaden. Vårt mål är att fler ska bli självförsörjande genom arbete eller studier. Inom ramen för aktivitetskravet arbetar vi med individanpassade insatser, exempelvis språkstöd, motiverande insatser och arbetsplatsförlagda aktiviteter, för att stockholmaren ska närma sig arbetsmarknaden.\nHär finns vi\nTjänsten är placerad centralt i Vällingby centrum - nära kommunala färdmedel. \nEn dag hos oss\nEn dag kan börja med ett coachande samtal med en aspirant om nästa steg mot arbete eller studier. Senare under dagen kan du leda en gruppaktivitet, ta kontakt med en arbetsgivare eller samverka med socialtjänsten kring en aspirants planering.\nVi erbjuder\nEn trygg anställning inom Stockholms stad\nFriskvårdsbidrag på 3 000 kronor/år\nKollegialt lärande och goda utvecklingsmöjligheter\nMöjlighet till hybridarbete \nSemesterväxling\n\nDin roll\nSom jobbcoach stöttar, motiverar och vägleder du aspiranter mot arbete eller studier med hjälp av Supported Employment (SE) och motiverande samtal (MI). Tillsammans med aspiranten planerar och följer du upp individanpassade insatser genom både individuella samtal och gruppaktiviteter. Du har ett tydligt arbetsgivarfokus och arbetar med arbetsgivarkontakter och matchning till arbetsplatser. Du arbetar både självständigt och i ditt mentorsteam samt samverkar med socialtjänsten, Arbetsförmedlingen och vården.\nDin kompetens och erfarenhet\nAkademisk utbildning med inriktning mot beteendevetenskap, samhällskunskap, sociologi eller motsvarande erfarenhet.\nGoda kunskaper i svenska språket både muntligt och skriftligt.\n\nMeriterande\nErfarenhet av att arbeta med personer som står långt från arbetsmarknaden.\nErfarenhet av att arbeta med arbetsgivarkontakter\nGoda kunskaper inom Office-paketet, Outlook och att arbeta och dokumentera inom digitala verksamhetssystem (exempelvis CRM)\nUtbildning inom Supported Employment (SE)\nUtbildning inom Motiverande Intervju (MI) Kunskap om Individuell Placement and Support (IPS)\n\nFör denna tjänst lägger vi särskild vikt vid följande kompetenser:\nMål- och resultatorienterad\nSamarbetsförmåga\nHelhetssyn\n\nMedarbetare på Jobbtorg Stockholm förväntas uppvisa ett högt självledarskap:\nSjälvledarskap innebär att proaktivt ta ansvar för sitt arbete och utvecklingen av sitt medarbetarskap. Att arbeta mot gemensamma mål, se till helheten och samarbeta med andra för att hitta lösningar och agera utifrån stockholmaren i fokus. \n\nStockholms stad arbetar med kompetensbaserad rekrytering som syftar till att se till varje persons kompetens och därmed motverka diskriminering.\nPå arbetsmarknadsförvaltningen så arbetar vi för att det ska vara lätt att utvecklas genom att byta enhet och arbetsplats. Det innebär att din anställning är i hela förvaltningen och att du kan komma att få nya uppdrag inom andra verksamheter där din kompetens behövs bäst\nStockholms stad arbetar med kompetensbaserad rekrytering som syftar till att se till varje persons kompetens och därmed motverka diskriminering.\nOm du går vidare i rekryteringsprocessen kommer du få lämna relevanta betyg och intyg samt, om aktuellt, ett registerutdrag från Polisen. Ladda inte upp detta i samband med att du ansöker.\nPå arbetsmarknadsförvaltningen tillämpar vi individuell och differentierad lönesättning samt andra kollektivavtalsbärande principer enligt kollektivavtalet Huvudöverenskommelse (HÖK). Du kan läsa mer om vilka villkor detta innebär på SKR:s hemsida, skr.se.\nPå arbetsmarknadsförvaltningen så arbetar vi för att det ska vara lätt att utvecklas genom att byta enhet och arbetsplats. Det innebär att din anställning är i hela förvaltningen och att du kan komma att få nya uppdrag inom andra verksamheter där din kompetens behövs bäst.",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "alla",
+    "sector_label": "samtliga sektorer",
+    "year": "2025",
+    "median": 36200,
+    "source": "SCB TAB5932",
+    "p10": 33000,
+    "p25": 34600,
+    "p75": 38600,
+    "p90": 41200,
+    "mean": 36900
+   }
+  },
+  {
+   "id": "31906516",
+   "title": "Utvecklingsledare till Äldrekontoret",
+   "employer": "Huddinge kommun",
+   "employer_url": null,
+   "municipality": "Huddinge",
+   "region": "Stockholms län",
+   "published": "2026-12-29T01:35:09",
+   "deadline": "2027-02-19",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Karin   Norman",
+     "description": null,
+     "email": null,
+     "telephone": "+46701912696",
+     "contact_type": "Tf Stabschef för ekonomi och verksamhetsstöd"
+    }
+   ],
+   "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=e07b311c-4403-42a1-98a0-1cdf9bb0e746&publishCode=PB&TK=0fe233d2-7af3-4adc-9652-124f096c4490",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31906516",
+   "keywords": [
+    "utvecklingsledare",
+    "verksamhetsutvecklare"
+   ],
+   "description": "Värderar du närhet, att växa och skapa de bästa förutsättningarna för alla som bor och verkar i Huddinge kommun? Då erbjuder vi mängder av karriärmöjligheter i en välfungerande och växande kommun med både natur och storstadspuls runt hörnet. Hos oss känner du dig trygg, delaktig och stolt när vi med kraft gör skillnad, varje dag. I Huddinge kommun arbetar vi för att skapa ett hållbart samhälle, där natur, teknik och god service samspelar. Huddinge är en stor Stockholmskommun med cirka 6 400 medarbetare och fler än 110 000 invånare.\r\n\r\nOm du har skyddade personuppgifter ber vi dig att kontakta den kontaktpersonen som finns angiven i annonsen.\r\n\r\nHuddinge kommun arbetar för att vara en trygg, rättssäker och professionell verksamhet. Som en del av vår rekryteringsprocess kan vi därför komma att genomföra bakgrundskontroller och begära registerutdrag i slutskedet av vissa rekryteringar. Om du blir aktuell för detta får du tydlig information och möjlighet att lämna ditt samtycke innan kontrollen genomförs.\n\nVi arbetar för att stärka människors möjligheter till ett tryggt, självständigt och meningsfullt liv. Genom stöd, omsorg, service och myndighetsutövning möter vi invånare i olika livssituationer och skeden i livet. Vår verksamhet präglas av utveckling, samverkan och ett starkt fokus på kvalitet. Vi ligger i framkant inom det förebyggande arbetet och utvecklar våra verksamheter för att erbjuda ett mer tillgängligt, kunskapsbaserat och personcentrerat stöd utifrån invånarnas behov.\n\n\r\n\r\n3 plats(er). \r\n\r\n\nVill du vara med och utveckla Huddinge kommuns äldreomsorg? \nÄldrekontoret som bildas vid årsskiftet 2026/2027 söker medarbetare till staben, som ger stöd till verksamheten inom ekonomi och styrning. Vi söker tre utvecklingsledare: nyfikna lagspelare som vill utveckla en stab med hög kompetens inom äldreområdet.\nOm tjänsten\nStaben är ett strategiskt stöd till Äldrekontorets verksamhet, ledning och till äldrenämnden. Staben är under uppbyggnad och här samlas kompetens inom ekonomi, verksamhetsanalys och utveckling av styrning.\r\n\r\nSom utvecklingsledare bidrar du till att ge äldrenämnden bästa möjliga förutsättningar att fatta välgrundade beslut. En central del av uppdraget är att kommunfullmäktiges mål omsätts i Äldrekontorets interna styrning och får genomslag i de egna verksamheterna men även i vår dialog med externa utförare. Tillsammans med dina kollegor samordnar du övergripande uppgifter inom Äldrekontoret och äldrenämndens ansvarsområde samt ger stöd till verksamheterna. Eftersom staben byggs nu har du stora möjligheter att påverka både vad vi gör och hur vi arbetar. Det gör vi i team: vi delar kunskap, tar oss an uppdragen gemensamt och blir starkare av att våra kompetenser och perspektiv möts.\r\n\r\nVi tar tillvara forskning, erfarenheter och omvärldens utveckling för att ständigt förbättra vårt arbete.\nArbetsuppgifter\nSom utvecklingsledare kommer du att:\nbereda och handlägga ärenden och ta fram beslutsunderlag som remissvar, motionssvar, tjänsteutlåtanden, rapporter och utredningar\nta fram kvalificerade analyser och omvärldsbevakning inom äldreområdet, med stöd i forskning och beprövad erfarenhet\ntillsammans med kollegor samordna Äldrekontorets verksamhetsplanering och styrning, så att kommunfullmäktiges och äldrenämndens mål realiseras i verksamhetens styrning\nfölja upp mål, strategier och projekt samt medverka i Äldrekontorets utvecklings-, kvalitets- och förbättringsarbete\ndriva utvecklingsprojekt och processer som stärker äldreomsorgen ur ett brukarperspektiv\nvara med och bygga stabens arbetssätt, rutiner och samarbeten för att ge verksamheten det bästa stödet\nsamverka med regionen, andra kommuner, SKR och forskningen, till exempel lärosäten och FoU-miljöer\n\nVem är du?\nDu har erfarenhet som utvecklingsledare, utredare, verksamhetscontroller eller liknande, gärna inom vård och omsorg med inriktning mot äldrefrågor. Du kommer att ha många kontakter i organisationen och är viktig i vårt arbete med planering, uppföljning och utveckling.\nKvalifikationer\nAkademisk utbildning, till exempel som socionom, beteendevetare eller inom samhällsvetenskap, eller annan utbildning som arbetsgivaren bedömer relevant.\nFlera års erfarenhet av kvalificerat utrednings-, analys- eller utvecklingsarbete i en liknande roll.\nErfarenhet av att arbeta i en politiskt styrd organisation.\nErfarenhet av att driva processer och projekt tillsammans med andra.\nStor vana att skriva och att hantera stora mängder information.\nMycket god förmåga att uttrycka dig på svenska i tal och skrift.\n\nMeriterande\nErfarenhet av äldreomsorg, vård och omsorg eller socialtjänst.\nErfarenhet av verksamhetsstyrning, kvalitetsuppföljning och nyckeltal i kommunal sektor.\nErfarenhet av att omsätta forskning och kunskapsunderlag till utveckling i praktiken.\nErfarenhet av att bygga upp nya funktioner, verksamheter eller arbetssätt.\nVana att använda digitala verktyg och AI i analys- och utredningsarbete.\nErfarenhet av processledning, förändringsledning och implementering av nya arbetssätt.\n\nPersonliga egenskaper\nDu är en lagspelare som vill bygga och förvalta tillsammans med andra. Du bidrar till teamet, delar med dig av det du kan och tar gärna hjälp av kollegornas kunskap. Du är nyfiken på andras perspektiv, lyssnar in hur verksamheter, kollegor och de äldre själva ser på en fråga och ser att de bästa lösningarna växer fram när olika erfarenheter möts. Du har en skarp, strategisk blick och omsätter komplexa frågor till konkreta förslag. Du är analytisk, strukturerad och noggrann, tar ansvar för dina uppgifter och håller deadlines. Du bygger goda relationer och anpassar budskapet efter mottagaren, oavsett om det är en enhetschef, en ledningsgrupp eller en politisk nämnd. Du tycker om att vara med och forma något nytt.\r\n\r\nVi lägger stor vikt vid personliga egenskaper.\nVi erbjuder\nHos oss får du möjlighet att vara med och forma ett nytt kontor som påverkar hur vi utvecklar och stärker äldreomsorgen i Huddinge kommun. Du blir en del av ett team d",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "kommunal",
+    "sector_label": "kommunal sektor",
+    "year": "2025",
+    "median": 49000,
+    "source": "SCB TAB5932",
+    "p10": 40000,
+    "p25": 44400,
+    "p75": 53800,
+    "p90": 59000,
+    "mean": 49500
+   }
+  },
   {
    "id": "31906174",
    "title": "Senior förändringsledare AI-transformation (Stockholm eller Kalmar)",
@@ -91,16 +1236,16 @@
    },
    "contacts": [
     {
-     "name": "Rekryterande   chef",
+     "name": "Fackliga   företrädare",
      "description": null,
-     "email": "rekrytering@fra.se",
+     "email": null,
      "telephone": "+46105574600",
      "contact_type": null
     },
     {
-     "name": "Fackliga   företrädare",
+     "name": "Rekryterande   chef",
      "description": null,
-     "email": null,
+     "email": "rekrytering@fra.se",
      "telephone": "+46105574600",
      "contact_type": null
     }
@@ -475,18 +1620,18 @@
    },
    "contacts": [
     {
-     "name": "Karolina Boström",
-     "description": null,
-     "email": "karolina.bostrom@haninge.se",
-     "telephone": "08-6067655",
-     "contact_type": "Enhetschef"
-    },
-    {
      "name": "Fackliga företrädare kontaktas via växeln",
      "description": null,
      "email": null,
      "telephone": "08-6067000",
      "contact_type": null
+    },
+    {
+     "name": "Karolina Boström",
+     "description": null,
+     "email": "karolina.bostrom@haninge.se",
+     "telephone": "08-6067655",
+     "contact_type": "Enhetschef"
     }
    ],
    "apply_url": "https://haninge.varbi.com/se/what:job/jobID:998278/type:job/where:125/apply:1",

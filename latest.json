@@ -1,7 +1,572 @@
 {
- "updated": "2026-12-30T11:55:26+00:00",
- "count": 167,
+ "updated": "2026-12-30T21:24:57+00:00",
+ "count": 176,
  "ads": [
+  {
+   "id": "31912692",
+   "title": "Digitaliseringsledare för inköp  AI och Microsoft 365 (Karlskoga)",
+   "employer": "Soros Consulting AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-30T17:57:00",
+   "deadline": "2027-01-13",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tidsbegränsad anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://sorosconsulting.se/2026/12/30/digitaliseringsledare-inkop-karlskoga/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912692",
+   "keywords": [
+    "verksamhetsutvecklare"
+   ],
+   "description": "Vill du visa hur AI och automation kan göra inköpsarbetet enklare i en högteknologisk verksamhet?\nOm uppdraget\nDu blir motorn i den digitala utvecklingen av en inköpsorganisation. Uppdraget är att se var teknik kan ta bort manuella moment, pröva idéerna i praktiken och få nya arbetssätt att fästa hos dem som ska använda dem.\nDu rör dig mellan inköp, IT och andra intressenter och följer dina initiativ hela vägen, från första analys till uppföljning. Arbetet sker på plats i Karlskoga.\nArbetsuppgifter\nUtveckla processer och arbetssätt inom inköp och försörjningskedja\n Leda digitaliserings- och förbättringsinitiativ från idé till färdigt införande\n Hitta och förverkliga användningsområden för Microsoft Copilot, AI och automation\n Bygga lösningar i Microsoft 365, till exempel med Power Automate, Power Apps och Power BI\n Förbättra ledningssystemet och koppla det till de digitala verktygen\n Hålla i workshops och utbildningar\n Stötta chefer och medarbetare när nya digitala arbetssätt införs\n Bygga upp ett internt nätverk av digitala ambassadörer\n Följa utvecklingen inom AI, digitalisering och inköp och ge råd internt\n\nObligatoriska krav\nSamtliga krav behöver kunna styrkas tydligt med beskrivningar och hänvisningar till uppdrag i CV.\nCirka 4–8 års erfarenhet och djup kompetens inom området, med vana att arbeta självständigt, ansvara för delområden och leda mindre grupper\n Kunskap om digitalisering, processutveckling och hur verksamhetsprocesser effektiviseras\n Har drivit förbättrings- och digitaliseringsinitiativ från idé och analys till införande\n Kunskap om Microsoft 365 och hur plattformen kan utveckla och automatisera processer\n Förståelse för hur AI och automatisering kan förenkla arbetsflöden och minska manuellt arbete\n Svenska och engelska\n Godkänd bakgrundskontroll\n\nMeriterande\nErfarenhet av Microsoft Power Platform, till exempel Power Automate, Power Apps och Power BI\n Kunskap om Microsoft Copilot och hur det kan användas i verksamhetsutveckling\n Erfarenhet av inköpsprocesser, procurement eller supply chain\n Erfarenhet av förändringsledning och införande av nya digitala arbetssätt\n\nPersonliga egenskaper\nDu är nyfiken, analytisk och tycker om att utmana invanda arbetssätt. Du har lätt för att samarbeta, kommunicera och knyta kontakter, och får andra med dig mot ett gemensamt mål.\nUppdragsinformation\nRoll: Verksamhetsutvecklare inom digitalisering och inköp\n Ort: Karlskoga (på plats)\n Omfattning: 100 %\n Start: februari 2027\n Period: till omkring slutet av november 2027\n Sista ansökningsdag: 13 januari 2027\n\nHar du frågor om uppdraget? Kontakta oss på jobb@sorosconsulting.se\nOm Soros Consulting\nSoros Consulting arbetar med kvalificerad konsultförmedling inom IT, teknik och verksamhetsutveckling. Vi matchar erfarna specialister med uppdrag där deras kompetens skapar tydliga resultat. Vårt fokus är kvalitet, långsiktighet och att skapa goda förutsättningar både för konsulter och uppdragsgivare genom tydlighet, professionalism och hållbara relationer.\nTveka inte på att skicka in din ansökan redan idag!\nHemsida – https://sorosconsulting.se\nInstagram – https://www.instagram.com/sorosconsulting\nLinkedIn – https://www.linkedin.com/company/soros-consulting-ab\nAnsök",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 56900,
+    "source": "SCB TAB5932",
+    "p10": 39300,
+    "p25": 47100,
+    "p75": 70600,
+    "p90": 88500,
+    "mean": 62000
+   }
+  },
+  {
+   "id": "31912491",
+   "title": "Systemförvaltare med inriktning mot verksamhetsutveckling",
+   "employer": "Upplands-Bro kommun",
+   "employer_url": "https://upplands-bro.varbi.com",
+   "municipality": "Upplands-Bro",
+   "region": "Stockholms län",
+   "published": "2026-12-30T17:11:40",
+   "deadline": "2027-01-27",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "cBBa_ngH_fCx",
+    "label": "Systemförvaltare m.fl.",
+    "legacy_ams_taxonomy_id": "2515"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [
+     {
+      "weight": 10,
+      "concept_id": "NVxJ_hLg_TYS",
+      "label": "Engelska",
+      "legacy_ams_taxonomy_id": "283"
+     },
+     {
+      "weight": 10,
+      "concept_id": "zSLA_vw2_FXN",
+      "label": "Svenska",
+      "legacy_ams_taxonomy_id": "502"
+     }
+    ],
+    "work_experiences": [
+     {
+      "weight": 10,
+      "concept_id": "nFJR_WkF_ir7",
+      "label": "Systemförvaltare",
+      "legacy_ams_taxonomy_id": "2919"
+     }
+    ],
+    "education": [
+     {
+      "weight": 10,
+      "concept_id": "atFb_xjp_QfB",
+      "label": "Bred, generell utbildning",
+      "legacy_ams_taxonomy_id": "1"
+     }
+    ],
+    "education_level": [
+     {
+      "weight": 10,
+      "concept_id": "asZm_TEQ_Srk",
+      "label": "Eftergymnasial utbildning två år eller längre",
+      "legacy_ams_taxonomy_id": "6"
+     }
+    ]
+   },
+   "contacts": [
+    {
+     "name": "Anna Gabrielsson",
+     "description": null,
+     "email": "anna.gabrielsson@upplands-bro.se",
+     "telephone": "08-58169000",
+     "contact_type": null
+    },
+    {
+     "name": "Fackliga representanter via kommunens växel",
+     "description": null,
+     "email": null,
+     "telephone": "08-58169000",
+     "contact_type": null
+    }
+   ],
+   "apply_url": "https://upplands-bro.varbi.com/se/what:job/jobID:1005951/type:job/where:125/apply:1",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912491",
+   "keywords": [
+    "systemförvaltare"
+   ],
+   "description": "I Upplands-Bro kommun är vi cirka 2000 medarbetare som arbetar med att ge våra invånare och besökare bästa möjliga service och upplevelse av kommunen. Hos oss är du med och bygger en kommun där helhetssyn, engagemang och professionalitet genomsyrar organisationen och tillsammans arbetar vi med att utföra det gemensamma samhällsuppdraget. \nVill du utveckla och förvalta digitala stöd som är viktiga för kommunens verksamheter?\nVi söker en erfaren systemförvaltare som vill ta ansvar för förvaltning och utveckling av några av kommunens centrala digitala verksamhetsstöd. Du får en viktig roll i att säkerställa att systemen fungerar väl, utvecklas utifrån verksamheternas behov och skapar långsiktig nytta. Samtidigt får du möjlighet att driva utvecklingsprojekt och bidra till kommunens fortsatta digitalisering.\nOm rollen\nSom systemförvaltare ansvarar du i första hand för att samordna och utveckla förvaltningen av kommunens system för ärende- och dokumenthantering, i dagsläget Public 360. Ditt uppdrag är att projektleda uppgraderingar i systemet samt projektleda kommande upphandling av ärende- och dokumenthanteringssystem. Du planerar, följer upp och utvecklar systemförvaltningen i nära samarbete med verksamheten, systemägare, leverantörer och kommunens gemensamma systemförvaltningsorganisation. En viktig del av uppdraget är också att leda utvecklingsprojekt, där delaktighet i upphandlingar kring digitala system ingår. På sikt kan även förvaltning av andra digitala stöd bli aktuellt. \nArbetsuppgifter:\nPlanera, samordna och följa upp systemförvaltningen, inklusive förvaltningsplaner, dokumentation, avtal och leverantörskontakter.\nFånga upp verksamheternas behov och driva förbättringar som utvecklar både systemen och verksamhetens arbetssätt.\nSamordna frågor om informationssäkerhet, behörigheter, integrationer och tekniska beroenden med berörda funktioner.\nTa fram beslutsunderlag och förslag till utveckling och prioriteringar.\nLeda utvecklingsuppdrag och projekt, inklusive upphandling och införande av digitala lösningar.\n\nFör att lyckas i rollen\nDu är strukturerad, självgående och har förmåga att planera och driva arbetet framåt. Du tar ansvar för helheten och ser till att aktiviteter leder till resultat. Du är utvecklingsorienterad, har lätt för att samarbeta och kan skapa förtroende hos både verksamheter och tekniska specialister. Du kan omsätta behov och problem till genomförbara förbättringar och kommunicera komplexa frågor på ett tydligt sätt.\nVi söker dig som har:\nRelevant högskoleutbildning inom exempelvis systemvetenskap, offentlig förvaltning eller informationshantering, alternativt annan utbildning eller erfarenhet som arbetsgivaren bedömer som likvärdig.\nFlerårig erfarenhet av kvalificerad systemförvaltning, inklusive planering, samordning, uppföljning och utveckling av digitala verksamhetsstöd.\nErfarenhet av att självständigt driva och samordna projekt, utvecklingsuppdrag eller motsvarande förbättringsarbete.\nGod förståelse för hur verksamhetsprocesser, informationshantering och digitala lösningar samverkar.\nGod förmåga att uttrycka dig i tal och skrift på svenska.\n\nDet är meriterande om du har:\nErfarenhet av systemförvaltning inom kommunal eller annan offentlig verksamhet.\nErfarenhet av Public 360 eller motsvarande system för ärende- och dokumenthantering.\nKunskap om kommunala kansliprocesser, exempelvis registratur, ärendeberedning och nämndadministration.\nErfarenhet av att driva upphandling och införande av större digitala verksamhetsstöd.\nErfarenhet av e-arkiv, digital informationsförvaltning eller arkivfrågor.\nErfarenhet av arbete med upphandling enligt lagen om offentlig upphandling (LOU).\nKunskap om informationssäkerhet och dataskydd.\n\nOm arbetsplatsen och anställningen\nTjänsten är placerad på kommunledningskontorets centrala kansli där kanslichef är din närmaste chef. Du kommer även att samarbeta med IT- och digitaliseringsenheten som är en annan del av kommunledningskontoret.\nVi erbjuder\nUpplands-Bro kommun har den lilla kommunens fördelar med bland annat korta beslutsvägar och stor möjlighet att vara delaktig i arbetets utveckling. Utgångspunkten för våra uppdrag är den gemensamma arbetsplatsen, där vi tillsammans utvecklar verksamheten och skapar förutsättningar för samarbete. Vi har system som möjliggör arbete på distans i överenskommelse med chef och när verksamheten tillåter. Kommunen arbetar aktivt för att öka jämställdhet och mångfald på arbetsplatserna, varför vi gärna ser sökande som bidrar till detta. Läs mer om kommunen som arbetsgivare här.\nOm tjänsten\nTjänsten är en tillsvidareanställning. Provanställning kan komma att tillämpas. Tillträde enligt överenskommelse. \nOm rekryteringsprocessen\nVi ser fram emot att ta emot din ansökan senast 27 januari 2027. Du ansöker enkelt genom att bifoga ditt CV, men utan personligt brev. Svara i stället på våra urvalsfrågor.\nDe kandidater som uppfyller samtliga skallkrav (utbildning, kunskap och erfarenhet) kommer att kontaktas för nästa steg i processen.\nI vissa rekryteringar kan det även bli aktuellt med arbetspsykologiska tester, beroende på rollens karaktär och behov. Bakgrundskontroll samt referenstagning genomförs på slutkandidat. \nUrval sker löpande och tjänsten kan komma att tillsättas innan slutdatumet.\nAlla erbjudanden om annonsering och hjälp i rekryteringsprocessen undanbedes.\n \nVarmt välkommen med din ansökan!\nUpplands-Bro kommun är en av Sveriges mest expansiva kommuner där utveckling står i centrum. Vi välkomnar dig till en arbetsplats där ledorden i vårt arbete och förhållningssätt är Helhetssyn, Engagemang och Professionalitet.",
+   "scb_salary": {
+    "ssyk": "2515",
+    "occupation": "Systemförvaltare m.fl.",
+    "sector": "alla",
+    "sector_label": "samtliga sektorer",
+    "year": "2025",
+    "median": 52500,
+    "source": "SCB TAB5932",
+    "p10": 39500,
+    "p25": 44600,
+    "p75": 61100,
+    "p90": 69600,
+    "mean": 53800
+   }
+  },
+  {
+   "id": "31912416",
+   "title": "Allakando läxhjälp Uppsala, privatlärare, 1 lektioner/vecka, Kemi",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Uppsala",
+   "region": "Uppsala län",
+   "published": "2026-12-30T16:43:55",
+   "deadline": "2027-01-13",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912416",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar. hv\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31912402",
+   "title": "Logistik och insamlingskoordinator till El-Kretsen",
+   "employer": "Academic Work Sweden AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-30T16:32:52",
+   "deadline": "2027-06-28",
+   "driving_license_required": true,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast och rörlig lön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "vPP6_rsw_dck",
+    "label": "Planerare och utredare m.fl.",
+    "legacy_ams_taxonomy_id": "2422"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [
+     {
+      "weight": 10,
+      "concept_id": "NVxJ_hLg_TYS",
+      "label": "Engelska",
+      "legacy_ams_taxonomy_id": "283"
+     },
+     {
+      "weight": 10,
+      "concept_id": "zSLA_vw2_FXN",
+      "label": "Svenska",
+      "legacy_ams_taxonomy_id": "502"
+     }
+    ],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.academicwork.se/lediga-jobb/p/platsbanken/2NQR5J",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912402",
+   "keywords": [
+    "kvalitetssamordnare"
+   ],
+   "description": "El-Kretsen söker en Logistikkoordinator som vill optimera deras insamlingssystem och driva ett nära samarbete med kommuner och transportörer. Här får du en nyckelroll i en familjär miljö präglad av kunskapsdelning.\nOm tjänsten\nEl-Kretsen är Sveriges största producentansvarsorganisation för elutrustning och batterier med ett rikstäckande insamlings- och återvinningssystem. Företaget är ett icke-vinstdrivande servicebolag som bland annat hjälper producenter att uppfylla sitt producentansvar enligt svensk lagstiftning och EU Direktiv, genom att möjliggöra en hållbar och miljöriktig hantering av invånarnas elavfall och batterier. El-Kretsen samarbetar med kommuner, transportörer och återvinningsaktörer över hela landet och erbjuder tjänster för insamling, transport, återvinning och rapportering av farligt avfall. Du välkomnas till en familjär arbetsmiljö som präglas av kunskapsdelning och värdeskapande.\nSom Logistikkoordinator är du huvudkontaktpersonen för praktiska ärenden mot transportörer, kommuner och andra aktörer i insamlingskedjan. Du fungerar som länken mellan El-Kretsen och den operativa verkligheten för att säkerställa ett hållbart insamlingssystem.\nDu erbjudsEl-Kretsen erbjuder flexibelt hybridarbete och ett självständigt arbete i nära samarbete med ett engagerat team. Du får en familjär arbetsmiljö präglad av kunskapsdelning och goda möjligheter att påverka.\nArbetsuppgifter\nRollen innebär att hantera och prioritera inkommande logistik- och driftärenden via tickets, telefon och e-post. Du stöttar och utbildar aktörer i våra system samt deltar i fysiska möten och platsbesök för att säkra hög kvalitet i insamlingskedjan.\nHantera och besvara logistikärenden via telefon, e-post och ärendehanteringssystemet SuperOffice  \nEtablera, underhålla och följa upp relationer med kommuner, transportörer och insamlingsentreprenörer  \nUtbilda och stödja kunder och leverantörer kring El-Kretsens system och produkter  \nHantera avvikelser och kvalitetssäkra gemensamma lösningar i insamlingskedjan  \nSamordna och delta i fysiska platsbesök, workshops och evenemang  \nBidra till löpande förbättringsarbeten kopplade till insamlingssystem och informationsflöden\n\nVi söker dig som\nFlytande kunskaper i svenska och goda kunskaper i engelska i både tal och skrift\nGoda kunskaper i Microsoft Office\nInnehar B-körkort och har möjlighet att resa i tjänsten\nStark administrativ förmåga och god systemvana\n\nDet är meriterande om du har\nErfarenhet av CRM-, ERP- och orderhanteringssystem, exempelvis SuperOffice\nTidigare erfarenhet inom logistikbranschen, transportprocesser eller leveranskedjor\nErfarenhet av rådgivning, orderplanering eller kundtjänst\nGod förståelse för logistik och insamlingsstrukturer\n\nFör att lyckas i rollen har du följande personliga egenskaper:\nHjälpsam\nSocial\nIntellektuellt nyfiken\nAnsvarstagande\n\nVår rekryteringsprocess\nDenna rekryteringsprocess hanteras av Academic Work och vår kunds önskemål är att alla frågor rörande tjänsten skickas till Academic Work.\nVi tillämpar löpande urval och kommer plocka ner annonsen när tillräckligt många kandidater har nått slutskedet i rekryteringsprocessen. Vid ansökan efterfrågas ett CV. Personligt brev använder vi inte som urvalsmetod och behöver därför inte bifogas. Rekryteringsprocessen innehåller två urvalstest: ett personlighetstest och ett test i kognitiv förmåga. Testerna är ett verktyg för att kunna hitta den kandidat med högst potential för tjänsten samt främja jämlikhet, mångfald och en rättvis rekryteringsprocess.",
+   "scb_salary": {
+    "ssyk": "2422",
+    "occupation": "Planerare och utredare m.fl.",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 49000,
+    "source": "SCB TAB5932",
+    "p10": 36100,
+    "p25": 40700,
+    "p75": 58000,
+    "p90": 69900,
+    "mean": 51500
+   }
+  },
+  {
+   "id": "31912278",
+   "title": "Allakando läxhjälp Vega, privatlärare, Generellt Studiestöd",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Haninge",
+   "region": "Stockholms län",
+   "published": "2026-12-30T15:40:00",
+   "deadline": "2027-01-13",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912278",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar.\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\n⠀\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31912248",
+   "title": "Allakando läxhjälp Skärholmen, privatlärare, Generellt studiestöd",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se",
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-30T15:38:50",
+   "deadline": "2027-01-13",
+   "driving_license_required": false,
+   "scope": "Deltid",
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": 0,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912248",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Om jobbet\nStudiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\n⠀\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
+  {
+   "id": "31912187",
+   "title": "Agil teamledare för utveckling av intranät (Stockholm)",
+   "employer": "Soros Consulting AB",
+   "employer_url": null,
+   "municipality": "Stockholm",
+   "region": "Stockholms län",
+   "published": "2026-12-30T15:17:10",
+   "deadline": "2027-01-06",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Tidsbegränsad anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "UxT1_tPF_Kbg",
+    "label": "Övriga IT-specialister",
+    "legacy_ams_taxonomy_id": "2519"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://sorosconsulting.se/2026/12/30/agil-teamledare-intranat-stockholm/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912187",
+   "keywords": [
+    "teamledare daglig verksamhet"
+   ],
+   "description": "Vill du få ett tvärfunktionellt utvecklingsteam att trivas och leverera?\nOm uppdraget\nDu tar ledningen för teamet bakom ett stort intranät i en säkerhetsmedveten organisation. Där samsas utvecklare med specialister på UX/UI och kravarbete, och arbetet handlar både om att bygga nytt och att sköta det som redan finns.\nDu är länken mellan teamet och verksamheten: behov ska bli tydliga krav, planerade aktiviteter och färdiga lösningar. Lika viktigt är att teamet mår bra, hittar rätt arbetssätt och håller en jämn och hög kvalitet.\nArbetsuppgifter\nDriva uppdrag hela vägen från plan till leverans\n Sätta prioriteringar och stämma av hur arbetet fortskrider\n Översätta verksamhetens önskemål till krav och konkreta insatser\n Knyta ihop kravarbete, utveckling och införande\n Coacha teamet och förfina metoder och samarbete\n Bygga engagemang och goda arbetsvillkor i teamet\n\nObligatoriska krav\nSamtliga krav behöver kunna styrkas tydligt med beskrivningar och hänvisningar till uppdrag i CV.\nMinst 5 års dokumenterad erfarenhet under de senaste 7 åren som uppdragsledare, teknisk projektledare eller i liknande roll\n Minst 5 års dokumenterad erfarenhet av att leda agila utvecklingsteam och driva uppdrag som uppdragsledare\n Minst 5 års praktiskt agilt arbete som Scrum Master och agil coach, där du även har utvecklat teamets arbetssätt och samarbete\n Minst 5 års vana av agila verktyg för planering och uppföljning, till exempel Jira\n Mycket god svenska i tal och skrift\n Säkerhetsprövning med registerkontroll kan krävas före start, i vissa fall även svenskt medborgarskap\n\nMeriterande\nBakgrund som systemutvecklare\n Uppdrag i säkerhetsklassad verksamhet\n Arbete inom rättsväsendet\n Arbete inom offentlig sektor\n\nUppdragsinformation\nRoll: Uppdragsledare/agil teamledare\n Ort: Stockholm (cirka 25 % distans)\n Omfattning: 100 %\n Start: mitten av januari 2027, eller så snart registerkontrollen är klar\n Period: till omkring slutet av november 2027, med möjlighet till förlängning\n Sista ansökningsdag: 6 januari 2027\n\nHar du frågor om uppdraget? Kontakta oss på jobb@sorosconsulting.se\nOm Soros Consulting\nSoros Consulting arbetar med kvalificerad konsultförmedling inom IT, teknik och verksamhetsutveckling. Vi matchar erfarna specialister med uppdrag där deras kompetens skapar tydliga resultat. Vårt fokus är kvalitet, långsiktighet och att skapa goda förutsättningar både för konsulter och uppdragsgivare genom tydlighet, professionalism och hållbara relationer.\nTveka inte på att skicka in din ansökan redan idag!\nHemsida – https://sorosconsulting.se\nInstagram – https://www.instagram.com/sorosconsulting\nLinkedIn – https://www.linkedin.com/company/soros-consulting-ab\nAnsök",
+   "scb_salary": {
+    "ssyk": "2519",
+    "occupation": "Övriga IT-specialister",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 56700,
+    "source": "SCB TAB5932",
+    "p10": 40500,
+    "p25": 48200,
+    "p75": 66400,
+    "p90": 77400,
+    "mean": 58600
+   }
+  },
+  {
+   "id": "31912160",
+   "title": "Informationssäkerhetssamordnare",
+   "employer": "Tierps kommun",
+   "employer_url": null,
+   "municipality": "Tierp",
+   "region": "Uppsala län",
+   "published": "2026-12-30T15:10:06",
+   "deadline": "2027-01-17",
+   "driving_license_required": false,
+   "scope": "Heltid",
+   "employment_type": "Vanlig anställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "Qo7p_wjf_gtv",
+    "label": "Lednings- och organisationsutvecklare",
+    "legacy_ams_taxonomy_id": "2421"
+   },
+   "scope_of_work": {
+    "min": 100,
+    "max": 100
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [
+    {
+     "name": "Johanna   Kastenholm",
+     "description": null,
+     "email": "johanna.kastenholm@tierp.se",
+     "telephone": "+46293218484",
+     "contact_type": "Enhetschef Ledningsstöd"
+    }
+   ],
+   "apply_url": "https://recruit.visma.com/spa/public/apply?guidAssignment=471ac8e0-87a2-42de-9eff-5fa7c32b4567&publishCode=PB&TK=97f67a66-625b-4a7c-a713-f77ff96d2f51",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31912160",
+   "keywords": [
+    "kvalitetssamordnare"
+   ],
+   "description": "Tierp är en kommun med en organisation i rätt storlek för dig som vill ha nära till chef, kollegor, politik och kunder. Här finns utrymme för både personlig utveckling och samverkan i organisationen. \n\nVår kommun erbjuder varierande boendemiljöer, havsnära natur, historia, kultur och god service. Tierp har Stockholm, Uppsala och Gävle inom pendlingsavstånd och erbjuder också möjlighet att arbeta delvis på distans.\n\nVåra värderingar är viktiga och tillsammans arbetar vi för att förverkliga våra värdeord: respekt, ansvar, kundfokus, mod och framtidstro.\r\n\r\n1 plats(er). \r\n\r\nARBETSUPPGIFTER\r\nSom informationssäkerhetssamordnare har du det övergripande ansvaret för att leda, samordna och utveckla kommunens systematiska informationssäkerhetsarbete. Uppdraget är strategiskt, men du arbetar även operativt och förebyggande tillsammans med verksamheterna för att stärka informationssäkerheten i hela kommunen. Du fungerar därför som ett kvalificerat stöd till såväl kommunledningen som till chefer och medarbetare i verksamheterna.\n\nDu får en viktig roll i kommunens arbete att implementera ett fungerande ramverk för informationssäkerhet. Med utgångspunkt i relevant lagstiftning tar du fram nya eller reviderar befintliga styrdokument. En central del i arbetet är sen att på olika sätt verka för att öka medarbetarnas medvetenhet om informationssäkerhet.\n\nI tjänsten kommer du att ha en aktiv roll inom olika samverkansforum; bland annat i en intern informationsstrategisk samverkansgrupp mellan funktionerna arkiv, registratur, informationssäkerhet och dataskydd där gruppens nuvarande huvuduppdrag är en utbildningssatsning gentemot kommunens verksamheter.\n\nFör att lyckas i rollen behöver du ha ett genuint intresse för dessa frågor, och besitta en väl utvecklad samarbetsförmåga, lyhördhet och servicekänsla. Du ska kunna planera, organisera och driva dina processer framåt på ett systematiskt sätt och ha en förmåga att tänka strategiskt.\n\nArbetet kräver att du har goda kunskaper i svenska och kan uttrycka dig mycket väl i skrift och är van vid att kommunicera muntligt.\r\n\r\nKVALIFIKATIONER\r\nVi ser att du som söker har en examen inom informationssäkerhet, dataskydd eller juridik; eller annan högskoleutbildning som vi bedömer som likvärdig. Du behöver ha goda kunskaper i aktuell lagstiftning inom informationssäkerhet, förvaltningsrätt och offentlighet- och sekretesslagstiftningen. Vi ser också att du har erfarenhet av arbete i offentlig sektor samt flerårig erfarenhet av arbete med informationssäkerhet och arbetsuppgifter såsom informationssäkerhetsklassningar och risk- och sårbarhetsanalyser.\r\n\r\nAnställningsform: Tillsvidareanställning.\r\nVaraktighet:, tillträde: 2027-02-01  .\r\nArbetstid: Dagtid.\r\n\r\nPå Tierps kommun sätter vi våra medarbetares välmående i fokus och erbjuder därför ett friskvårdsbidrag på 3 000 kronor, möjligheten att löneväxla för extra semesterdagar, förmånscykel samt andra attraktiva förmåner. Vi strävar även efter att skapa en arbetsplats med rika utvecklingsmöjligheter.\n\nMångfald är viktigt för oss, och vi ser våra medarbetares olika bakgrunder, erfarenheter, kunskaper och personligheter som en värdefull resurs som berikar vår kommun.\n\nOm du inte är medborgare i Sverige, EU, EES eller Schweiz, måste du kunna visa upp ett giltigt arbetstillstånd eller bekräfta att du är undantagen från kravet. Anställning kan endast ske efter att vi har kontrollerat detta, i enlighet med utlänningsförordningen.\n\nVi ber dig att skicka in din ansökan digitalt via Visma Recruit. Vänligen skicka inte ansökan via e-post eller i pappersformat. Om du har skyddad identitet, kontakta den rekryterande chefen direkt och skicka inte in din ansökan digitalt.\n\nVi avböjer vänligen men bestämt alla erbjudanden om hjälp med annonsering eller rekrytering.",
+   "scb_salary": {
+    "ssyk": "2421",
+    "occupation": "Lednings- och organisationsutvecklare",
+    "sector": "kommunal",
+    "sector_label": "kommunal sektor",
+    "year": "2025",
+    "median": 49000,
+    "source": "SCB TAB5932",
+    "p10": 40000,
+    "p25": 44400,
+    "p75": 53800,
+    "p90": 59000,
+    "mean": 49500
+   }
+  },
+  {
+   "id": "31911808",
+   "title": "Allakando läxhjälp Munsö, privatlärare, Generellt Studiestöd",
+   "employer": "Allakando AB",
+   "employer_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "municipality": "Ekerö",
+   "region": "Stockholms län",
+   "published": "2026-12-30T13:55:35",
+   "deadline": "2027-01-13",
+   "driving_license_required": false,
+   "scope": null,
+   "employment_type": "Behovsanställning",
+   "salary": "Fast månads- vecko- eller timlön",
+   "salary_description": null,
+   "occupation_group": {
+    "concept_id": "fsnw_ZCu_v2U",
+    "label": "Arbetsförmedlare",
+    "legacy_ams_taxonomy_id": "3333"
+   },
+   "scope_of_work": {
+    "min": null,
+    "max": null
+   },
+   "experience_required": true,
+   "access_to_own_car": false,
+   "must_have": {
+    "skills": [],
+    "languages": [],
+    "work_experiences": [],
+    "education": [],
+    "education_level": []
+   },
+   "contacts": [],
+   "apply_url": "https://www.allakando.se/laxhjalp-jobb/",
+   "apply_email": null,
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31911808",
+   "keywords": [
+    "jobbcoach"
+   ],
+   "description": "Studiecoach – Flexibelt och meriterande extrajobb\nUndervisa i dina ämnen och utveckla eftertraktade färdigheter som ledarskap och pedagogik. Bli en förebild för dina elever, samtidigt som du har tid till egna studier och fritid!\nFlexibelt och enkelt att kombinera med studier och fritid\nMycket utvecklande och en merit som imponerar\nGör skillnad och bli en förebild för dina elever\n\n\n\nAnsök till jobbet här: https://www.allakando.se/laxhjalp-jobb/\nSå fungerar jobbet som studiecoach\nDu väljer enkelt de uppdrag som passar dig och dina ämnen på vår lärarportal\nNi träffas hemma hos din elev, på en plats centralt eller online\nLektionerna är på 90-120 minuter, en eller två gånger i veckan\n\n\n\nExtrajobbet passar perfekt för dig som:\nGår på exempelvis gymnasiet eller universitet\nVill göra skillnad för andra människor\nÄr positiv och engagerande\nHar goda ämneskunskaper i dina ämnen\nKan extrajobba minst 4 timmar i veckan\nKommunicerar effektivt på svenska i tal och skrift\n\n\n\nFlexibelt extrajobb utan krav på förkunskaper:\nUndervisa i hemmet, på ett bibliotek eller online\nVälj själv ämnen och på vilken nivå du vill undervisa\nJobba på de dagar och tider som passar dig\nInga förkunskaper krävs, vi utbildar dig!\n\n\n\nBonus! Du som jobbar hos oss en längre period får även kostnadsfri tillgång till exklusivt studiematerial som hjälper dig säkra försprånget inför exempelvis högskoleprovet! https://www.allakando.se/hogskoleprovet/\n\n\nAnsök till jobbet på 3-4 minuter\nDu ansöker enkelt och smidigt på vår karriärsida: https://www.allakando.se/laxhjalp-jobb/\nAnsökan tar endast några minuter – sedan blir du kallad till intervju för jobbet som studiecoach på Allakando!\n\n\n\nLäs mer om Allakando\nVill du veta mer om vilka vi är och hur vi arbetar med läxhjälp? Läs mer om Allakando här: https://www.allakando.se\nMöjlighet att undervisa online\nUtöver undervisning hemma hos eleven eller på en central plats kan du som studiecoach även få möjlighet att undervisa online, när det finns uppdrag som passar dina ämnen och tider.\nDu och eleven träffas då i ett digitalt studierum med smarta verktyg som gör undervisningen både flexibel och pedagogisk.\nLäs mer om hur vår onlineundervisning fungerar här: https://www.allakando.se/laxhjalp-online/",
+   "scb_salary": {
+    "ssyk": "3333",
+    "occupation": "Arbetsförmedlare",
+    "sector": "privat",
+    "sector_label": "privat sektor",
+    "year": "2025",
+    "median": 35800,
+    "source": "SCB TAB5932",
+    "p10": 29000,
+    "p25": 32500,
+    "p75": 38300,
+    "p90": 40700,
+    "mean": 35800
+   }
+  },
   {
    "id": "31911473",
    "title": "Teamledare, kassa/förbutik, City Gross Norrtälje",
@@ -10305,6 +10870,28 @@
   }
  ],
  "scb_table": {
+  "contents": {
+   "median": "Medianlön",
+   "p10": "10:e percentilen",
+   "p25": "25:e percentilen",
+   "p75": "75:e percentilen",
+   "p90": "90:e percentilen",
+   "mean": "Månadslön"
+  },
+  "all_contents": [
+   "Månadslön",
+   "Medianlön",
+   "10:e percentilen",
+   "25:e percentilen",
+   "75:e percentilen",
+   "90:e percentilen",
+   "Månadslön, 95 procent konfidensintervall",
+   "Medianlön, 95 procent konfidensintervall",
+   "Månadslön, 10:e percentilen, 95 procent konfidensintervall",
+   "Månadslön, 25:e percentilen, 95 procent konfidensintervall",
+   "Månadslön, 75:e percentilen, 95 procent konfidensintervall",
+   "Månadslön, 90:e percentilen, 95 procent konfidensintervall"
+  ],
   "table": "TAB5932",
   "api": "v2"
  },
